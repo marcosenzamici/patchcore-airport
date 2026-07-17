@@ -1,0 +1,8 @@
+modifiche fatte al codice patchcore-few-shot:
+- few_shot_training_airport.py
+- airport.py
+- config.py
+- _init_.py
+- augmentation.py
+
+

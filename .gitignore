@@ -1,0 +1,43 @@
+# File di configurazione con password/API key
+.env
+.cache
+.copilot
+.dotnet
+.gnupg
+.local
+.ssh
+.vscode-remote-containers
+.vscode-server
+.bash_history
+Annotations.zip
+authorized_keys
+FODPascalVOCFormat-V.2.1.zip
+prova.txt
+Python-3.13.0.tgz
+sam2_b.pt
+
+# Cartelle
+node_modules/
+venv/
+__pycache__/
+anomaly_xml/
+dataset/
+FODPascalVOCFormat-V.2.1/
+ground_truth_sam2_uso1/
+InPista_30Kmh_Pulito/
+InPista_30Kmh_Pulito_jpg/
+output_sam2_conCheck/
+patchcore-few-shot/datasets/
+patchcore-few-shot/figures/
+patchcore-few-shot/results/
+Python-3.13.0/
+risultati/
+venv3/
+vscode-server-linux-x64/
+
+# File temporanei
+*.log
+
+# File specifici
+database.sqlite
+config.json

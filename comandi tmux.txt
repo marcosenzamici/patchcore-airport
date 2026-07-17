@@ -1,0 +1,5 @@
+root@c571f08e6ad4:/app# tmux new -s test (per crearlo con nome test)
+per uscire fare prima ctrl + b e poi d
+[detached (from session test)]
+root@c571f08e6ad4:/app# tmux attach -t test (per entrare dopo averlo creato)
+

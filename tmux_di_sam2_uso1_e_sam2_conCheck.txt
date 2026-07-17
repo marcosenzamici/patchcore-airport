@@ -1,0 +1,4 @@
+(venv3) root@c571f08e6ad4:/app# tmux attach -t test_sam2_check ( questo è di sam2_conCheck.py)
+[detached (from session test_sam2_check)]
+(venv3) root@c571f08e6ad4:/app# tmux attach -t test ( questo è di sam2_uso1.py)
+[detached (from session test)]

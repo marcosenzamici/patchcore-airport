@@ -1,0 +1,5 @@
+dimensioni immagini in pixels:
+train/good -> 4096x2000
+test/good -> 4096x2000
+test/anomaly -> 300x300
+ground_truth/anomaly -> 300x300

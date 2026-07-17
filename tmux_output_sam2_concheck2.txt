@@ -1,0 +1,1845 @@
+⚠️ Maschera a bassa confidenza: 009775.png → da_controllare
+⚠️ Maschera a bassa confidenza: 030527.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006742.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008246.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009519.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021880.png → da_controllare
+⚠️ Maschera a bassa confidenza: 004707.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010718.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009578.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010729.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031056.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018283.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007341.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009298.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009013.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006974.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008609.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022920.png → da_controllare
+⚠️ Maschera a bassa confidenza: 001319.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007112.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010686.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010733.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021976.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028224.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031690.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018453.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011226.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006975.png → da_controllare
+⚠️ Maschera a bassa confidenza: 002844.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009097.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014622.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016720.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007136.png → da_controllare
+⚠️ Maschera a bassa confidenza: 033753.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009012.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009754.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006928.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009468.png → da_controllare
+⚠️ Maschera a bassa confidenza: 030964.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011235.png → da_controllare
+⚠️ Maschera a bassa confidenza: 004701.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009555.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011208.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010255.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023598.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014646.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018121.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005298.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007032.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023279.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009290.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009803.png → da_controllare
+⚠️ Maschera a bassa confidenza: 017794.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009658.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028310.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009490.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022822.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010034.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006925.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016918.png → da_controllare
+⚠️ Maschera a bassa confidenza: 030533.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008675.png → da_controllare
+⚠️ Maschera a bassa confidenza: 001333.png → da_controllare
+⚠️ Maschera a bassa confidenza: 001358.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005427.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031089.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009726.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008902.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031108.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009783.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008697.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007566.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007358.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014783.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009804.png → da_controllare
+⚠️ Maschera a bassa confidenza: 002699.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006785.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012904.png → da_controllare
+⚠️ Maschera a bassa confidenza: 017954.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012901.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008897.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008734.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007354.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011231.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005395.png → da_controllare
+⚠️ Maschera a bassa confidenza: 002861.png → da_controllare
+⚠️ Maschera a bassa confidenza: 004746.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008708.png → da_controllare
+⚠️ Maschera a bassa confidenza: 004810.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007339.png → da_controllare
+⚠️ Maschera a bassa confidenza: 002853.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022577.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008541.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005224.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009246.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008722.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007469.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031814.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031293.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018099.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018110.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006685.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005401.png → da_controllare
+⚠️ Maschera a bassa confidenza: 025433.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031284.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007127.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009078.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016999.png → da_controllare
+⚠️ Maschera a bassa confidenza: 004820.png → da_controllare
+⚠️ Maschera a bassa confidenza: 004838.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023208.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021595.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005121.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018537.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014609.png → da_controllare
+⚠️ Maschera a bassa confidenza: 004742.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031241.png → da_controllare
+⚠️ Maschera a bassa confidenza: 029384.png → da_controllare
+⚠️ Maschera a bassa confidenza: 013157.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009352.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007416.png → da_controllare
+⚠️ Maschera a bassa confidenza: 013121.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014776.png → da_controllare
+⚠️ Maschera a bassa confidenza: 030592.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014391.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008905.png → da_controllare
+⚠️ Maschera a bassa confidenza: 017811.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006957.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006970.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010707.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005636.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005102.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008791.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023273.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009959.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009927.png → da_controllare
+⚠️ Maschera a bassa confidenza: 001248.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031067.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012479.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018755.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006762.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008871.png → da_controllare
+⚠️ Maschera a bassa confidenza: 030595.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005283.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005640.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009232.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008879.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028101.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009304.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009645.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031092.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007280.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009640.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014912.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010760.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023575.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031329.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018077.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023646.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010287.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023578.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018430.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012713.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008912.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018066.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009853.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018281.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028424.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009532.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028192.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006617.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007520.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005346.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014556.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007047.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008850.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007016.png → da_controllare
+⚠️ Maschera a bassa confidenza: 025424.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031808.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031191.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016308.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008644.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005220.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007035.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006671.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005061.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031675.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005184.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021591.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007109.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009776.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018764.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006665.png → da_controllare
+⚠️ Maschera a bassa confidenza: 015905.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023244.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023287.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009051.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005277.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028476.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014750.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010672.png → da_controllare
+⚠️ Maschera a bassa confidenza: 032211.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007076.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005466.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016317.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016756.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005325.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018094.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005303.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028416.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016888.png → da_controllare
+⚠️ Maschera a bassa confidenza: 013100.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014462.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008894.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007288.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007276.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018073.png → da_controllare
+⚠️ Maschera a bassa confidenza: 032592.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022565.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007111.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014749.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022925.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031068.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010703.png → da_controllare
+⚠️ Maschera a bassa confidenza: 000750.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007278.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028492.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006877.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031243.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010681.png → da_controllare
+⚠️ Maschera a bassa confidenza: 004890.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009701.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031306.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018659.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010641.png → da_controllare
+⚠️ Maschera a bassa confidenza: 001350.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009648.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009497.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021988.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007384.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009662.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009053.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006649.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031273.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008610.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016440.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031219.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010781.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021889.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023184.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016904.png → da_controllare
+⚠️ Maschera a bassa confidenza: 004727.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010791.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010825.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005175.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031804.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007437.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007080.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006876.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006943.png → da_controllare
+⚠️ Maschera a bassa confidenza: 017213.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006894.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009238.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005506.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008948.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005335.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031312.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005080.png → da_controllare
+⚠️ Maschera a bassa confidenza: 002679.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009992.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031805.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018512.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022330.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018647.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009289.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021879.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005294.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009460.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031210.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023555.png → da_controllare
+⚠️ Maschera a bassa confidenza: 017797.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023556.png → da_controllare
+⚠️ Maschera a bassa confidenza: 002857.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007563.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007132.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031170.png → da_controllare
+⚠️ Maschera a bassa confidenza: 017814.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009617.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021903.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016305.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009091.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011842.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031004.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007360.png → da_controllare
+⚠️ Maschera a bassa confidenza: 002681.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018102.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005681.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005461.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009856.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031806.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006733.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009523.png → da_controllare
+⚠️ Maschera a bassa confidenza: 032228.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009043.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008673.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006872.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018084.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031255.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010816.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021586.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010734.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014754.png → da_controllare
+⚠️ Maschera a bassa confidenza: 033106.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018401.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012484.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009489.png → da_controllare
+⚠️ Maschera a bassa confidenza: 001352.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010735.png → da_controllare
+⚠️ Maschera a bassa confidenza: 000766.png → da_controllare
+⚠️ Maschera a bassa confidenza: 001239.png → da_controllare
+⚠️ Maschera a bassa confidenza: 033099.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009813.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028490.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007295.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006769.png → da_controllare
+⚠️ Maschera a bassa confidenza: 025106.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009829.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023699.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008595.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007546.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031140.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007440.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009236.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008843.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018080.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009793.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031163.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012501.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008805.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009700.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007465.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007262.png → da_controllare
+⚠️ Maschera a bassa confidenza: 015177.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006890.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006745.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006768.png → da_controllare
+⚠️ Maschera a bassa confidenza: 032213.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009682.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007463.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005314.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007411.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008933.png → da_controllare
+⚠️ Maschera a bassa confidenza: 002859.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031183.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014859.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009795.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007221.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023673.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022354.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007393.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006645.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007448.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009948.png → da_controllare
+⚠️ Maschera a bassa confidenza: 033758.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005308.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006677.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009024.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007165.png → da_controllare
+⚠️ Maschera a bassa confidenza: 001284.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005987.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014793.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009639.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009257.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028478.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028433.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021606.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007484.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012182.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008891.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005240.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022562.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011189.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008748.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006196.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009273.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031100.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014642.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007177.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011251.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005244.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009323.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008967.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010060.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008657.png → da_controllare
+⚠️ Maschera a bassa confidenza: 001068.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014555.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005125.png → da_controllare
+⚠️ Maschera a bassa confidenza: 033057.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011278.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010795.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006934.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014849.png → da_controllare
+⚠️ Maschera a bassa confidenza: 017795.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014795.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016749.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014557.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006884.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018390.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012069.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006678.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031267.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014747.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022585.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031208.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007044.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023293.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014777.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016763.png → da_controllare
+⚠️ Maschera a bassa confidenza: 000985.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007444.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007195.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028308.png → da_controllare
+⚠️ Maschera a bassa confidenza: 004800.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031017.png → da_controllare
+⚠️ Maschera a bassa confidenza: 013032.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006938.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011186.png → da_controllare
+⚠️ Maschera a bassa confidenza: 032639.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014626.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031196.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007153.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009055.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031251.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028472.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031327.png → da_controllare
+⚠️ Maschera a bassa confidenza: 002702.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012722.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007350.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008633.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009485.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028200.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009852.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005287.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009762.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005350.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023568.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023513.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009520.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005389.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005352.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018276.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009685.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022588.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008536.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022586.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031673.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006570.png → da_controllare
+⚠️ Maschera a bassa confidenza: 001322.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007015.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022065.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016761.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031254.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023585.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005178.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007345.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022569.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011057.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009229.png → da_controllare
+⚠️ Maschera a bassa confidenza: 017877.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007094.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005217.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010752.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031150.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006933.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007273.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008824.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009696.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016441.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007315.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008703.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008621.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023516.png → da_controllare
+⚠️ Maschera a bassa confidenza: 033096.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007365.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009491.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005359.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006948.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010028.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018285.png → da_controllare
+⚠️ Maschera a bassa confidenza: 013033.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031116.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007481.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021579.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018096.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006802.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014835.png → da_controllare
+⚠️ Maschera a bassa confidenza: 002854.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014768.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006844.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011244.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023696.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008729.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009722.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009222.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023706.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021906.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008963.png → da_controllare
+⚠️ Maschera a bassa confidenza: 004854.png → da_controllare
+⚠️ Maschera a bassa confidenza: 000754.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011954.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009503.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023573.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008888.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005742.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023668.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028217.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008829.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018262.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010762.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007533.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010829.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008599.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008986.png → da_controllare
+⚠️ Maschera a bassa confidenza: 033039.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022906.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006998.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008720.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005426.png → da_controllare
+⚠️ Maschera a bassa confidenza: 029382.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009045.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006851.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018774.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014748.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008910.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021763.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010331.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007363.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010694.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008666.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009919.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023622.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011205.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014771.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018643.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014907.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014786.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006814.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016759.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009823.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010046.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014913.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018083.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005130.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022060.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006667.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012469.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031094.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031265.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009837.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008785.png → da_controllare
+⚠️ Maschera a bassa confidenza: 001061.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021978.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012726.png → da_controllare
+⚠️ Maschera a bassa confidenza: 030485.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009322.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028206.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008818.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022071.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008976.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009672.png → da_controllare
+⚠️ Maschera a bassa confidenza: 004708.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009615.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011241.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007527.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010777.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014782.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028411.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008814.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018123.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007485.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007277.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031275.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007083.png → da_controllare
+⚠️ Maschera a bassa confidenza: 032619.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012370.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023608.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007462.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006703.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007379.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007258.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006910.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008643.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007019.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016876.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018070.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006871.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009516.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008817.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005120.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005877.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012538.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008738.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007523.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007260.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008780.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016905.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008831.png → da_controllare
+⚠️ Maschera a bassa confidenza: 030977.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028498.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008804.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006613.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007337.png → da_controllare
+⚠️ Maschera a bassa confidenza: 030562.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008878.png → da_controllare
+⚠️ Maschera a bassa confidenza: 017949.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007526.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018649.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012468.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009118.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007026.png → da_controllare
+⚠️ Maschera a bassa confidenza: 029380.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005267.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007452.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010530.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006604.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009541.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014816.png → da_controllare
+⚠️ Maschera a bassa confidenza: 030603.png → da_controllare
+⚠️ Maschera a bassa confidenza: 025112.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007544.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018287.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007441.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009280.png → da_controllare
+⚠️ Maschera a bassa confidenza: 025113.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009773.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007427.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008572.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009052.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011240.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008994.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028353.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009712.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009275.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028480.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006838.png → da_controllare
+⚠️ Maschera a bassa confidenza: 033754.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018432.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006751.png → da_controllare
+⚠️ Maschera a bassa confidenza: 001314.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006899.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009070.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006744.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028475.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012927.png → da_controllare
+⚠️ Maschera a bassa confidenza: 001062.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010759.png → da_controllare
+⚠️ Maschera a bassa confidenza: 001251.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009223.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031058.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031162.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008989.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005167.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031055.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007265.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018645.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006830.png → da_controllare
+⚠️ Maschera a bassa confidenza: 033761.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016903.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031206.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009025.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007066.png → da_controllare
+⚠️ Maschera a bassa confidenza: 033175.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008670.png → da_controllare
+⚠️ Maschera a bassa confidenza: 033103.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008860.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006981.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021679.png → da_controllare
+⚠️ Maschera a bassa confidenza: 033043.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022558.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009274.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005109.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007107.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014805.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022580.png → da_controllare
+⚠️ Maschera a bassa confidenza: 004993.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009522.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006704.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007201.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005377.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005347.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031221.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018425.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007304.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016777.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010754.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009347.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006599.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008968.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021573.png → da_controllare
+⚠️ Maschera a bassa confidenza: 032233.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018628.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009884.png → da_controllare
+⚠️ Maschera a bassa confidenza: 017799.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007340.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006576.png → da_controllare
+⚠️ Maschera a bassa confidenza: 032224.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021599.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023592.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007543.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018431.png → da_controllare
+⚠️ Maschera a bassa confidenza: 000747.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007406.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007471.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031286.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006878.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005482.png → da_controllare
+⚠️ Maschera a bassa confidenza: 033757.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011262.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009819.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009500.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008816.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007458.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031174.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009529.png → da_controllare
+⚠️ Maschera a bassa confidenza: 029520.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006994.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031849.png → da_controllare
+⚠️ Maschera a bassa confidenza: 001259.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006828.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008671.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023242.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012390.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005635.png → da_controllare
+⚠️ Maschera a bassa confidenza: 025422.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009302.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011265.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007486.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012714.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007188.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010728.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014395.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018396.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006971.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006941.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007368.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006965.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023303.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010822.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016429.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023278.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009592.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031165.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007317.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016437.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005160.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010726.png → da_controllare
+⚠️ Maschera a bassa confidenza: 001232.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031288.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005387.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006650.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028354.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007426.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009624.png → da_controllare
+⚠️ Maschera a bassa confidenza: 000737.png → da_controllare
+⚠️ Maschera a bassa confidenza: 002680.png → da_controllare
+⚠️ Maschera a bassa confidenza: 033050.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009960.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012692.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010637.png → da_controllare
+⚠️ Maschera a bassa confidenza: 004700.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005300.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010771.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010780.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007045.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018413.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018120.png → da_controllare
+⚠️ Maschera a bassa confidenza: 001084.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014760.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007417.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007010.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007162.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028494.png → da_controllare
+⚠️ Maschera a bassa confidenza: 002684.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031305.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009412.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008592.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006818.png → da_controllare
+⚠️ Maschera a bassa confidenza: 030742.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006737.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010755.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028487.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018097.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010739.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008959.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014787.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009074.png → da_controllare
+⚠️ Maschera a bassa confidenza: 030481.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014476.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008907.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018263.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008906.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021990.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005631.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022914.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009598.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009779.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009633.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008663.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007261.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010717.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018749.png → da_controllare
+⚠️ Maschera a bassa confidenza: 033111.png → da_controllare
+⚠️ Maschera a bassa confidenza: 033176.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016996.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005215.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021582.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016916.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005406.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009194.png → da_controllare
+⚠️ Maschera a bassa confidenza: 015907.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009638.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022921.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014612.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023365.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014798.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028306.png → da_controllare
+⚠️ Maschera a bassa confidenza: 001233.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010776.png → da_controllare
+⚠️ Maschera a bassa confidenza: 033098.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005382.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005411.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007335.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009594.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011941.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023609.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006813.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028230.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023127.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011233.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008687.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031230.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009411.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011250.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008084.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006771.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018289.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008998.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005744.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009531.png → da_controllare
+⚠️ Maschera a bassa confidenza: 017809.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011936.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006273.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031260.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008838.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008776.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031172.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022360.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006991.png → da_controllare
+⚠️ Maschera a bassa confidenza: 033107.png → da_controllare
+⚠️ Maschera a bassa confidenza: 000993.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011246.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010679.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007407.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031228.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008727.png → da_controllare
+⚠️ Maschera a bassa confidenza: 013118.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006836.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007518.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016312.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008585.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009030.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012704.png → da_controllare
+⚠️ Maschera a bassa confidenza: 030604.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007009.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009590.png → da_controllare
+⚠️ Maschera a bassa confidenza: 013013.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007028.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008578.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031683.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031107.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006715.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031322.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009942.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006816.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006902.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018457.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009040.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007228.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023281.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018526.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006786.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006579.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009676.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008520.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016432.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021981.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023514.png → da_controllare
+⚠️ Maschera a bassa confidenza: 032594.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006705.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006593.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021987.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008819.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028208.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031323.png → da_controllare
+⚠️ Maschera a bassa confidenza: 001349.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009802.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009342.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028500.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012279.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031671.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009518.png → da_controllare
+⚠️ Maschera a bassa confidenza: 032616.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007476.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009902.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031299.png → da_controllare
+⚠️ Maschera a bassa confidenza: 001369.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031829.png → da_controllare
+⚠️ Maschera a bassa confidenza: 033763.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028849.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008731.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009673.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031052.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005469.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009346.png → da_controllare
+⚠️ Maschera a bassa confidenza: 004805.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005111.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031109.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007311.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007123.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023597.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023204.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009283.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008612.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016752.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022816.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023423.png → da_controllare
+⚠️ Maschera a bassa confidenza: 004702.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028406.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007314.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006632.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018271.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018461.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008916.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006849.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009296.png → da_controllare
+⚠️ Maschera a bassa confidenza: 032206.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018629.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011260.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006841.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010705.png → da_controllare
+⚠️ Maschera a bassa confidenza: 033104.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007087.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008605.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031057.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031824.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010678.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014895.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010669.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009567.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014758.png → da_controllare
+⚠️ Maschera a bassa confidenza: 033741.png → da_controllare
+⚠️ Maschera a bassa confidenza: 001255.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011102.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006759.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007421.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010079.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012907.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008615.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006978.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009790.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012694.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012908.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008895.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018273.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009670.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028195.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028450.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018111.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014390.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009276.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009317.png → da_controllare
+⚠️ Maschera a bassa confidenza: 004858.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022070.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008757.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009050.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031681.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016751.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007367.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006679.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007267.png → da_controllare
+⚠️ Maschera a bassa confidenza: 032589.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009143.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014463.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031659.png → da_controllare
+⚠️ Maschera a bassa confidenza: 032618.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007231.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006730.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023221.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007500.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007069.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008588.png → da_controllare
+⚠️ Maschera a bassa confidenza: 032610.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008988.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009651.png → da_controllare
+⚠️ Maschera a bassa confidenza: 032629.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007460.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005096.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009845.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008613.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009357.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007507.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007502.png → da_controllare
+⚠️ Maschera a bassa confidenza: 002705.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009809.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007106.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006988.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018392.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031232.png → da_controllare
+⚠️ Maschera a bassa confidenza: 013105.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009579.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005093.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022349.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007531.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028205.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007353.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018523.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008554.png → da_controllare
+⚠️ Maschera a bassa confidenza: 030959.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028225.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008523.png → da_controllare
+⚠️ Maschera a bassa confidenza: 030958.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010693.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031321.png → da_controllare
+⚠️ Maschera a bassa confidenza: 000736.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006616.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009820.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009501.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005285.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028430.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014602.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006932.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008431.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028398.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022057.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008587.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009063.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031124.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014441.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005153.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009464.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009241.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009314.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018545.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021974.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018773.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009089.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010725.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011197.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028397.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009195.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010689.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006608.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011185.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009022.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005323.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008931.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009247.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008858.png → da_controllare
+⚠️ Maschera a bassa confidenza: 001356.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008692.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009889.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006583.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031148.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012391.png → da_controllare
+⚠️ Maschera a bassa confidenza: 004698.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007233.png → da_controllare
+⚠️ Maschera a bassa confidenza: 004697.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007428.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007847.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023283.png → da_controllare
+⚠️ Maschera a bassa confidenza: 033771.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031292.png → da_controllare
+⚠️ Maschera a bassa confidenza: 013544.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006197.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005284.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022581.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031245.png → da_controllare
+⚠️ Maschera a bassa confidenza: 032609.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007352.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007186.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009008.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006861.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008674.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014780.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008526.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006817.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012705.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009915.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021917.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009017.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006788.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012725.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031315.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005402.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007333.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008489.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006859.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006740.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023215.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005413.png → da_controllare
+⚠️ Maschera a bassa confidenza: 025428.png → da_controllare
+⚠️ Maschera a bassa confidenza: 000752.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005353.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008743.png → da_controllare
+⚠️ Maschera a bassa confidenza: 033759.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023288.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023610.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008970.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031138.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031807.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031853.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011168.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023272.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010284.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007128.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018639.png → da_controllare
+⚠️ Maschera a bassa confidenza: 030700.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014812.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007501.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028459.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011204.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016875.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016454.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008583.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007246.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005127.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005322.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016431.png → da_controllare
+⚠️ Maschera a bassa confidenza: 015900.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009938.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022347.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016311.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009910.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008909.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014397.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010732.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018538.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007184.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023591.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028441.png → da_controllare
+⚠️ Maschera a bassa confidenza: 001325.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006984.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022052.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008660.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016885.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006869.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007183.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011103.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023203.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005450.png → da_controllare
+⚠️ Maschera a bassa confidenza: 001341.png → da_controllare
+⚠️ Maschera a bassa confidenza: 002700.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010308.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031099.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005492.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021743.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031825.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009847.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006885.png → da_controllare
+⚠️ Maschera a bassa confidenza: 001311.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022910.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009607.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010747.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007285.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018272.png → da_controllare
+⚠️ Maschera a bassa confidenza: 001347.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007248.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010768.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005141.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007525.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009330.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007456.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006822.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031272.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009240.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006789.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021918.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008698.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008881.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007284.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011087.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010744.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031119.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022574.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006749.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028446.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008856.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008767.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005204.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014650.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009755.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009041.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007376.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007241.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006622.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010058.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009307.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009198.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006911.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023245.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008939.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007038.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009208.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007049.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009750.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028477.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014575.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028211.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006883.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009076.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023619.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022563.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006881.png → da_controllare
+⚠️ Maschera a bassa confidenza: 004817.png → da_controllare
+⚠️ Maschera a bassa confidenza: 030965.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007041.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010893.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010842.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006590.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007000.png → da_controllare
+⚠️ Maschera a bassa confidenza: 017957.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005378.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007181.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007550.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005671.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014814.png → da_controllare
+⚠️ Maschera a bassa confidenza: 033097.png → da_controllare
+⚠️ Maschera a bassa confidenza: 004886.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008892.png → da_controllare
+⚠️ Maschera a bassa confidenza: 002697.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008832.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012185.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021915.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021904.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023586.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021592.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031287.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028209.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031319.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009587.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007377.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005408.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014383.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007014.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009566.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031013.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018081.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010527.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008798.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006592.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031264.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007022.png → da_controllare
+⚠️ Maschera a bassa confidenza: 000753.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021589.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016313.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007342.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005514.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022576.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007508.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009213.png → da_controllare
+⚠️ Maschera a bassa confidenza: 001351.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008797.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011943.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007116.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009472.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006797.png → da_controllare
+⚠️ Maschera a bassa confidenza: 001091.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008872.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007103.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005321.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021899.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008756.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008862.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031179.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005374.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014751.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005364.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031120.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009684.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005165.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005384.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023296.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022051.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006896.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007105.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011953.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028199.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031086.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018379.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012945.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009211.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007357.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018386.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031656.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012734.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009324.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009339.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011948.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009562.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008635.png → da_controllare
+⚠️ Maschera a bassa confidenza: 001067.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005354.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007513.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006741.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031819.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008932.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005519.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005243.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009525.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011179.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007147.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008812.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008623.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028309.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031156.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008303.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007512.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007433.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006193.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008845.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014455.png → da_controllare
+⚠️ Maschera a bassa confidenza: 004859.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022567.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008596.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009548.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007316.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007089.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005682.png → da_controllare
+⚠️ Maschera a bassa confidenza: 030479.png → da_controllare
+⚠️ Maschera a bassa confidenza: 032219.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007313.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007217.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007301.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007395.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014698.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006660.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023222.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009601.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005216.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023606.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010722.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031670.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022342.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005221.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006642.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009561.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022753.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006421.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006695.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014878.png → da_controllare
+⚠️ Maschera a bassa confidenza: 004713.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010773.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012708.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031283.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014769.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009205.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005180.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009698.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010036.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007200.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007237.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022074.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022556.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016450.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023704.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009683.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008813.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031290.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008840.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005110.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012942.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005338.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009577.png → da_controllare
+⚠️ Maschera a bassa confidenza: 000748.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008559.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028437.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012695.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007522.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018636.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005214.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009743.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018423.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028479.png → da_controllare
+⚠️ Maschera a bassa confidenza: 030520.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005476.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006926.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009955.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007023.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007356.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009582.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008313.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008954.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006696.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006620.png → da_controllare
+⚠️ Maschera a bassa confidenza: 004799.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023708.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006873.png → da_controllare
+⚠️ Maschera a bassa confidenza: 025103.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008528.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031216.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016828.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005149.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031135.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006657.png → da_controllare
+⚠️ Maschera a bassa confidenza: 030996.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018632.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009288.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008529.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006572.png → da_controllare
+⚠️ Maschera a bassa confidenza: 025436.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008530.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018389.png → da_controllare
+⚠️ Maschera a bassa confidenza: 029388.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016826.png → da_controllare
+⚠️ Maschera a bassa confidenza: 033089.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007454.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016389.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009224.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007006.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007126.png → da_controllare
+⚠️ Maschera a bassa confidenza: 001069.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007236.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018387.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023669.png → da_controllare
+⚠️ Maschera a bassa confidenza: 004893.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005488.png → da_controllare
+⚠️ Maschera a bassa confidenza: 029519.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005457.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009882.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021894.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006942.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010756.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007173.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007224.png → da_controllare
+⚠️ Maschera a bassa confidenza: 001081.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007271.png → da_controllare
+⚠️ Maschera a bassa confidenza: 025425.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005704.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011288.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005370.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005293.png → da_controllare
+⚠️ Maschera a bassa confidenza: 032624.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023593.png → da_controllare
+⚠️ Maschera a bassa confidenza: 002711.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031901.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007549.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022566.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028443.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010758.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007222.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007403.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014639.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023246.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022559.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007254.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028497.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031182.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031851.png → da_controllare
+⚠️ Maschera a bassa confidenza: 030506.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007061.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006000.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010843.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010078.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023607.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005980.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018500.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031093.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009060.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018505.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009320.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014638.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006787.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007290.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022584.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006812.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009675.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005630.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007212.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031821.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028239.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008591.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009261.png → da_controllare
+⚠️ Maschera a bassa confidenza: 028305.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007559.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005518.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031190.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023212.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009032.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023201.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016307.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009619.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021608.png → da_controllare
+⚠️ Maschera a bassa confidenza: 014909.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022919.png → da_controllare
+⚠️ Maschera a bassa confidenza: 012246.png → da_controllare
+⚠️ Maschera a bassa confidenza: 010857.png → da_controllare
+⚠️ Maschera a bassa confidenza: 004994.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008649.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011178.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007389.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009197.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011221.png → da_controllare
+⚠️ Maschera a bassa confidenza: 032597.png → da_controllare
+⚠️ Maschera a bassa confidenza: 032223.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023277.png → da_controllare
+⚠️ Maschera a bassa confidenza: 000739.png → da_controllare
+⚠️ Maschera a bassa confidenza: 021892.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006972.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009392.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006953.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031134.png → da_controllare
+⚠️ Maschera a bassa confidenza: 002848.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005262.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006753.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009781.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007159.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009602.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008920.png → da_controllare
+⚠️ Maschera a bassa confidenza: 007144.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005094.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009551.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006611.png → da_controllare
+⚠️ Maschera a bassa confidenza: 011268.png → da_controllare
+⚠️ Maschera a bassa confidenza: 017944.png → da_controllare
+⚠️ Maschera a bassa confidenza: 016447.png → da_controllare
+⚠️ Maschera a bassa confidenza: 008684.png → da_controllare
+⚠️ Maschera a bassa confidenza: 004755.png → da_controllare
+⚠️ Maschera a bassa confidenza: 005124.png → da_controllare
+⚠️ Maschera a bassa confidenza: 022348.png → da_controllare
+⚠️ Maschera a bassa confidenza: 018393.png → da_controllare
+⚠️ Maschera a bassa confidenza: 009263.png → da_controllare
+⚠️ Maschera a bassa confidenza: 023579.png → da_controllare
+⚠️ Maschera a bassa confidenza: 031308.png → da_controllare
+⚠️ Maschera a bassa confidenza: 006710.png → da_controllare
+^CTraceback (most recent call last):
+  File "/app/sam2_conCheck.py", line 74, in <module>
+    results = model.predict(source=img_path, bboxes=bboxes, verbose=False)
+  File "/app/venv3/lib/python3.13/site-packages/ultralytics/models/sam/model.py", line 109, in predict
+    return super().predict(source, stream, prompts=prompts, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/venv3/lib/python3.13/site-packages/ultralytics/engine/model.py", line 541, in predict
+    return self.predictor.predict_cli(source=source) if is_cli else self.predictor(source=source, stream=stream
+)
+                                                                    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^
+  File "/app/venv3/lib/python3.13/site-packages/ultralytics/engine/predictor.py", line 228, in __call__
+    return list(self.stream_inference(source, model, *args, **kwargs))  # merge list of Results into one
+  File "/app/venv3/lib/python3.13/site-packages/torch/utils/_contextlib.py", line 40, in generator_context
+    response = gen.send(None)
+  File "/app/venv3/lib/python3.13/site-packages/ultralytics/engine/predictor.py", line 337, in stream_inference
+    preds = self.inference(im, *args, **kwargs)
+  File "/app/venv3/lib/python3.13/site-packages/ultralytics/models/sam/predict.py", line 207, in inference
+    return self.prompt_inference(im, bboxes, points, labels, masks, multimask_output)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/venv3/lib/python3.13/site-packages/ultralytics/models/sam/predict.py", line 235, in prompt_inferen
+ce
+    features = self.get_im_features(im) if self.features is None else self.features
+               ~~~~~~~~~~~~~~~~~~~~^^^^
+  File "/app/venv3/lib/python3.13/site-packages/ultralytics/models/sam/predict.py", line 771, in get_im_feature
+s
+    backbone_out = self.model.forward_image(im)
+  File "/app/venv3/lib/python3.13/site-packages/ultralytics/models/sam/modules/sam.py", line 601, in forward_im
+age
+    backbone_out = self.image_encoder(img_batch)
+  File "/app/venv3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/app/venv3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/app/venv3/lib/python3.13/site-packages/ultralytics/models/sam/modules/encoders.py", line 462, in forwa
+rd
+    features, pos = self.neck(self.trunk(sample))
+                              ~~~~~~~~~~^^^^^^^^
+  File "/app/venv3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/app/venv3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/app/venv3/lib/python3.13/site-packages/ultralytics/models/sam/modules/encoders.py", line 789, in forwa
+rd
+    x = blk(x)
+  File "/app/venv3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/app/venv3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/app/venv3/lib/python3.13/site-packages/ultralytics/models/sam/modules/blocks.py", line 645, in forward
+    x = self.attn(x)
+  File "/app/venv3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/app/venv3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/app/venv3/lib/python3.13/site-packages/ultralytics/models/sam/modules/blocks.py", line 537, in forward
+    x = F.scaled_dot_product_attention(
+        q.transpose(1, 2),
+        k.transpose(1, 2),
+        v.transpose(1, 2),
+    )
+KeyboardInterrupt
+ source /app/venv/bin/activate
+
+root@c571f08e6ad4:/app#  source /app/venv/bin/activate
+(venv) root@c571f08e6ad4:/app# tmux capture-pane -S -100000 -p > tmux_output_sam2_concheck1.txt
+(venv) root@c571f08e6ad4:/app# deactivate
+root@c571f08e6ad4:/app# source /app/venv3/bin/activate
+(venv3) root@c571f08e6ad4:/app# python sam2_conCheck.py
+/app/venv3/lib/python3.13/site-packages/torch/cuda/__init__.py:187: UserWarning: CUDA initialization: The NVIDI
+A driver on your system is too old (found version 12020). Please update your GPU driver by downloading and inst
+alling a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pyto
+rch.org to install a PyTorch version that has been compiled with your version of the CUDA driver. (Triggered in
+ternally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+Esecuzione su dispositivo: cpu
+Maschera a bassa confidenza: 015902.png → da_controllare
+^CTraceback (most recent call last):
+  File "/app/sam2_conCheck.py", line 78, in <module>
+    results = model.predict(source=img_path, bboxes=bboxes, verbose=False)
+  File "/app/venv3/lib/python3.13/site-packages/ultralytics/models/sam/model.py", line 109, in predict
+    return super().predict(source, stream, prompts=prompts, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/venv3/lib/python3.13/site-packages/ultralytics/engine/model.py", line 541, in predict
+    return self.predictor.predict_cli(source=source) if is_cli else self.predictor(source=source, stream=stream
+)
+                                                                    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^
+  File "/app/venv3/lib/python3.13/site-packages/ultralytics/engine/predictor.py", line 228, in __call__
+    return list(self.stream_inference(source, model, *args, **kwargs))  # merge list of Results into one
+  File "/app/venv3/lib/python3.13/site-packages/torch/utils/_contextlib.py", line 40, in generator_context
+    response = gen.send(None)
+  File "/app/venv3/lib/python3.13/site-packages/ultralytics/engine/predictor.py", line 337, in stream_inference
+    preds = self.inference(im, *args, **kwargs)
+  File "/app/venv3/lib/python3.13/site-packages/ultralytics/models/sam/predict.py", line 207, in inference
+    return self.prompt_inference(im, bboxes, points, labels, masks, multimask_output)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/venv3/lib/python3.13/site-packages/ultralytics/models/sam/predict.py", line 235, in prompt_inferen
+ce
+    features = self.get_im_features(im) if self.features is None else self.features
+               ~~~~~~~~~~~~~~~~~~~~^^^^
+  File "/app/venv3/lib/python3.13/site-packages/ultralytics/models/sam/predict.py", line 771, in get_im_feature
+s
+    backbone_out = self.model.forward_image(im)
+  File "/app/venv3/lib/python3.13/site-packages/ultralytics/models/sam/modules/sam.py", line 601, in forward_im
+age
+    backbone_out = self.image_encoder(img_batch)
+  File "/app/venv3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/app/venv3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/app/venv3/lib/python3.13/site-packages/ultralytics/models/sam/modules/encoders.py", line 462, in forwa
+rd
+    features, pos = self.neck(self.trunk(sample))
+                              ~~~~~~~~~~^^^^^^^^
+  File "/app/venv3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/app/venv3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/app/venv3/lib/python3.13/site-packages/ultralytics/models/sam/modules/encoders.py", line 789, in forwa
+rd
+    x = blk(x)
+  File "/app/venv3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/app/venv3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/app/venv3/lib/python3.13/site-packages/ultralytics/models/sam/modules/blocks.py", line 661, in forward
+    x = x + self.drop_path(self.mlp(self.norm2(x)))
+                           ~~~~~~~~^^^^^^^^^^^^^^^
+  File "/app/venv3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/app/venv3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/app/venv3/lib/python3.13/site-packages/ultralytics/nn/modules/transformer.py", line 412, in forward
+    x = getattr(self, "act", nn.ReLU())(layer(x)) if i < self.num_layers - 1 else layer(x)
+                                                                                  ~~~~~^^^
+  File "/app/venv3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/app/venv3/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/app/venv3/lib/python3.13/site-packages/torch/nn/modules/linear.py", line 134, in forward
+    return F.linear(input, self.weight, self.bias)
+           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+
+(venv3) root@c571f08e6ad4:/app# python -c "import torch;
+> print(torch.cuda.is_available())"
+/app/venv3/lib/python3.13/site-packages/torch/cuda/__init__.py:187: UserWarning: CUDA initialization: The NVIDI
+A driver on your system is too old (found version 12020). Please update your GPU driver by downloading and inst
+alling a new version from the URL: http://www.nvidia.com/Download/index.aspx Alternatively, go to: https://pyto
+rch.org to install a PyTorch version that has been compiled with your version of the CUDA driver. (Triggered in
+ternally at /pytorch/c10/cuda/CUDAFunctions.cpp:119.)
+  return torch._C._cuda_getDeviceCount() > 0
+False
+(venv3) root@c571f08e6ad4:/app# pip uninstall torch torchvision
+Found existing installation: torch 2.12.1
+Uninstalling torch-2.12.1:
+  Would remove:
+    /app/venv3/bin/torchfrtrace
+    /app/venv3/bin/torchrun
+    /app/venv3/lib/python3.13/site-packages/functorch/*
+    /app/venv3/lib/python3.13/site-packages/torch-2.12.1.dist-info/*
+    /app/venv3/lib/python3.13/site-packages/torch/*
+    /app/venv3/lib/python3.13/site-packages/torchgen/*
+Proceed (Y/n)? Y
+  Successfully uninstalled torch-2.12.1
+Found existing installation: torchvision 0.27.1
+Uninstalling torchvision-0.27.1:
+  Would remove:
+    /app/venv3/lib/python3.13/site-packages/torchvision-0.27.1.dist-info/*
+    /app/venv3/lib/python3.13/site-packages/torchvision.libs/libcudart.faf08d9a.so.13
+    /app/venv3/lib/python3.13/site-packages/torchvision.libs/libjpeg.244cf61f.so.8
+    /app/venv3/lib/python3.13/site-packages/torchvision.libs/libnvjpeg.36e11081.so.13
+    /app/venv3/lib/python3.13/site-packages/torchvision.libs/libpng16.369abd48.so.16
+    /app/venv3/lib/python3.13/site-packages/torchvision.libs/libsharpyuv.830b1bc7.so.0
+    /app/venv3/lib/python3.13/site-packages/torchvision.libs/libwebp.91d1c503.so.7
+    /app/venv3/lib/python3.13/site-packages/torchvision.libs/libz.343cf889.so.1
+    /app/venv3/lib/python3.13/site-packages/torchvision/*
+Proceed (Y/n)? Y
+  Successfully uninstalled torchvision-0.27.1
+(venv3) root@c571f08e6ad4:/app# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu12
+1
+Looking in indexes: https://download.pytorch.org/whl/cu121
+Collecting torch
+  Downloading https://download-r2.pytorch.org/whl/cu121/torch-2.5.1%2Bcu121-cp313-cp313-linux_x86_64.whl (780.4
+ MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 780.4/780.4 MB 48.7 MB/s eta 0:00:00
+Collecting torchvision
+  Downloading https://download-r2.pytorch.org/whl/torchvision-0.2.0-py2.py3-none-any.whl (48 kB)
+Requirement already satisfied: filelock in ./venv3/lib/python3.13/site-packages (from torch) (3.29.4)
+Requirement already satisfied: typing-extensions>=4.8.0 in ./venv3/lib/python3.13/site-packages (from torch) (4
+.15.0)
+Requirement already satisfied: networkx in ./venv3/lib/python3.13/site-packages (from torch) (3.6.1)
+Requirement already satisfied: jinja2 in ./venv3/lib/python3.13/site-packages (from torch) (3.1.6)
+Requirement already satisfied: fsspec in ./venv3/lib/python3.13/site-packages (from torch) (2026.6.0)
+Collecting nvidia-cuda-nvrtc-cu12==12.1.105 (from torch)
+  Downloading https://download.pytorch.org/whl/cu121/nvidia_cuda_nvrtc_cu12-12.1.105-py3-none-manylinux1_x86_64
+.whl (23.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 23.7/23.7 MB 50.8 MB/s eta 0:00:00
+Collecting nvidia-cuda-runtime-cu12==12.1.105 (from torch)
+  Downloading https://download.pytorch.org/whl/cu121/nvidia_cuda_runtime_cu12-12.1.105-py3-none-manylinux1_x86_
+64.whl (823 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 823.6/823.6 kB 8.2 MB/s eta 0:00:00
+Collecting nvidia-cuda-cupti-cu12==12.1.105 (from torch)
+  Downloading https://download.pytorch.org/whl/cu121/nvidia_cuda_cupti_cu12-12.1.105-py3-none-manylinux1_x86_64
+.whl (14.1 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 14.1/14.1 MB 50.0 MB/s eta 0:00:00
+Collecting nvidia-cudnn-cu12==9.1.0.70 (from torch)
+  Downloading https://download.pytorch.org/whl/cu121/nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.w
+hl (664.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 664.8/664.8 MB 58.0 MB/s eta 0:00:00
+Collecting nvidia-cublas-cu12==12.1.3.1 (from torch)
+  Downloading https://download.pytorch.org/whl/cu121/nvidia_cublas_cu12-12.1.3.1-py3-none-manylinux1_x86_64.whl
+ (410.6 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 410.6/410.6 MB 59.5 MB/s eta 0:00:00
+Collecting nvidia-cufft-cu12==11.0.2.54 (from torch)
+  Downloading https://download.pytorch.org/whl/cu121/nvidia_cufft_cu12-11.0.2.54-py3-none-manylinux1_x86_64.whl
+ (121.6 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 121.6/121.6 MB 65.9 MB/s eta 0:00:00
+Collecting nvidia-curand-cu12==10.3.2.106 (from torch)
+  Downloading https://download.pytorch.org/whl/cu121/nvidia_curand_cu12-10.3.2.106-py3-none-manylinux1_x86_64.w
+hl (56.5 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 56.5/56.5 MB 42.7 MB/s eta 0:00:00
+Collecting nvidia-cusolver-cu12==11.4.5.107 (from torch)
+  Downloading https://download.pytorch.org/whl/cu121/nvidia_cusolver_cu12-11.4.5.107-py3-none-manylinux1_x86_64
+.whl (124.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 124.2/124.2 MB 58.6 MB/s eta 0:00:00
+Collecting nvidia-cusparse-cu12==12.1.0.106 (from torch)
+  Downloading https://download.pytorch.org/whl/cu121/nvidia_cusparse_cu12-12.1.0.106-py3-none-manylinux1_x86_64
+.whl (196.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 196.0/196.0 MB 55.8 MB/s eta 0:00:00
+Collecting nvidia-nccl-cu12==2.21.5 (from torch)
+  Downloading https://download.pytorch.org/whl/nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl (188.7
+ MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 188.7/188.7 MB 60.8 MB/s eta 0:00:00
+Collecting nvidia-nvtx-cu12==12.1.105 (from torch)
+  Downloading https://download.pytorch.org/whl/cu121/nvidia_nvtx_cu12-12.1.105-py3-none-manylinux1_x86_64.whl (
+99 kB)
+Requirement already satisfied: setuptools in ./venv3/lib/python3.13/site-packages (from torch) (81.0.0)
+Collecting sympy==1.13.1 (from torch)
+  Downloading sympy-1.13.1-py3-none-any.whl.metadata (12 kB)
+Collecting nvidia-nvjitlink-cu12 (from nvidia-cusolver-cu12==11.4.5.107->torch)
+  Downloading https://download.pytorch.org/whl/nvidia_nvjitlink_cu12-12.9.86-py3-none-manylinux2010_x86_64.many
+linux_2_12_x86_64.whl.metadata (1.7 kB)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in ./venv3/lib/python3.13/site-packages (from sympy==1.13.1->
+torch) (1.3.0)
+Requirement already satisfied: numpy in ./venv3/lib/python3.13/site-packages (from torchvision) (2.5.0)
+Requirement already satisfied: pillow>=4.1.1 in ./venv3/lib/python3.13/site-packages (from torchvision) (12.2.0
+)
+Requirement already satisfied: six in ./venv3/lib/python3.13/site-packages (from torchvision) (1.17.0)
+Requirement already satisfied: MarkupSafe>=2.0 in ./venv3/lib/python3.13/site-packages (from jinja2->torch) (3.
+0.3)
+Downloading sympy-1.13.1-py3-none-any.whl (6.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.2/6.2 MB 23.7 MB/s eta 0:00:00
+Downloading https://download.pytorch.org/whl/nvidia_nvjitlink_cu12-12.9.86-py3-none-manylinux2010_x86_64.manyli
+nux_2_12_x86_64.whl (39.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 39.7/39.7 MB 66.6 MB/s eta 0:00:00
+Installing collected packages: sympy, nvidia-nvtx-cu12, nvidia-nvjitlink-cu12, nvidia-nccl-cu12, nvidia-curand-
+cu12, nvidia-cufft-cu12, nvidia-cuda-runtime-cu12, nvidia-cuda-nvrtc-cu12, nvidia-cuda-cupti-cu12, nvidia-cubla
+s-cu12, nvidia-cusparse-cu12, nvidia-cudnn-cu12, nvidia-cusolver-cu12, torch, torchvision
+  Attempting uninstall: sympy
+    Found existing installation: sympy 1.14.0
+    Uninstalling sympy-1.14.0:
+      Successfully uninstalled sympy-1.14.0
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This
+ behaviour is the source of the following dependency conflicts.
+ultralytics 8.4.82 requires torchvision>=0.9.0, but you have torchvision 0.2.0 which is incompatible.
+Successfully installed nvidia-cublas-cu12-12.1.3.1 nvidia-cuda-cupti-cu12-12.1.105 nvidia-cuda-nvrtc-cu12-12.1.
+105 nvidia-cuda-runtime-cu12-12.1.105 nvidia-cudnn-cu12-9.1.0.70 nvidia-cufft-cu12-11.0.2.54 nvidia-curand-cu12
+-10.3.2.106 nvidia-cusolver-cu12-11.4.5.107 nvidia-cusparse-cu12-12.1.0.106 nvidia-nccl-cu12-2.21.5 nvidia-nvji
+tlink-cu12-12.9.86 nvidia-nvtx-cu12-12.1.105 sympy-1.13.1 torch-2.5.1+cu121 torchvision-0.2.0
+(venv3) root@c571f08e6ad4:/app# tmux capture-pane -S -100000 -p > tmux_output_sam2_concheck1.txt
+(venv3) root@c571f08e6ad4:/app# pip uninstall torchvision -ypip install torchvision==0.20.1 --index-url https:/
+/download.pytorch.org/whl/cu121
+
+Usage:
+  pip uninstall [options] <package> ...
+  pip uninstall [options] -r <requirements file> ...
+
+no such option: -p
+(venv3) root@c571f08e6ad4:/app# pip uninstall torchvision -y
+Found existing installation: torchvision 0.2.0
+Uninstalling torchvision-0.2.0:
+  Successfully uninstalled torchvision-0.2.0
+(venv3) root@c571f08e6ad4:/app# pip install torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu
+121
+Looking in indexes: https://download.pytorch.org/whl/cu121
+ERROR: Could not find a version that satisfies the requirement torchvision==0.20.1 (from versions: 0.1.6, 0.2.0
+)
+ERROR: No matching distribution found for torchvision==0.20.1
+(venv3) root@c571f08e6ad4:/app# tmux capture-pane -S -100000 -p > tmux_output_sam2_concheck2.txt
+

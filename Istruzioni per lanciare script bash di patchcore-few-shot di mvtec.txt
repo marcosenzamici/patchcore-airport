@@ -1,0 +1,4 @@
+root@c571f08e6ad4:/app# tmux attach -t test 
+(venv) root@c571f08e6ad4:/app# bash experiments/run_shot_study_mvtec_coreset_augmentations.sh
+se si vuole uscire durante l'addestramento fare ctrl + b e poi d
+tmux è utile perchè l'addestramento continua anche se non si ha vscode aperto

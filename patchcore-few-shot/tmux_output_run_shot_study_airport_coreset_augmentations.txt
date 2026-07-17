@@ -1,0 +1,1996 @@
+2026-07-04 11:57:49,343 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 11:59:13,743 - anomalib - INFO - Training on 170 examples
+2026-07-04 11:59:13,743 - anomalib - INFO -                         path  split label                                         image_path  l
+abel_index mask_path
+0    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+1    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+2    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+3    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+4    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+..                       ...    ...   ...                                                ...          ...       ...
+165                      NaN    NaN  good  /tmp/tmpc_ukd8d7/imgRAW_2025_10_22_19_42_50_62...            0
+166                      NaN    NaN  good  /tmp/tmpc_ukd8d7/imgRAW_2025_10_22_19_42_50_62...            0
+167                      NaN    NaN  good  /tmp/tmpc_ukd8d7/imgRAW_2025_10_22_19_42_50_62...            0
+168                      NaN    NaN  good  /tmp/tmpc_ukd8d7/imgRAW_2025_10_22_19_42_50_62...            0
+169                      NaN    NaN  good  /tmp/tmpc_ukd8d7/imgRAW_2025_10_22_19_42_50_62...            0
+
+[170 rows x 6 columns]
+2026-07-04 11:59:13,754 - anomalib.models - INFO - Loading the model.
+2026-07-04 11:59:13,755 - anomalib.models.components.base.anomaly_module - INFO - Initializing PatchcoreLightning model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `PrecisionRecallCurve` will save all targets
+ and predictions in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+Loading model antialiased_wide_resnet50_2 from antialias_cnn
+2026-07-04 11:59:15,203 - anomalib.utils.loggers - INFO - Loading the experiment logger(s)
+2026-07-04 11:59:15,204 - anomalib.utils.callbacks - INFO - Loading the callbacks
+/app/patchcore-few-shot/src/anomalib/utils/callbacks/__init__.py:142: UserWarning: Export option: None not found. Defaulting to no model ex
+port
+  warnings.warn(f"Export option: {config.optimization.export_mode} not found. Defaulting to no model export")
+2026-07-04 11:59:15,241 - pytorch_lightning.utilities.rank_zero - INFO - GPU available: True (cuda), used: True
+2026-07-04 11:59:15,241 - pytorch_lightning.utilities.rank_zero - INFO - TPU available: False, using: 0 TPU cores
+2026-07-04 11:59:15,241 - pytorch_lightning.utilities.rank_zero - INFO - IPU available: False, using: 0 IPUs
+2026-07-04 11:59:15,241 - pytorch_lightning.utilities.rank_zero - INFO - HPU available: False, using: 0 HPUs
+2026-07-04 11:59:15,241 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_train_batches=1.0)` was configured so 100% of the b
+atches per epoch will be used..
+2026-07-04 11:59:15,241 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_val_batches=1.0)` was configured so 100% of the bat
+ches will be used..
+2026-07-04 11:59:15,241 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_test_batches=1.0)` was configured so 100% of the ba
+tches will be used..
+2026-07-04 11:59:15,242 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_predict_batches=1.0)` was configured so 100% of the
+ batches will be used..
+2026-07-04 11:59:15,242 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(val_check_interval=1.0)` was configured so validation wil
+l run at the end of the training epoch..
+2026-07-04 11:59:15,242 - anomalib - INFO - Training the model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `ROC` will save all targets and predictions
+in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:613: UserWarning: Checkpoint directory results/patchc
+ore/airport/run.2026-07-04_11-32-36/weights exists and is not empty.
+  rank_zero_warn(f"Checkpoint directory {dirpath} exists and is not empty.")
+2026-07-04 11:59:15,591 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/core/optimizer.py:183: UserWarning: `LightningModule.configure_optimizers` returned
+ `None`, this fit will run with no optimizer
+  rank_zero_warn(
+2026-07-04 11:59:15,595 - pytorch_lightning.callbacks.model_summary - INFO -
+  | Name                  | Type                     | Params
+-------------------------------------------------------------------
+0 | image_threshold       | AnomalyScoreThreshold    | 0
+1 | pixel_threshold       | AnomalyScoreThreshold    | 0
+2 | model                 | PatchcoreModel           | 24.9 M
+3 | image_metrics         | AnomalibMetricCollection | 0
+4 | pixel_metrics         | AnomalibMetricCollection | 0
+5 | normalization_metrics | MinMax                   | 0
+-------------------------------------------------------------------
+24.9 M    Trainable params
+0         Non-trainable params
+24.9 M    Total params
+99.450    Total estimated model params size (MB)
+Epoch 0:  11%|█████████       2026-07-04 11:59:22,259 - anomalib.models.patchcore.lightning_model - INFO - Aggregating the embedding extrac
+ted from the training set.t/s]
+2026-07-04 11:59:22,260 - anomalib.models.patchcore.lightning_model - INFO - Applying core-set subsampling to get the embedding.
+100%|███████████████████████████████████████████████████████████████████████████████████████████████| 12544/12544 [00:46<00:00, 270.12it/s]
+Epoch 0: 100%|████████████████████████████████████████████| 56/56 [00:59<00:00,  1.07s/it, loss=nan, pixel_F1Score=0.620, pixel_AUPR=0.666]
+2026-07-04 12:00:15,994 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer.fit` stopped: `max_epochs=1` reached.
+Epoch 0: 100%|████████████████████████████████████████████| 56/56 [01:00<00:00,  1.08s/it, loss=nan, pixel_F1Score=0.620, pixel_AUPR=0.666]
+2026-07-04 12:00:16,356 - anomalib.utils.callbacks.timer - INFO - Training took 60.76 seconds
+2026-07-04 12:00:16,843 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Testing DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████| 50/50 [00:40<00:00,  1.24it/s]
+2026-07-04 12:00:59,104 - anomalib.utils.callbacks.timer - INFO - Testing took 42.24003195762634 seconds
+Throughput (batch_size=1) : 1.1837112256486495 FPS
+Testing DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████| 50/50 [00:41<00:00,  1.19it/s]
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       Test metric             DataLoader 0
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       image_AUROC          0.9967999458312988
+      image_F1Score         0.9803921580314636
+       pixel_AUPR           0.6655025482177734
+      pixel_F1Score          0.620435893535614
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+2026-07-04 12:01:00,579 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or
+ dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-07-04 12:01:00,583 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or
+ dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-07-04 12:01:00,611 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or
+ dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-07-04 12:01:00,617 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or
+ dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-07-04 12:01:00,664 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or
+ dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-07-04 12:01:00,668 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or
+ dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-07-04 12:01:00,704 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or
+ dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-07-04 12:01:00,710 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or
+ dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+/app/venv/lib/python3.8/site-packages/albumentations/__init__.py:13: UserWarning: A new version of Albumentations is available: 2.0.8 (you
+have 1.4.18). Upgrade using: pip install -U albumentations. To disable automatic update checks, set the environment variable NO_ALBUMENTATI
+ONS_UPDATE to 1.
+  check_for_updates()
+To use wandb logger install it using `pip install wandb`
+[4, 4, 1]
+[16, 16, 16]
+/app/patchcore-few-shot/src/anomalib/config/config.py:306: UserWarning: The seed value is now fixed to 0. Up to v0.3.7, the seed was not fi
+xed when the seed value was set to 0. If you want to use the random seed, please select `None` for the seed value (`null` in the YAML file)
+ or remove the `seed` key from the YAML file.
+  warn(
+Global seed set to 0
+/app/venv/lib/python3.8/site-packages/albumentations/core/composition.py:260: UserWarning: transforms is single transform, but a sequence i
+s expected! Transform will be wrapped into list.
+  super().__init__(transforms, p)
+
+
+
+k-shot: 1
+run: 0
+category: runway
+
+
+
+2026-07-04 12:01:08,653 - anomalib - INFO - Doing category: runway
+2026-07-04 12:01:08,661 - anomalib.data - INFO - Loading the datamodule
+2026-07-04 12:01:08,662 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 12:01:08,663 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 12:01:17,282 - anomalib - INFO - Training on 17 examples
+2026-07-04 12:01:17,282 - anomalib - INFO -                        path  split label                                         image_path  la
+bel_index mask_path
+0   datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+1                       NaN    NaN  good  /tmp/tmphizr5bqo/imgRAW_2025_10_22_19_39_45_18...            0
+2                       NaN    NaN  good  /tmp/tmphizr5bqo/imgRAW_2025_10_22_19_39_45_18...            0
+3                       NaN    NaN  good  /tmp/tmphizr5bqo/imgRAW_2025_10_22_19_39_45_18...            0
+4                       NaN    NaN  good  /tmp/tmphizr5bqo/imgRAW_2025_10_22_19_39_45_18...            0
+5                       NaN    NaN  good  /tmp/tmphizr5bqo/imgRAW_2025_10_22_19_39_45_18...            0
+6                       NaN    NaN  good  /tmp/tmphizr5bqo/imgRAW_2025_10_22_19_39_45_18...            0
+7                       NaN    NaN  good  /tmp/tmphizr5bqo/imgRAW_2025_10_22_19_39_45_18...            0
+8                       NaN    NaN  good  /tmp/tmphizr5bqo/imgRAW_2025_10_22_19_39_45_18...            0
+9                       NaN    NaN  good  /tmp/tmphizr5bqo/imgRAW_2025_10_22_19_39_45_18...            0
+10                      NaN    NaN  good  /tmp/tmphizr5bqo/imgRAW_2025_10_22_19_39_45_18...            0
+11                      NaN    NaN  good  /tmp/tmphizr5bqo/imgRAW_2025_10_22_19_39_45_18...            0
+12                      NaN    NaN  good  /tmp/tmphizr5bqo/imgRAW_2025_10_22_19_39_45_18...            0
+13                      NaN    NaN  good  /tmp/tmphizr5bqo/imgRAW_2025_10_22_19_39_45_18...            0
+14                      NaN    NaN  good  /tmp/tmphizr5bqo/imgRAW_2025_10_22_19_39_45_18...            0
+15                      NaN    NaN  good  /tmp/tmphizr5bqo/imgRAW_2025_10_22_19_39_45_18...            0
+16                      NaN    NaN  good  /tmp/tmphizr5bqo/imgRAW_2025_10_22_19_39_45_18...            0
+2026-07-04 12:01:17,296 - anomalib.models - INFO - Loading the model.
+2026-07-04 12:01:17,298 - anomalib.models.components.base.anomaly_module - INFO - Initializing PatchcoreLightning model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `PrecisionRecallCurve` will save all targets
+ and predictions in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+Loading model antialiased_wide_resnet50_2 from antialias_cnn
+2026-07-04 12:01:18,869 - anomalib.utils.loggers - INFO - Loading the experiment logger(s)
+2026-07-04 12:01:18,869 - anomalib.utils.callbacks - INFO - Loading the callbacks
+/app/patchcore-few-shot/src/anomalib/utils/callbacks/__init__.py:142: UserWarning: Export option: None not found. Defaulting to no model ex
+port
+  warnings.warn(f"Export option: {config.optimization.export_mode} not found. Defaulting to no model export")
+2026-07-04 12:01:18,929 - pytorch_lightning.utilities.rank_zero - INFO - GPU available: True (cuda), used: True
+2026-07-04 12:01:18,929 - pytorch_lightning.utilities.rank_zero - INFO - TPU available: False, using: 0 TPU cores
+2026-07-04 12:01:18,929 - pytorch_lightning.utilities.rank_zero - INFO - IPU available: False, using: 0 IPUs
+2026-07-04 12:01:18,929 - pytorch_lightning.utilities.rank_zero - INFO - HPU available: False, using: 0 HPUs
+2026-07-04 12:01:18,929 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_train_batches=1.0)` was configured so 100% of the b
+atches per epoch will be used..
+2026-07-04 12:01:18,929 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_val_batches=1.0)` was configured so 100% of the bat
+ches will be used..
+2026-07-04 12:01:18,929 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_test_batches=1.0)` was configured so 100% of the ba
+tches will be used..
+2026-07-04 12:01:18,929 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_predict_batches=1.0)` was configured so 100% of the
+ batches will be used..
+2026-07-04 12:01:18,930 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(val_check_interval=1.0)` was configured so validation wil
+l run at the end of the training epoch..
+2026-07-04 12:01:18,930 - anomalib - INFO - Training the model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `ROC` will save all targets and predictions
+in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+2026-07-04 12:01:19,708 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/core/optimizer.py:183: UserWarning: `LightningModule.configure_optimizers` returned
+ `None`, this fit will run with no optimizer
+  rank_zero_warn(
+2026-07-04 12:01:19,714 - pytorch_lightning.callbacks.model_summary - INFO -
+  | Name                  | Type                     | Params
+-------------------------------------------------------------------
+0 | image_threshold       | AnomalyScoreThreshold    | 0
+1 | pixel_threshold       | AnomalyScoreThreshold    | 0
+2 | model                 | PatchcoreModel           | 24.9 M
+3 | image_metrics         | AnomalibMetricCollection | 0
+4 | pixel_metrics         | AnomalibMetricCollection | 0
+5 | normalization_metrics | MinMax                   | 0
+-------------------------------------------------------------------
+24.9 M    Trainable params
+0         Non-trainable params
+24.9 M    Total params
+99.450    Total estimated model params size (MB)
+Epoch 0:   0%|                                                                                                      | 0/14 [00:00<?, ?it/s]
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/loops/optimization/optimizer_loop.py:138: UserWarning: `training_step` returned `No
+ne`. If this was on purpose, ignore this warning...
+  self.warning_cache.warn("`training_step` returned `None`. If this was on purpose, ignore this warning...")
+Epoch 0:   7%|██████          2026-07-04 12:01:23,645 - anomalib.models.patchcore.lightning_model - INFO - Aggregating the embedding extrac
+ted from the training set.t/s]
+2026-07-04 12:01:23,646 - anomalib.models.patchcore.lightning_model - INFO - Applying core-set subsampling to get the embedding.
+100%|████████████████████████████████████████████████████████████████████████████████████████████████| 3136/3136 [00:02<00:00, 1452.56it/s]
+Epoch 0: 100%|████████████████████████████████████████████| 14/14 [00:08<00:00,  1.64it/s, loss=nan, pixel_F1Score=0.595, pixel_AUPR=0.638]
+2026-07-04 12:01:28,638 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer.fit` stopped: `max_epochs=1` reached.
+Epoch 0: 100%|████████████████████████████████████████████| 14/14 [00:08<00:00,  1.58it/s, loss=nan, pixel_F1Score=0.595, pixel_AUPR=0.638]
+2026-07-04 12:01:28,849 - anomalib.utils.callbacks.timer - INFO - Training took  9.14 seconds
+2026-07-04 12:01:28,986 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Testing DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████| 13/13 [00:23<00:00,  1.77s/it]
+2026-07-04 12:01:53,181 - anomalib.utils.callbacks.timer - INFO - Testing took 24.173943042755127 seconds
+Throughput (batch_size=4) : 2.0683427569746375 FPS
+Testing DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████| 13/13 [00:23<00:00,  1.84s/it]
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       Test metric             DataLoader 0
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       image_AUROC          0.8960000276565552
+      image_F1Score         0.8771929740905762
+       pixel_AUPR           0.6379595994949341
+      pixel_F1Score         0.5949979424476624
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+
+k-shot: 1
+run: 1
+category: runway
+
+
+
+2026-07-04 12:01:54,166 - anomalib - INFO - Doing category: runway
+2026-07-04 12:01:54,176 - anomalib.data - INFO - Loading the datamodule
+2026-07-04 12:01:54,177 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 12:01:54,178 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 12:02:02,942 - anomalib - INFO - Training on 17 examples
+2026-07-04 12:02:02,943 - anomalib - INFO -                        path  split label                                         image_path  la
+bel_index mask_path
+0   datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+1                       NaN    NaN  good  /tmp/tmp617tplsd/imgRAW_2025_10_22_19_39_36_96...            0
+2                       NaN    NaN  good  /tmp/tmp617tplsd/imgRAW_2025_10_22_19_39_36_96...            0
+3                       NaN    NaN  good  /tmp/tmp617tplsd/imgRAW_2025_10_22_19_39_36_96...            0
+4                       NaN    NaN  good  /tmp/tmp617tplsd/imgRAW_2025_10_22_19_39_36_96...            0
+5                       NaN    NaN  good  /tmp/tmp617tplsd/imgRAW_2025_10_22_19_39_36_96...            0
+6                       NaN    NaN  good  /tmp/tmp617tplsd/imgRAW_2025_10_22_19_39_36_96...            0
+7                       NaN    NaN  good  /tmp/tmp617tplsd/imgRAW_2025_10_22_19_39_36_96...            0
+8                       NaN    NaN  good  /tmp/tmp617tplsd/imgRAW_2025_10_22_19_39_36_96...            0
+9                       NaN    NaN  good  /tmp/tmp617tplsd/imgRAW_2025_10_22_19_39_36_96...            0
+10                      NaN    NaN  good  /tmp/tmp617tplsd/imgRAW_2025_10_22_19_39_36_96...            0
+11                      NaN    NaN  good  /tmp/tmp617tplsd/imgRAW_2025_10_22_19_39_36_96...            0
+12                      NaN    NaN  good  /tmp/tmp617tplsd/imgRAW_2025_10_22_19_39_36_96...            0
+13                      NaN    NaN  good  /tmp/tmp617tplsd/imgRAW_2025_10_22_19_39_36_96...            0
+14                      NaN    NaN  good  /tmp/tmp617tplsd/imgRAW_2025_10_22_19_39_36_96...            0
+15                      NaN    NaN  good  /tmp/tmp617tplsd/imgRAW_2025_10_22_19_39_36_96...            0
+16                      NaN    NaN  good  /tmp/tmp617tplsd/imgRAW_2025_10_22_19_39_36_96...            0
+2026-07-04 12:02:02,952 - anomalib.models - INFO - Loading the model.
+2026-07-04 12:02:02,953 - anomalib.models.components.base.anomaly_module - INFO - Initializing PatchcoreLightning model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `PrecisionRecallCurve` will save all targets
+ and predictions in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+Loading model antialiased_wide_resnet50_2 from antialias_cnn
+2026-07-04 12:02:04,497 - anomalib.utils.loggers - INFO - Loading the experiment logger(s)
+2026-07-04 12:02:04,498 - anomalib.utils.callbacks - INFO - Loading the callbacks
+/app/patchcore-few-shot/src/anomalib/utils/callbacks/__init__.py:142: UserWarning: Export option: None not found. Defaulting to no model ex
+port
+  warnings.warn(f"Export option: {config.optimization.export_mode} not found. Defaulting to no model export")
+2026-07-04 12:02:04,540 - pytorch_lightning.utilities.rank_zero - INFO - GPU available: True (cuda), used: True
+2026-07-04 12:02:04,540 - pytorch_lightning.utilities.rank_zero - INFO - TPU available: False, using: 0 TPU cores
+2026-07-04 12:02:04,540 - pytorch_lightning.utilities.rank_zero - INFO - IPU available: False, using: 0 IPUs
+2026-07-04 12:02:04,540 - pytorch_lightning.utilities.rank_zero - INFO - HPU available: False, using: 0 HPUs
+2026-07-04 12:02:04,540 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_train_batches=1.0)` was configured so 100% of the b
+atches per epoch will be used..
+2026-07-04 12:02:04,540 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_val_batches=1.0)` was configured so 100% of the bat
+ches will be used..
+2026-07-04 12:02:04,540 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_test_batches=1.0)` was configured so 100% of the ba
+tches will be used..
+2026-07-04 12:02:04,540 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_predict_batches=1.0)` was configured so 100% of the
+ batches will be used..
+2026-07-04 12:02:04,540 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(val_check_interval=1.0)` was configured so validation wil
+l run at the end of the training epoch..
+2026-07-04 12:02:04,540 - anomalib - INFO - Training the model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `ROC` will save all targets and predictions
+in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:613: UserWarning: Checkpoint directory results/patchc
+ore/airport/run.2026-07-04_12-01-08/weights exists and is not empty.
+  rank_zero_warn(f"Checkpoint directory {dirpath} exists and is not empty.")
+2026-07-04 12:02:05,140 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/core/optimizer.py:183: UserWarning: `LightningModule.configure_optimizers` returned
+ `None`, this fit will run with no optimizer
+  rank_zero_warn(
+2026-07-04 12:02:05,144 - pytorch_lightning.callbacks.model_summary - INFO -
+  | Name                  | Type                     | Params
+-------------------------------------------------------------------
+0 | image_threshold       | AnomalyScoreThreshold    | 0
+1 | pixel_threshold       | AnomalyScoreThreshold    | 0
+2 | model                 | PatchcoreModel           | 24.9 M
+3 | image_metrics         | AnomalibMetricCollection | 0
+4 | pixel_metrics         | AnomalibMetricCollection | 0
+5 | normalization_metrics | MinMax                   | 0
+-------------------------------------------------------------------
+24.9 M    Trainable params
+0         Non-trainable params
+24.9 M    Total params
+99.450    Total estimated model params size (MB)
+Epoch 0:   7%|██████          2026-07-04 12:02:08,706 - anomalib.models.patchcore.lightning_model - INFO - Aggregating the embedding extrac
+ted from the training set.t/s]
+2026-07-04 12:02:08,707 - anomalib.models.patchcore.lightning_model - INFO - Applying core-set subsampling to get the embedding.
+100%|████████████████████████████████████████████████████████████████████████████████████████████████| 3136/3136 [00:02<00:00, 1184.49it/s]
+Epoch 0: 100%|████████████████████████████████████████████| 14/14 [00:09<00:00,  1.44it/s, loss=nan, pixel_F1Score=0.593, pixel_AUPR=0.629]
+2026-07-04 12:02:15,311 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer.fit` stopped: `max_epochs=1` reached.
+Epoch 0: 100%|████████████████████████████████████████████| 14/14 [00:10<00:00,  1.38it/s, loss=nan, pixel_F1Score=0.593, pixel_AUPR=0.629]
+2026-07-04 12:02:15,575 - anomalib.utils.callbacks.timer - INFO - Training took 10.43 seconds
+2026-07-04 12:02:15,998 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Testing DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████| 13/13 [00:23<00:00,  1.77s/it]
+2026-07-04 12:02:39,968 - anomalib.utils.callbacks.timer - INFO - Testing took 23.957194805145264 seconds
+Throughput (batch_size=4) : 2.087055701081562 FPS
+Testing DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████| 13/13 [00:23<00:00,  1.81s/it]
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       Test metric             DataLoader 0
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       image_AUROC          0.8575999736785889
+      image_F1Score         0.8771929740905762
+       pixel_AUPR            0.628571629524231
+      pixel_F1Score         0.5926487445831299
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+
+k-shot: 1
+run: 2
+category: runway
+
+
+
+2026-07-04 12:02:41,177 - anomalib - INFO - Doing category: runway
+2026-07-04 12:02:41,186 - anomalib.data - INFO - Loading the datamodule
+2026-07-04 12:02:41,187 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 12:02:41,187 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 12:02:50,015 - anomalib - INFO - Training on 17 examples
+2026-07-04 12:02:50,015 - anomalib - INFO -                        path  split label                                         image_path  la
+bel_index mask_path
+0   datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+1                       NaN    NaN  good  /tmp/tmp7i_xfydo/imgRAW_2025_10_22_19_39_38_27...            0
+2                       NaN    NaN  good  /tmp/tmp7i_xfydo/imgRAW_2025_10_22_19_39_38_27...            0
+3                       NaN    NaN  good  /tmp/tmp7i_xfydo/imgRAW_2025_10_22_19_39_38_27...            0
+4                       NaN    NaN  good  /tmp/tmp7i_xfydo/imgRAW_2025_10_22_19_39_38_27...            0
+5                       NaN    NaN  good  /tmp/tmp7i_xfydo/imgRAW_2025_10_22_19_39_38_27...            0
+6                       NaN    NaN  good  /tmp/tmp7i_xfydo/imgRAW_2025_10_22_19_39_38_27...            0
+7                       NaN    NaN  good  /tmp/tmp7i_xfydo/imgRAW_2025_10_22_19_39_38_27...            0
+8                       NaN    NaN  good  /tmp/tmp7i_xfydo/imgRAW_2025_10_22_19_39_38_27...            0
+9                       NaN    NaN  good  /tmp/tmp7i_xfydo/imgRAW_2025_10_22_19_39_38_27...            0
+10                      NaN    NaN  good  /tmp/tmp7i_xfydo/imgRAW_2025_10_22_19_39_38_27...            0
+11                      NaN    NaN  good  /tmp/tmp7i_xfydo/imgRAW_2025_10_22_19_39_38_27...            0
+12                      NaN    NaN  good  /tmp/tmp7i_xfydo/imgRAW_2025_10_22_19_39_38_27...            0
+13                      NaN    NaN  good  /tmp/tmp7i_xfydo/imgRAW_2025_10_22_19_39_38_27...            0
+14                      NaN    NaN  good  /tmp/tmp7i_xfydo/imgRAW_2025_10_22_19_39_38_27...            0
+15                      NaN    NaN  good  /tmp/tmp7i_xfydo/imgRAW_2025_10_22_19_39_38_27...            0
+16                      NaN    NaN  good  /tmp/tmp7i_xfydo/imgRAW_2025_10_22_19_39_38_27...            0
+2026-07-04 12:02:50,021 - anomalib.models - INFO - Loading the model.
+2026-07-04 12:02:50,022 - anomalib.models.components.base.anomaly_module - INFO - Initializing PatchcoreLightning model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `PrecisionRecallCurve` will save all targets
+ and predictions in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+Loading model antialiased_wide_resnet50_2 from antialias_cnn
+2026-07-04 12:02:51,645 - anomalib.utils.loggers - INFO - Loading the experiment logger(s)
+2026-07-04 12:02:51,645 - anomalib.utils.callbacks - INFO - Loading the callbacks
+/app/patchcore-few-shot/src/anomalib/utils/callbacks/__init__.py:142: UserWarning: Export option: None not found. Defaulting to no model ex
+port
+  warnings.warn(f"Export option: {config.optimization.export_mode} not found. Defaulting to no model export")
+2026-07-04 12:02:51,678 - pytorch_lightning.utilities.rank_zero - INFO - GPU available: True (cuda), used: True
+2026-07-04 12:02:51,678 - pytorch_lightning.utilities.rank_zero - INFO - TPU available: False, using: 0 TPU cores
+2026-07-04 12:02:51,678 - pytorch_lightning.utilities.rank_zero - INFO - IPU available: False, using: 0 IPUs
+2026-07-04 12:02:51,678 - pytorch_lightning.utilities.rank_zero - INFO - HPU available: False, using: 0 HPUs
+2026-07-04 12:02:51,678 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_train_batches=1.0)` was configured so 100% of the b
+atches per epoch will be used..
+2026-07-04 12:02:51,678 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_val_batches=1.0)` was configured so 100% of the bat
+ches will be used..
+2026-07-04 12:02:51,678 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_test_batches=1.0)` was configured so 100% of the ba
+tches will be used..
+2026-07-04 12:02:51,678 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_predict_batches=1.0)` was configured so 100% of the
+ batches will be used..
+2026-07-04 12:02:51,678 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(val_check_interval=1.0)` was configured so validation wil
+l run at the end of the training epoch..
+2026-07-04 12:02:51,678 - anomalib - INFO - Training the model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `ROC` will save all targets and predictions
+in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:613: UserWarning: Checkpoint directory results/patchc
+ore/airport/run.2026-07-04_12-01-08/weights exists and is not empty.
+  rank_zero_warn(f"Checkpoint directory {dirpath} exists and is not empty.")
+2026-07-04 12:02:52,364 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/core/optimizer.py:183: UserWarning: `LightningModule.configure_optimizers` returned
+ `None`, this fit will run with no optimizer
+  rank_zero_warn(
+2026-07-04 12:02:52,371 - pytorch_lightning.callbacks.model_summary - INFO -
+  | Name                  | Type                     | Params
+-------------------------------------------------------------------
+0 | image_threshold       | AnomalyScoreThreshold    | 0
+1 | pixel_threshold       | AnomalyScoreThreshold    | 0
+2 | model                 | PatchcoreModel           | 24.9 M
+3 | image_metrics         | AnomalibMetricCollection | 0
+4 | pixel_metrics         | AnomalibMetricCollection | 0
+5 | normalization_metrics | MinMax                   | 0
+-------------------------------------------------------------------
+24.9 M    Trainable params
+0         Non-trainable params
+24.9 M    Total params
+99.450    Total estimated model params size (MB)
+Epoch 0:   7%|██████          2026-07-04 12:02:55,989 - anomalib.models.patchcore.lightning_model - INFO - Aggregating the embedding extrac
+ted from the training set.t/s]
+2026-07-04 12:02:55,990 - anomalib.models.patchcore.lightning_model - INFO - Applying core-set subsampling to get the embedding.
+100%|████████████████████████████████████████████████████████████████████████████████████████████████| 3136/3136 [00:02<00:00, 1265.14it/s]
+Epoch 0: 100%|████████████████████████████████████████████| 14/14 [00:08<00:00,  1.58it/s, loss=nan, pixel_F1Score=0.603, pixel_AUPR=0.640]
+2026-07-04 12:03:01,623 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer.fit` stopped: `max_epochs=1` reached.
+Epoch 0: 100%|████████████████████████████████████████████| 14/14 [00:09<00:00,  1.52it/s, loss=nan, pixel_F1Score=0.603, pixel_AUPR=0.640]
+2026-07-04 12:03:01,865 - anomalib.utils.callbacks.timer - INFO - Training took  9.50 seconds
+2026-07-04 12:03:01,952 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Testing DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████| 13/13 [00:23<00:00,  1.82s/it]
+2026-07-04 12:03:26,896 - anomalib.utils.callbacks.timer - INFO - Testing took 24.935494422912598 seconds
+Throughput (batch_size=4) : 2.005173795714123 FPS
+Testing DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████| 13/13 [00:24<00:00,  1.89s/it]
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       Test metric             DataLoader 0
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       image_AUROC          0.8640000224113464
+      image_F1Score         0.8771929740905762
+       pixel_AUPR           0.6402556896209717
+      pixel_F1Score         0.6033148765563965
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+
+k-shot: 1
+run: 3
+category: runway
+
+
+
+2026-07-04 12:03:27,862 - anomalib - INFO - Doing category: runway
+2026-07-04 12:03:27,876 - anomalib.data - INFO - Loading the datamodule
+2026-07-04 12:03:27,877 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 12:03:27,877 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 12:03:36,173 - anomalib - INFO - Training on 17 examples
+2026-07-04 12:03:36,173 - anomalib - INFO -                        path  split label                                         image_path  la
+bel_index mask_path
+0   datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+1                       NaN    NaN  good  /tmp/tmp30o6uzor/imgRAW_2025_10_22_19_38_21_08...            0
+2                       NaN    NaN  good  /tmp/tmp30o6uzor/imgRAW_2025_10_22_19_38_21_08...            0
+3                       NaN    NaN  good  /tmp/tmp30o6uzor/imgRAW_2025_10_22_19_38_21_08...            0
+4                       NaN    NaN  good  /tmp/tmp30o6uzor/imgRAW_2025_10_22_19_38_21_08...            0
+5                       NaN    NaN  good  /tmp/tmp30o6uzor/imgRAW_2025_10_22_19_38_21_08...            0
+6                       NaN    NaN  good  /tmp/tmp30o6uzor/imgRAW_2025_10_22_19_38_21_08...            0
+7                       NaN    NaN  good  /tmp/tmp30o6uzor/imgRAW_2025_10_22_19_38_21_08...            0
+8                       NaN    NaN  good  /tmp/tmp30o6uzor/imgRAW_2025_10_22_19_38_21_08...            0
+9                       NaN    NaN  good  /tmp/tmp30o6uzor/imgRAW_2025_10_22_19_38_21_08...            0
+10                      NaN    NaN  good  /tmp/tmp30o6uzor/imgRAW_2025_10_22_19_38_21_08...            0
+11                      NaN    NaN  good  /tmp/tmp30o6uzor/imgRAW_2025_10_22_19_38_21_08...            0
+12                      NaN    NaN  good  /tmp/tmp30o6uzor/imgRAW_2025_10_22_19_38_21_08...            0
+13                      NaN    NaN  good  /tmp/tmp30o6uzor/imgRAW_2025_10_22_19_38_21_08...            0
+14                      NaN    NaN  good  /tmp/tmp30o6uzor/imgRAW_2025_10_22_19_38_21_08...            0
+15                      NaN    NaN  good  /tmp/tmp30o6uzor/imgRAW_2025_10_22_19_38_21_08...            0
+16                      NaN    NaN  good  /tmp/tmp30o6uzor/imgRAW_2025_10_22_19_38_21_08...            0
+2026-07-04 12:03:36,183 - anomalib.models - INFO - Loading the model.
+2026-07-04 12:03:36,184 - anomalib.models.components.base.anomaly_module - INFO - Initializing PatchcoreLightning model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `PrecisionRecallCurve` will save all targets
+ and predictions in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+Loading model antialiased_wide_resnet50_2 from antialias_cnn
+2026-07-04 12:03:37,874 - anomalib.utils.loggers - INFO - Loading the experiment logger(s)
+2026-07-04 12:03:37,875 - anomalib.utils.callbacks - INFO - Loading the callbacks
+/app/patchcore-few-shot/src/anomalib/utils/callbacks/__init__.py:142: UserWarning: Export option: None not found. Defaulting to no model ex
+port
+  warnings.warn(f"Export option: {config.optimization.export_mode} not found. Defaulting to no model export")
+2026-07-04 12:03:37,909 - pytorch_lightning.utilities.rank_zero - INFO - GPU available: True (cuda), used: True
+2026-07-04 12:03:37,909 - pytorch_lightning.utilities.rank_zero - INFO - TPU available: False, using: 0 TPU cores
+2026-07-04 12:03:37,909 - pytorch_lightning.utilities.rank_zero - INFO - IPU available: False, using: 0 IPUs
+2026-07-04 12:03:37,909 - pytorch_lightning.utilities.rank_zero - INFO - HPU available: False, using: 0 HPUs
+2026-07-04 12:03:37,909 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_train_batches=1.0)` was configured so 100% of the b
+atches per epoch will be used..
+2026-07-04 12:03:37,909 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_val_batches=1.0)` was configured so 100% of the bat
+ches will be used..
+2026-07-04 12:03:37,909 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_test_batches=1.0)` was configured so 100% of the ba
+tches will be used..
+2026-07-04 12:03:37,909 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_predict_batches=1.0)` was configured so 100% of the
+ batches will be used..
+2026-07-04 12:03:37,909 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(val_check_interval=1.0)` was configured so validation wil
+l run at the end of the training epoch..
+2026-07-04 12:03:37,909 - anomalib - INFO - Training the model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `ROC` will save all targets and predictions
+in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:613: UserWarning: Checkpoint directory results/patchc
+ore/airport/run.2026-07-04_12-01-08/weights exists and is not empty.
+  rank_zero_warn(f"Checkpoint directory {dirpath} exists and is not empty.")
+2026-07-04 12:03:38,251 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/core/optimizer.py:183: UserWarning: `LightningModule.configure_optimizers` returned
+ `None`, this fit will run with no optimizer
+  rank_zero_warn(
+2026-07-04 12:03:38,255 - pytorch_lightning.callbacks.model_summary - INFO -
+  | Name                  | Type                     | Params
+-------------------------------------------------------------------
+0 | image_threshold       | AnomalyScoreThreshold    | 0
+1 | pixel_threshold       | AnomalyScoreThreshold    | 0
+2 | model                 | PatchcoreModel           | 24.9 M
+3 | image_metrics         | AnomalibMetricCollection | 0
+4 | pixel_metrics         | AnomalibMetricCollection | 0
+5 | normalization_metrics | MinMax                   | 0
+-------------------------------------------------------------------
+24.9 M    Trainable params
+0         Non-trainable params
+24.9 M    Total params
+99.450    Total estimated model params size (MB)
+Epoch 0:   7%|██████          2026-07-04 12:03:41,759 - anomalib.models.patchcore.lightning_model - INFO - Aggregating the embedding extrac
+ted from the training set.t/s]
+2026-07-04 12:03:41,759 - anomalib.models.patchcore.lightning_model - INFO - Applying core-set subsampling to get the embedding.
+100%|████████████████████████████████████████████████████████████████████████████████████████████████| 3136/3136 [00:01<00:00, 2631.65it/s]
+Epoch 0: 100%|████████████████████████████████████████████| 14/14 [00:07<00:00,  1.82it/s, loss=nan, pixel_F1Score=0.579, pixel_AUPR=0.609]
+2026-07-04 12:03:46,352 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer.fit` stopped: `max_epochs=1` reached.
+Epoch 0: 100%|████████████████████████████████████████████| 14/14 [00:08<00:00,  1.73it/s, loss=nan, pixel_F1Score=0.579, pixel_AUPR=0.609]
+2026-07-04 12:03:46,656 - anomalib.utils.callbacks.timer - INFO - Training took  8.41 seconds
+2026-07-04 12:03:46,790 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Testing DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████| 13/13 [00:22<00:00,  1.73s/it]
+2026-07-04 12:04:10,353 - anomalib.utils.callbacks.timer - INFO - Testing took 23.553840398788452 seconds
+Throughput (batch_size=4) : 2.12279607713449 FPS
+Testing DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████| 13/13 [00:23<00:00,  1.78s/it]
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       Test metric             DataLoader 0
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       image_AUROC          0.8479999899864197
+      image_F1Score         0.8163265585899353
+       pixel_AUPR           0.6094275712966919
+      pixel_F1Score          0.578637957572937
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+
+k-shot: 1
+run: 4
+category: runway
+
+
+
+2026-07-04 12:04:11,316 - anomalib - INFO - Doing category: runway
+2026-07-04 12:04:11,327 - anomalib.data - INFO - Loading the datamodule
+2026-07-04 12:04:11,329 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 12:04:11,330 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 12:04:19,787 - anomalib - INFO - Training on 17 examples
+2026-07-04 12:04:19,787 - anomalib - INFO -                        path  split label                                         image_path  la
+bel_index mask_path
+0   datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+1                       NaN    NaN  good  /tmp/tmp02q7irgl/imgRAW_2025_10_22_19_38_52_47...            0
+2                       NaN    NaN  good  /tmp/tmp02q7irgl/imgRAW_2025_10_22_19_38_52_47...            0
+3                       NaN    NaN  good  /tmp/tmp02q7irgl/imgRAW_2025_10_22_19_38_52_47...            0
+4                       NaN    NaN  good  /tmp/tmp02q7irgl/imgRAW_2025_10_22_19_38_52_47...            0
+5                       NaN    NaN  good  /tmp/tmp02q7irgl/imgRAW_2025_10_22_19_38_52_47...            0
+6                       NaN    NaN  good  /tmp/tmp02q7irgl/imgRAW_2025_10_22_19_38_52_47...            0
+7                       NaN    NaN  good  /tmp/tmp02q7irgl/imgRAW_2025_10_22_19_38_52_47...            0
+8                       NaN    NaN  good  /tmp/tmp02q7irgl/imgRAW_2025_10_22_19_38_52_47...            0
+9                       NaN    NaN  good  /tmp/tmp02q7irgl/imgRAW_2025_10_22_19_38_52_47...            0
+10                      NaN    NaN  good  /tmp/tmp02q7irgl/imgRAW_2025_10_22_19_38_52_47...            0
+11                      NaN    NaN  good  /tmp/tmp02q7irgl/imgRAW_2025_10_22_19_38_52_47...            0
+12                      NaN    NaN  good  /tmp/tmp02q7irgl/imgRAW_2025_10_22_19_38_52_47...            0
+13                      NaN    NaN  good  /tmp/tmp02q7irgl/imgRAW_2025_10_22_19_38_52_47...            0
+14                      NaN    NaN  good  /tmp/tmp02q7irgl/imgRAW_2025_10_22_19_38_52_47...            0
+15                      NaN    NaN  good  /tmp/tmp02q7irgl/imgRAW_2025_10_22_19_38_52_47...            0
+16                      NaN    NaN  good  /tmp/tmp02q7irgl/imgRAW_2025_10_22_19_38_52_47...            0
+2026-07-04 12:04:19,793 - anomalib.models - INFO - Loading the model.
+2026-07-04 12:04:19,794 - anomalib.models.components.base.anomaly_module - INFO - Initializing PatchcoreLightning model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `PrecisionRecallCurve` will save all targets
+ and predictions in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+Loading model antialiased_wide_resnet50_2 from antialias_cnn
+2026-07-04 12:04:21,279 - anomalib.utils.loggers - INFO - Loading the experiment logger(s)
+2026-07-04 12:04:21,279 - anomalib.utils.callbacks - INFO - Loading the callbacks
+/app/patchcore-few-shot/src/anomalib/utils/callbacks/__init__.py:142: UserWarning: Export option: None not found. Defaulting to no model ex
+port
+  warnings.warn(f"Export option: {config.optimization.export_mode} not found. Defaulting to no model export")
+2026-07-04 12:04:21,307 - pytorch_lightning.utilities.rank_zero - INFO - GPU available: True (cuda), used: True
+2026-07-04 12:04:21,307 - pytorch_lightning.utilities.rank_zero - INFO - TPU available: False, using: 0 TPU cores
+2026-07-04 12:04:21,307 - pytorch_lightning.utilities.rank_zero - INFO - IPU available: False, using: 0 IPUs
+2026-07-04 12:04:21,307 - pytorch_lightning.utilities.rank_zero - INFO - HPU available: False, using: 0 HPUs
+2026-07-04 12:04:21,308 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_train_batches=1.0)` was configured so 100% of the b
+atches per epoch will be used..
+2026-07-04 12:04:21,308 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_val_batches=1.0)` was configured so 100% of the bat
+ches will be used..
+2026-07-04 12:04:21,308 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_test_batches=1.0)` was configured so 100% of the ba
+tches will be used..
+2026-07-04 12:04:21,308 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_predict_batches=1.0)` was configured so 100% of the
+ batches will be used..
+2026-07-04 12:04:21,308 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(val_check_interval=1.0)` was configured so validation wil
+l run at the end of the training epoch..
+2026-07-04 12:04:21,308 - anomalib - INFO - Training the model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `ROC` will save all targets and predictions
+in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:613: UserWarning: Checkpoint directory results/patchc
+ore/airport/run.2026-07-04_12-01-08/weights exists and is not empty.
+  rank_zero_warn(f"Checkpoint directory {dirpath} exists and is not empty.")
+2026-07-04 12:04:21,625 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/core/optimizer.py:183: UserWarning: `LightningModule.configure_optimizers` returned
+ `None`, this fit will run with no optimizer
+  rank_zero_warn(
+2026-07-04 12:04:21,629 - pytorch_lightning.callbacks.model_summary - INFO -
+  | Name                  | Type                     | Params
+-------------------------------------------------------------------
+0 | image_threshold       | AnomalyScoreThreshold    | 0
+1 | pixel_threshold       | AnomalyScoreThreshold    | 0
+2 | model                 | PatchcoreModel           | 24.9 M
+3 | image_metrics         | AnomalibMetricCollection | 0
+4 | pixel_metrics         | AnomalibMetricCollection | 0
+5 | normalization_metrics | MinMax                   | 0
+-------------------------------------------------------------------
+24.9 M    Trainable params
+0         Non-trainable params
+24.9 M    Total params
+99.450    Total estimated model params size (MB)
+Epoch 0:   7%|██████          2026-07-04 12:04:24,953 - anomalib.models.patchcore.lightning_model - INFO - Aggregating the embedding extrac
+ted from the training set.t/s]
+2026-07-04 12:04:24,953 - anomalib.models.patchcore.lightning_model - INFO - Applying core-set subsampling to get the embedding.
+100%|████████████████████████████████████████████████████████████████████████████████████████████████| 3136/3136 [00:02<00:00, 1536.05it/s]
+Epoch 0: 100%|████████████████████████████████████████████| 14/14 [00:08<00:00,  1.57it/s, loss=nan, pixel_F1Score=0.574, pixel_AUPR=0.599]
+2026-07-04 12:04:30,889 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer.fit` stopped: `max_epochs=1` reached.
+Epoch 0: 100%|████████████████████████████████████████████| 14/14 [00:09<00:00,  1.51it/s, loss=nan, pixel_F1Score=0.574, pixel_AUPR=0.599]
+2026-07-04 12:04:31,141 - anomalib.utils.callbacks.timer - INFO - Training took  9.52 seconds
+2026-07-04 12:04:31,279 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Testing DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████| 13/13 [00:24<00:00,  1.85s/it]
+2026-07-04 12:04:55,937 - anomalib.utils.callbacks.timer - INFO - Testing took 24.648849725723267 seconds
+Throughput (batch_size=4) : 2.0284922240335033 FPS
+Testing DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████| 13/13 [00:24<00:00,  1.87s/it]
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       Test metric             DataLoader 0
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       image_AUROC          0.8336000442504883
+      image_F1Score         0.8148148655891418
+       pixel_AUPR           0.5987811088562012
+      pixel_F1Score         0.5738205313682556
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+
+k-shot: 5
+run: 0
+category: runway
+
+
+
+2026-07-04 12:04:56,830 - anomalib - INFO - Doing category: runway
+2026-07-04 12:04:56,842 - anomalib.data - INFO - Loading the datamodule
+2026-07-04 12:04:56,843 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 12:04:56,844 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 12:05:39,338 - anomalib - INFO - Training on 85 examples
+2026-07-04 12:05:39,338 - anomalib - INFO -                        path  split label                                         image_path  la
+bel_index mask_path
+0   datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+1   datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+2   datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+3   datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+4   datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+..                      ...    ...   ...                                                ...          ...       ...
+80                      NaN    NaN  good  /tmp/tmplnrds1sw/imgRAW_2025_10_22_19_39_47_65...            0
+81                      NaN    NaN  good  /tmp/tmplnrds1sw/imgRAW_2025_10_22_19_39_47_65...            0
+82                      NaN    NaN  good  /tmp/tmplnrds1sw/imgRAW_2025_10_22_19_39_47_65...            0
+83                      NaN    NaN  good  /tmp/tmplnrds1sw/imgRAW_2025_10_22_19_39_47_65...            0
+84                      NaN    NaN  good  /tmp/tmplnrds1sw/imgRAW_2025_10_22_19_39_47_65...            0
+
+[85 rows x 6 columns]
+2026-07-04 12:05:39,346 - anomalib.models - INFO - Loading the model.
+2026-07-04 12:05:39,347 - anomalib.models.components.base.anomaly_module - INFO - Initializing PatchcoreLightning model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `PrecisionRecallCurve` will save all targets
+ and predictions in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+Loading model antialiased_wide_resnet50_2 from antialias_cnn
+2026-07-04 12:05:41,120 - anomalib.utils.loggers - INFO - Loading the experiment logger(s)
+2026-07-04 12:05:41,121 - anomalib.utils.callbacks - INFO - Loading the callbacks
+/app/patchcore-few-shot/src/anomalib/utils/callbacks/__init__.py:142: UserWarning: Export option: None not found. Defaulting to no model ex
+port
+  warnings.warn(f"Export option: {config.optimization.export_mode} not found. Defaulting to no model export")
+2026-07-04 12:05:41,152 - pytorch_lightning.utilities.rank_zero - INFO - GPU available: True (cuda), used: True
+2026-07-04 12:05:41,152 - pytorch_lightning.utilities.rank_zero - INFO - TPU available: False, using: 0 TPU cores
+2026-07-04 12:05:41,152 - pytorch_lightning.utilities.rank_zero - INFO - IPU available: False, using: 0 IPUs
+2026-07-04 12:05:41,152 - pytorch_lightning.utilities.rank_zero - INFO - HPU available: False, using: 0 HPUs
+2026-07-04 12:05:41,152 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_train_batches=1.0)` was configured so 100% of the b
+atches per epoch will be used..
+2026-07-04 12:05:41,152 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_val_batches=1.0)` was configured so 100% of the bat
+ches will be used..
+2026-07-04 12:05:41,152 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_test_batches=1.0)` was configured so 100% of the ba
+tches will be used..
+2026-07-04 12:05:41,152 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_predict_batches=1.0)` was configured so 100% of the
+ batches will be used..
+2026-07-04 12:05:41,152 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(val_check_interval=1.0)` was configured so validation wil
+l run at the end of the training epoch..
+2026-07-04 12:05:41,153 - anomalib - INFO - Training the model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `ROC` will save all targets and predictions
+in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:613: UserWarning: Checkpoint directory results/patchc
+ore/airport/run.2026-07-04_12-01-08/weights exists and is not empty.
+  rank_zero_warn(f"Checkpoint directory {dirpath} exists and is not empty.")
+2026-07-04 12:05:41,571 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/core/optimizer.py:183: UserWarning: `LightningModule.configure_optimizers` returned
+ `None`, this fit will run with no optimizer
+  rank_zero_warn(
+2026-07-04 12:05:41,579 - pytorch_lightning.callbacks.model_summary - INFO -
+  | Name                  | Type                     | Params
+-------------------------------------------------------------------
+0 | image_threshold       | AnomalyScoreThreshold    | 0
+1 | pixel_threshold       | AnomalyScoreThreshold    | 0
+2 | model                 | PatchcoreModel           | 24.9 M
+3 | image_metrics         | AnomalibMetricCollection | 0
+4 | pixel_metrics         | AnomalibMetricCollection | 0
+5 | normalization_metrics | MinMax                   | 0
+-------------------------------------------------------------------
+24.9 M    Trainable params
+0         Non-trainable params
+24.9 M    Total params
+99.450    Total estimated model params size (MB)
+Epoch 0:  19%|███████████████▊2026-07-04 12:05:48,154 - anomalib.models.patchcore.lightning_model - INFO - Aggregating the embedding extrac
+ted from the training set.t/s]
+2026-07-04 12:05:48,155 - anomalib.models.patchcore.lightning_model - INFO - Applying core-set subsampling to get the embedding.
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████| 3136/3136 [00:06<00:00, 496.90it/s]
+Epoch 0: 100%|████████████████████████████████████████████| 16/16 [00:16<00:00,  1.01s/it, loss=nan, pixel_F1Score=0.622, pixel_AUPR=0.665]
+2026-07-04 12:05:58,194 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer.fit` stopped: `max_epochs=1` reached.
+Epoch 0: 100%|████████████████████████████████████████████| 16/16 [00:16<00:00,  1.04s/it, loss=nan, pixel_F1Score=0.622, pixel_AUPR=0.665]
+2026-07-04 12:05:58,500 - anomalib.utils.callbacks.timer - INFO - Training took 16.93 seconds
+2026-07-04 12:05:58,566 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Testing DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████| 13/13 [00:24<00:00,  1.89s/it]
+2026-07-04 12:06:23,912 - anomalib.utils.callbacks.timer - INFO - Testing took 25.335743188858032 seconds
+Throughput (batch_size=4) : 1.9734964799449275 FPS
+Testing DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████| 13/13 [00:25<00:00,  1.93s/it]
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       Test metric             DataLoader 0
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       image_AUROC          0.9664000272750854
+      image_F1Score         0.8979592323303223
+       pixel_AUPR           0.6649064421653748
+      pixel_F1Score         0.6219965219497681
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+
+k-shot: 5
+run: 1
+category: runway
+
+
+
+2026-07-04 12:06:24,992 - anomalib - INFO - Doing category: runway
+2026-07-04 12:06:25,002 - anomalib.data - INFO - Loading the datamodule
+2026-07-04 12:06:25,003 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 12:06:25,004 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 12:07:07,170 - anomalib - INFO - Training on 85 examples
+2026-07-04 12:07:07,171 - anomalib - INFO -                        path  split label                                         image_path  la
+bel_index mask_path
+0   datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+1   datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+2   datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+3   datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+4   datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+..                      ...    ...   ...                                                ...          ...       ...
+80                      NaN    NaN  good  /tmp/tmph5l3qror/imgRAW_2025_10_22_19_40_27_81...            0
+81                      NaN    NaN  good  /tmp/tmph5l3qror/imgRAW_2025_10_22_19_40_27_81...            0
+82                      NaN    NaN  good  /tmp/tmph5l3qror/imgRAW_2025_10_22_19_40_27_81...            0
+83                      NaN    NaN  good  /tmp/tmph5l3qror/imgRAW_2025_10_22_19_40_27_81...            0
+84                      NaN    NaN  good  /tmp/tmph5l3qror/imgRAW_2025_10_22_19_40_27_81...            0
+
+[85 rows x 6 columns]
+2026-07-04 12:07:07,185 - anomalib.models - INFO - Loading the model.
+2026-07-04 12:07:07,186 - anomalib.models.components.base.anomaly_module - INFO - Initializing PatchcoreLightning model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `PrecisionRecallCurve` will save all targets
+ and predictions in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+Loading model antialiased_wide_resnet50_2 from antialias_cnn
+2026-07-04 12:07:09,081 - anomalib.utils.loggers - INFO - Loading the experiment logger(s)
+2026-07-04 12:07:09,082 - anomalib.utils.callbacks - INFO - Loading the callbacks
+/app/patchcore-few-shot/src/anomalib/utils/callbacks/__init__.py:142: UserWarning: Export option: None not found. Defaulting to no model ex
+port
+  warnings.warn(f"Export option: {config.optimization.export_mode} not found. Defaulting to no model export")
+2026-07-04 12:07:09,111 - pytorch_lightning.utilities.rank_zero - INFO - GPU available: True (cuda), used: True
+2026-07-04 12:07:09,111 - pytorch_lightning.utilities.rank_zero - INFO - TPU available: False, using: 0 TPU cores
+2026-07-04 12:07:09,111 - pytorch_lightning.utilities.rank_zero - INFO - IPU available: False, using: 0 IPUs
+2026-07-04 12:07:09,111 - pytorch_lightning.utilities.rank_zero - INFO - HPU available: False, using: 0 HPUs
+2026-07-04 12:07:09,111 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_train_batches=1.0)` was configured so 100% of the b
+atches per epoch will be used..
+2026-07-04 12:07:09,111 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_val_batches=1.0)` was configured so 100% of the bat
+ches will be used..
+2026-07-04 12:07:09,111 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_test_batches=1.0)` was configured so 100% of the ba
+tches will be used..
+2026-07-04 12:07:09,111 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_predict_batches=1.0)` was configured so 100% of the
+ batches will be used..
+2026-07-04 12:07:09,111 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(val_check_interval=1.0)` was configured so validation wil
+l run at the end of the training epoch..
+2026-07-04 12:07:09,111 - anomalib - INFO - Training the model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `ROC` will save all targets and predictions
+in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:613: UserWarning: Checkpoint directory results/patchc
+ore/airport/run.2026-07-04_12-01-08/weights exists and is not empty.
+  rank_zero_warn(f"Checkpoint directory {dirpath} exists and is not empty.")
+2026-07-04 12:07:09,773 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/core/optimizer.py:183: UserWarning: `LightningModule.configure_optimizers` returned
+ `None`, this fit will run with no optimizer
+  rank_zero_warn(
+2026-07-04 12:07:09,778 - pytorch_lightning.callbacks.model_summary - INFO -
+  | Name                  | Type                     | Params
+-------------------------------------------------------------------
+0 | image_threshold       | AnomalyScoreThreshold    | 0
+1 | pixel_threshold       | AnomalyScoreThreshold    | 0
+2 | model                 | PatchcoreModel           | 24.9 M
+3 | image_metrics         | AnomalibMetricCollection | 0
+4 | pixel_metrics         | AnomalibMetricCollection | 0
+5 | normalization_metrics | MinMax                   | 0
+-------------------------------------------------------------------
+24.9 M    Trainable params
+0         Non-trainable params
+24.9 M    Total params
+99.450    Total estimated model params size (MB)
+Epoch 0:  19%|███████████████▊2026-07-04 12:07:15,968 - anomalib.models.patchcore.lightning_model - INFO - Aggregating the embedding extrac
+ted from the training set.t/s]
+2026-07-04 12:07:15,969 - anomalib.models.patchcore.lightning_model - INFO - Applying core-set subsampling to get the embedding.
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████| 3136/3136 [00:05<00:00, 552.71it/s]
+Epoch 0: 100%|████████████████████████████████████████████| 16/16 [00:14<00:00,  1.10it/s, loss=nan, pixel_F1Score=0.616, pixel_AUPR=0.672]
+2026-07-04 12:07:24,708 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer.fit` stopped: `max_epochs=1` reached.
+Epoch 0: 100%|████████████████████████████████████████████| 16/16 [00:14<00:00,  1.07it/s, loss=nan, pixel_F1Score=0.616, pixel_AUPR=0.672]
+2026-07-04 12:07:25,009 - anomalib.utils.callbacks.timer - INFO - Training took 15.23 seconds
+2026-07-04 12:07:25,087 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Testing DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████| 13/13 [00:24<00:00,  1.85s/it]
+2026-07-04 12:07:50,204 - anomalib.utils.callbacks.timer - INFO - Testing took 25.10366201400757 seconds
+Throughput (batch_size=4) : 1.9917412834868693 FPS
+Testing DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████| 13/13 [00:24<00:00,  1.91s/it]
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       Test metric             DataLoader 0
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       image_AUROC          0.9983999729156494
+      image_F1Score         0.9803921580314636
+       pixel_AUPR           0.6724027991294861
+      pixel_F1Score         0.6161907315254211
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+
+k-shot: 5
+run: 2
+category: runway
+
+
+
+2026-07-04 12:07:51,365 - anomalib - INFO - Doing category: runway
+2026-07-04 12:07:51,379 - anomalib.data - INFO - Loading the datamodule
+2026-07-04 12:07:51,380 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 12:07:51,381 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 12:08:33,748 - anomalib - INFO - Training on 85 examples
+2026-07-04 12:08:33,748 - anomalib - INFO -                        path  split label                                         image_path  la
+bel_index mask_path
+0   datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+1   datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+2   datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+3   datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+4   datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+..                      ...    ...   ...                                                ...          ...       ...
+80                      NaN    NaN  good  /tmp/tmp2_eloxhw/imgRAW_2025_10_22_19_42_24_80...            0
+81                      NaN    NaN  good  /tmp/tmp2_eloxhw/imgRAW_2025_10_22_19_42_24_80...            0
+82                      NaN    NaN  good  /tmp/tmp2_eloxhw/imgRAW_2025_10_22_19_42_24_80...            0
+83                      NaN    NaN  good  /tmp/tmp2_eloxhw/imgRAW_2025_10_22_19_42_24_80...            0
+84                      NaN    NaN  good  /tmp/tmp2_eloxhw/imgRAW_2025_10_22_19_42_24_80...            0
+
+[85 rows x 6 columns]
+2026-07-04 12:08:33,760 - anomalib.models - INFO - Loading the model.
+2026-07-04 12:08:33,762 - anomalib.models.components.base.anomaly_module - INFO - Initializing PatchcoreLightning model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `PrecisionRecallCurve` will save all targets
+ and predictions in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+Loading model antialiased_wide_resnet50_2 from antialias_cnn
+2026-07-04 12:08:35,273 - anomalib.utils.loggers - INFO - Loading the experiment logger(s)
+2026-07-04 12:08:35,273 - anomalib.utils.callbacks - INFO - Loading the callbacks
+/app/patchcore-few-shot/src/anomalib/utils/callbacks/__init__.py:142: UserWarning: Export option: None not found. Defaulting to no model ex
+port
+  warnings.warn(f"Export option: {config.optimization.export_mode} not found. Defaulting to no model export")
+2026-07-04 12:08:35,314 - pytorch_lightning.utilities.rank_zero - INFO - GPU available: True (cuda), used: True
+2026-07-04 12:08:35,314 - pytorch_lightning.utilities.rank_zero - INFO - TPU available: False, using: 0 TPU cores
+2026-07-04 12:08:35,314 - pytorch_lightning.utilities.rank_zero - INFO - IPU available: False, using: 0 IPUs
+2026-07-04 12:08:35,314 - pytorch_lightning.utilities.rank_zero - INFO - HPU available: False, using: 0 HPUs
+2026-07-04 12:08:35,314 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_train_batches=1.0)` was configured so 100% of the b
+atches per epoch will be used..
+2026-07-04 12:08:35,314 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_val_batches=1.0)` was configured so 100% of the bat
+ches will be used..
+2026-07-04 12:08:35,314 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_test_batches=1.0)` was configured so 100% of the ba
+tches will be used..
+2026-07-04 12:08:35,314 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_predict_batches=1.0)` was configured so 100% of the
+ batches will be used..
+2026-07-04 12:08:35,314 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(val_check_interval=1.0)` was configured so validation wil
+l run at the end of the training epoch..
+2026-07-04 12:08:35,314 - anomalib - INFO - Training the model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `ROC` will save all targets and predictions
+in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:613: UserWarning: Checkpoint directory results/patchc
+ore/airport/run.2026-07-04_12-01-08/weights exists and is not empty.
+  rank_zero_warn(f"Checkpoint directory {dirpath} exists and is not empty.")
+2026-07-04 12:08:35,660 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/core/optimizer.py:183: UserWarning: `LightningModule.configure_optimizers` returned
+ `None`, this fit will run with no optimizer
+  rank_zero_warn(
+2026-07-04 12:08:35,667 - pytorch_lightning.callbacks.model_summary - INFO -
+  | Name                  | Type                     | Params
+-------------------------------------------------------------------
+0 | image_threshold       | AnomalyScoreThreshold    | 0
+1 | pixel_threshold       | AnomalyScoreThreshold    | 0
+2 | model                 | PatchcoreModel           | 24.9 M
+3 | image_metrics         | AnomalibMetricCollection | 0
+4 | pixel_metrics         | AnomalibMetricCollection | 0
+5 | normalization_metrics | MinMax                   | 0
+-------------------------------------------------------------------
+24.9 M    Trainable params
+0         Non-trainable params
+24.9 M    Total params
+99.450    Total estimated model params size (MB)
+Epoch 0:  19%|███████████████▊2026-07-04 12:08:41,977 - anomalib.models.patchcore.lightning_model - INFO - Aggregating the embedding extrac
+ted from the training set.t/s]
+2026-07-04 12:08:41,977 - anomalib.models.patchcore.lightning_model - INFO - Applying core-set subsampling to get the embedding.
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████| 3136/3136 [00:06<00:00, 480.61it/s]
+Epoch 0: 100%|████████████████████████████████████████████| 16/16 [00:15<00:00,  1.00it/s, loss=nan, pixel_F1Score=0.595, pixel_AUPR=0.643]
+2026-07-04 12:08:52,013 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer.fit` stopped: `max_epochs=1` reached.
+Epoch 0: 100%|████████████████████████████████████████████| 16/16 [00:16<00:00,  1.02s/it, loss=nan, pixel_F1Score=0.595, pixel_AUPR=0.643]
+2026-07-04 12:08:52,256 - anomalib.utils.callbacks.timer - INFO - Training took 16.60 seconds
+2026-07-04 12:08:52,301 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Testing DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████| 13/13 [00:23<00:00,  1.79s/it]
+2026-07-04 12:09:16,479 - anomalib.utils.callbacks.timer - INFO - Testing took 24.16858434677124 seconds
+Throughput (batch_size=4) : 2.0688013531367493 FPS
+Testing DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████| 13/13 [00:23<00:00,  1.83s/it]
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       Test metric             DataLoader 0
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       image_AUROC          0.9104000329971313
+      image_F1Score         0.8771929740905762
+       pixel_AUPR           0.6427433490753174
+      pixel_F1Score         0.5948691368103027
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+
+k-shot: 5
+run: 3
+category: runway
+
+
+
+2026-07-04 12:09:17,606 - anomalib - INFO - Doing category: runway
+2026-07-04 12:09:17,617 - anomalib.data - INFO - Loading the datamodule
+2026-07-04 12:09:17,618 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 12:09:17,619 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 12:10:00,584 - anomalib - INFO - Training on 85 examples
+2026-07-04 12:10:00,584 - anomalib - INFO -                        path  split label                                         image_path  la
+bel_index mask_path
+0   datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+1   datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+2   datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+3   datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+4   datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+..                      ...    ...   ...                                                ...          ...       ...
+80                      NaN    NaN  good  /tmp/tmpzdzfy209/imgRAW_2025_10_22_19_42_59_18...            0
+81                      NaN    NaN  good  /tmp/tmpzdzfy209/imgRAW_2025_10_22_19_42_59_18...            0
+82                      NaN    NaN  good  /tmp/tmpzdzfy209/imgRAW_2025_10_22_19_42_59_18...            0
+83                      NaN    NaN  good  /tmp/tmpzdzfy209/imgRAW_2025_10_22_19_42_59_18...            0
+84                      NaN    NaN  good  /tmp/tmpzdzfy209/imgRAW_2025_10_22_19_42_59_18...            0
+
+[85 rows x 6 columns]
+2026-07-04 12:10:00,595 - anomalib.models - INFO - Loading the model.
+2026-07-04 12:10:00,597 - anomalib.models.components.base.anomaly_module - INFO - Initializing PatchcoreLightning model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `PrecisionRecallCurve` will save all targets
+ and predictions in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+Loading model antialiased_wide_resnet50_2 from antialias_cnn
+2026-07-04 12:10:02,042 - anomalib.utils.loggers - INFO - Loading the experiment logger(s)
+2026-07-04 12:10:02,042 - anomalib.utils.callbacks - INFO - Loading the callbacks
+/app/patchcore-few-shot/src/anomalib/utils/callbacks/__init__.py:142: UserWarning: Export option: None not found. Defaulting to no model ex
+port
+  warnings.warn(f"Export option: {config.optimization.export_mode} not found. Defaulting to no model export")
+2026-07-04 12:10:02,080 - pytorch_lightning.utilities.rank_zero - INFO - GPU available: True (cuda), used: True
+2026-07-04 12:10:02,080 - pytorch_lightning.utilities.rank_zero - INFO - TPU available: False, using: 0 TPU cores
+2026-07-04 12:10:02,080 - pytorch_lightning.utilities.rank_zero - INFO - IPU available: False, using: 0 IPUs
+2026-07-04 12:10:02,080 - pytorch_lightning.utilities.rank_zero - INFO - HPU available: False, using: 0 HPUs
+2026-07-04 12:10:02,080 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_train_batches=1.0)` was configured so 100% of the b
+atches per epoch will be used..
+2026-07-04 12:10:02,080 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_val_batches=1.0)` was configured so 100% of the bat
+ches will be used..
+2026-07-04 12:10:02,080 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_test_batches=1.0)` was configured so 100% of the ba
+tches will be used..
+2026-07-04 12:10:02,080 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_predict_batches=1.0)` was configured so 100% of the
+ batches will be used..
+2026-07-04 12:10:02,080 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(val_check_interval=1.0)` was configured so validation wil
+l run at the end of the training epoch..
+2026-07-04 12:10:02,080 - anomalib - INFO - Training the model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `ROC` will save all targets and predictions
+in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:613: UserWarning: Checkpoint directory results/patchc
+ore/airport/run.2026-07-04_12-01-08/weights exists and is not empty.
+  rank_zero_warn(f"Checkpoint directory {dirpath} exists and is not empty.")
+2026-07-04 12:10:02,484 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/core/optimizer.py:183: UserWarning: `LightningModule.configure_optimizers` returned
+ `None`, this fit will run with no optimizer
+  rank_zero_warn(
+2026-07-04 12:10:02,488 - pytorch_lightning.callbacks.model_summary - INFO -
+  | Name                  | Type                     | Params
+-------------------------------------------------------------------
+0 | image_threshold       | AnomalyScoreThreshold    | 0
+1 | pixel_threshold       | AnomalyScoreThreshold    | 0
+2 | model                 | PatchcoreModel           | 24.9 M
+3 | image_metrics         | AnomalibMetricCollection | 0
+4 | pixel_metrics         | AnomalibMetricCollection | 0
+5 | normalization_metrics | MinMax                   | 0
+-------------------------------------------------------------------
+24.9 M    Trainable params
+0         Non-trainable params
+24.9 M    Total params
+99.450    Total estimated model params size (MB)
+Epoch 0:  19%|███████████████▊2026-07-04 12:10:08,730 - anomalib.models.patchcore.lightning_model - INFO - Aggregating the embedding extrac
+ted from the training set.t/s]
+2026-07-04 12:10:08,730 - anomalib.models.patchcore.lightning_model - INFO - Applying core-set subsampling to get the embedding.
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████| 3136/3136 [00:06<00:00, 462.00it/s]
+Epoch 0: 100%|████████████████████████████████████████████| 16/16 [00:15<00:00,  1.02it/s, loss=nan, pixel_F1Score=0.597, pixel_AUPR=0.640]
+2026-07-04 12:10:18,497 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer.fit` stopped: `max_epochs=1` reached.
+Epoch 0: 100%|████████████████████████████████████████████| 16/16 [00:15<00:00,  1.00it/s, loss=nan, pixel_F1Score=0.597, pixel_AUPR=0.640]
+2026-07-04 12:10:18,769 - anomalib.utils.callbacks.timer - INFO - Training took 16.28 seconds
+2026-07-04 12:10:18,912 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Testing DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████| 13/13 [00:23<00:00,  1.78s/it]
+2026-07-04 12:10:42,684 - anomalib.utils.callbacks.timer - INFO - Testing took 23.76346731185913 seconds
+Throughput (batch_size=4) : 2.1040700561002543 FPS
+Testing DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████| 13/13 [00:23<00:00,  1.80s/it]
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       Test metric             DataLoader 0
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       image_AUROC          0.9088000059127808
+      image_F1Score         0.8771929740905762
+       pixel_AUPR           0.6403520703315735
+      pixel_F1Score         0.5969518423080444
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+
+k-shot: 5
+run: 4
+category: runway
+
+
+
+2026-07-04 12:10:43,774 - anomalib - INFO - Doing category: runway
+2026-07-04 12:10:43,784 - anomalib.data - INFO - Loading the datamodule
+2026-07-04 12:10:43,785 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 12:10:43,786 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 12:11:26,308 - anomalib - INFO - Training on 85 examples
+2026-07-04 12:11:26,308 - anomalib - INFO -                        path  split label                                         image_path  la
+bel_index mask_path
+0   datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+1   datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+2   datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+3   datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+4   datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+..                      ...    ...   ...                                                ...          ...       ...
+80                      NaN    NaN  good  /tmp/tmphkzol3kg/imgRAW_2025_10_22_19_42_59_18...            0
+81                      NaN    NaN  good  /tmp/tmphkzol3kg/imgRAW_2025_10_22_19_42_59_18...            0
+82                      NaN    NaN  good  /tmp/tmphkzol3kg/imgRAW_2025_10_22_19_42_59_18...            0
+83                      NaN    NaN  good  /tmp/tmphkzol3kg/imgRAW_2025_10_22_19_42_59_18...            0
+84                      NaN    NaN  good  /tmp/tmphkzol3kg/imgRAW_2025_10_22_19_42_59_18...            0
+
+[85 rows x 6 columns]
+2026-07-04 12:11:26,315 - anomalib.models - INFO - Loading the model.
+2026-07-04 12:11:26,316 - anomalib.models.components.base.anomaly_module - INFO - Initializing PatchcoreLightning model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `PrecisionRecallCurve` will save all targets
+ and predictions in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+Loading model antialiased_wide_resnet50_2 from antialias_cnn
+2026-07-04 12:11:28,243 - anomalib.utils.loggers - INFO - Loading the experiment logger(s)
+2026-07-04 12:11:28,243 - anomalib.utils.callbacks - INFO - Loading the callbacks
+/app/patchcore-few-shot/src/anomalib/utils/callbacks/__init__.py:142: UserWarning: Export option: None not found. Defaulting to no model ex
+port
+  warnings.warn(f"Export option: {config.optimization.export_mode} not found. Defaulting to no model export")
+2026-07-04 12:11:28,278 - pytorch_lightning.utilities.rank_zero - INFO - GPU available: True (cuda), used: True
+2026-07-04 12:11:28,278 - pytorch_lightning.utilities.rank_zero - INFO - TPU available: False, using: 0 TPU cores
+2026-07-04 12:11:28,278 - pytorch_lightning.utilities.rank_zero - INFO - IPU available: False, using: 0 IPUs
+2026-07-04 12:11:28,278 - pytorch_lightning.utilities.rank_zero - INFO - HPU available: False, using: 0 HPUs
+2026-07-04 12:11:28,278 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_train_batches=1.0)` was configured so 100% of the b
+atches per epoch will be used..
+2026-07-04 12:11:28,278 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_val_batches=1.0)` was configured so 100% of the bat
+ches will be used..
+2026-07-04 12:11:28,278 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_test_batches=1.0)` was configured so 100% of the ba
+tches will be used..
+2026-07-04 12:11:28,278 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_predict_batches=1.0)` was configured so 100% of the
+ batches will be used..
+2026-07-04 12:11:28,278 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(val_check_interval=1.0)` was configured so validation wil
+l run at the end of the training epoch..
+2026-07-04 12:11:28,278 - anomalib - INFO - Training the model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `ROC` will save all targets and predictions
+in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:613: UserWarning: Checkpoint directory results/patchc
+ore/airport/run.2026-07-04_12-01-08/weights exists and is not empty.
+  rank_zero_warn(f"Checkpoint directory {dirpath} exists and is not empty.")
+2026-07-04 12:11:28,907 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/core/optimizer.py:183: UserWarning: `LightningModule.configure_optimizers` returned
+ `None`, this fit will run with no optimizer
+  rank_zero_warn(
+2026-07-04 12:11:28,911 - pytorch_lightning.callbacks.model_summary - INFO -
+  | Name                  | Type                     | Params
+-------------------------------------------------------------------
+0 | image_threshold       | AnomalyScoreThreshold    | 0
+1 | pixel_threshold       | AnomalyScoreThreshold    | 0
+2 | model                 | PatchcoreModel           | 24.9 M
+3 | image_metrics         | AnomalibMetricCollection | 0
+4 | pixel_metrics         | AnomalibMetricCollection | 0
+5 | normalization_metrics | MinMax                   | 0
+-------------------------------------------------------------------
+24.9 M    Trainable params
+0         Non-trainable params
+24.9 M    Total params
+99.450    Total estimated model params size (MB)
+Epoch 0:  19%|███████████████▊2026-07-04 12:11:35,165 - anomalib.models.patchcore.lightning_model - INFO - Aggregating the embedding extrac
+ted from the training set.t/s]
+2026-07-04 12:11:35,166 - anomalib.models.patchcore.lightning_model - INFO - Applying core-set subsampling to get the embedding.
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████| 3136/3136 [00:06<00:00, 499.33it/s]
+Epoch 0: 100%|████████████████████████████████████████████| 16/16 [00:16<00:00,  1.05s/it, loss=nan, pixel_F1Score=0.596, pixel_AUPR=0.635]
+2026-07-04 12:11:46,120 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer.fit` stopped: `max_epochs=1` reached.
+Epoch 0: 100%|████████████████████████████████████████████| 16/16 [00:17<00:00,  1.07s/it, loss=nan, pixel_F1Score=0.596, pixel_AUPR=0.635]
+2026-07-04 12:11:46,404 - anomalib.utils.callbacks.timer - INFO - Training took 17.50 seconds
+2026-07-04 12:11:46,509 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Testing DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████| 13/13 [00:23<00:00,  1.81s/it]
+2026-07-04 12:12:11,500 - anomalib.utils.callbacks.timer - INFO - Testing took 24.978691816329956 seconds
+Throughput (batch_size=4) : 2.0017061088568386 FPS
+Testing DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████| 13/13 [00:24<00:00,  1.90s/it]
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       Test metric             DataLoader 0
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       image_AUROC          0.8767999410629272
+      image_F1Score         0.8771929740905762
+       pixel_AUPR           0.6348748207092285
+      pixel_F1Score         0.5955677032470703
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+
+k-shot: 10
+run: 0
+category: runway
+
+
+
+2026-07-04 12:12:12,663 - anomalib - INFO - Doing category: runway
+2026-07-04 12:12:12,672 - anomalib.data - INFO - Loading the datamodule
+2026-07-04 12:12:12,673 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 12:12:12,674 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 12:13:37,830 - anomalib - INFO - Training on 170 examples
+2026-07-04 12:13:37,831 - anomalib - INFO -                         path  split label                                         image_path  l
+abel_index mask_path
+0    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+1    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+2    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+3    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+4    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+..                       ...    ...   ...                                                ...          ...       ...
+165                      NaN    NaN  good  /tmp/tmp9vkusp11/imgRAW_2025_10_22_19_42_59_18...            0
+166                      NaN    NaN  good  /tmp/tmp9vkusp11/imgRAW_2025_10_22_19_42_59_18...            0
+167                      NaN    NaN  good  /tmp/tmp9vkusp11/imgRAW_2025_10_22_19_42_59_18...            0
+168                      NaN    NaN  good  /tmp/tmp9vkusp11/imgRAW_2025_10_22_19_42_59_18...            0
+169                      NaN    NaN  good  /tmp/tmp9vkusp11/imgRAW_2025_10_22_19_42_59_18...            0
+
+[170 rows x 6 columns]
+2026-07-04 12:13:37,842 - anomalib.models - INFO - Loading the model.
+2026-07-04 12:13:37,844 - anomalib.models.components.base.anomaly_module - INFO - Initializing PatchcoreLightning model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `PrecisionRecallCurve` will save all targets
+ and predictions in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+Loading model antialiased_wide_resnet50_2 from antialias_cnn
+2026-07-04 12:13:39,501 - anomalib.utils.loggers - INFO - Loading the experiment logger(s)
+2026-07-04 12:13:39,502 - anomalib.utils.callbacks - INFO - Loading the callbacks
+/app/patchcore-few-shot/src/anomalib/utils/callbacks/__init__.py:142: UserWarning: Export option: None not found. Defaulting to no model ex
+port
+  warnings.warn(f"Export option: {config.optimization.export_mode} not found. Defaulting to no model export")
+2026-07-04 12:13:39,527 - pytorch_lightning.utilities.rank_zero - INFO - GPU available: True (cuda), used: True
+2026-07-04 12:13:39,527 - pytorch_lightning.utilities.rank_zero - INFO - TPU available: False, using: 0 TPU cores
+2026-07-04 12:13:39,527 - pytorch_lightning.utilities.rank_zero - INFO - IPU available: False, using: 0 IPUs
+2026-07-04 12:13:39,527 - pytorch_lightning.utilities.rank_zero - INFO - HPU available: False, using: 0 HPUs
+2026-07-04 12:13:39,527 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_train_batches=1.0)` was configured so 100% of the b
+atches per epoch will be used..
+2026-07-04 12:13:39,527 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_val_batches=1.0)` was configured so 100% of the bat
+ches will be used..
+2026-07-04 12:13:39,527 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_test_batches=1.0)` was configured so 100% of the ba
+tches will be used..
+2026-07-04 12:13:39,527 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_predict_batches=1.0)` was configured so 100% of the
+ batches will be used..
+2026-07-04 12:13:39,527 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(val_check_interval=1.0)` was configured so validation wil
+l run at the end of the training epoch..
+2026-07-04 12:13:39,527 - anomalib - INFO - Training the model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `ROC` will save all targets and predictions
+in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:613: UserWarning: Checkpoint directory results/patchc
+ore/airport/run.2026-07-04_12-01-08/weights exists and is not empty.
+  rank_zero_warn(f"Checkpoint directory {dirpath} exists and is not empty.")
+2026-07-04 12:13:39,893 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/core/optimizer.py:183: UserWarning: `LightningModule.configure_optimizers` returned
+ `None`, this fit will run with no optimizer
+  rank_zero_warn(
+2026-07-04 12:13:39,899 - pytorch_lightning.callbacks.model_summary - INFO -
+  | Name                  | Type                     | Params
+-------------------------------------------------------------------
+0 | image_threshold       | AnomalyScoreThreshold    | 0
+1 | pixel_threshold       | AnomalyScoreThreshold    | 0
+2 | model                 | PatchcoreModel           | 24.9 M
+3 | image_metrics         | AnomalibMetricCollection | 0
+4 | pixel_metrics         | AnomalibMetricCollection | 0
+5 | normalization_metrics | MinMax                   | 0
+-------------------------------------------------------------------
+24.9 M    Trainable params
+0         Non-trainable params
+24.9 M    Total params
+99.450    Total estimated model params size (MB)
+Epoch 0:  11%|█████████       2026-07-04 12:13:46,828 - anomalib.models.patchcore.lightning_model - INFO - Aggregating the embedding extrac
+ted from the training set.t/s]
+2026-07-04 12:13:46,829 - anomalib.models.patchcore.lightning_model - INFO - Applying core-set subsampling to get the embedding.
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████| 3136/3136 [00:11<00:00, 275.22it/s]
+Epoch 0: 100%|████████████████████████████████████████████| 56/56 [00:23<00:00,  2.40it/s, loss=nan, pixel_F1Score=0.622, pixel_AUPR=0.668]
+2026-07-04 12:14:03,686 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer.fit` stopped: `max_epochs=1` reached.
+Epoch 0: 100%|████████████████████████████████████████████| 56/56 [00:23<00:00,  2.36it/s, loss=nan, pixel_F1Score=0.622, pixel_AUPR=0.668]
+2026-07-04 12:14:03,967 - anomalib.utils.callbacks.timer - INFO - Training took 24.07 seconds
+2026-07-04 12:14:04,035 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Testing DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████| 50/50 [00:43<00:00,  1.16it/s]
+2026-07-04 12:14:51,286 - anomalib.utils.callbacks.timer - INFO - Testing took 47.23850226402283 seconds
+Throughput (batch_size=1) : 1.058458621751866 FPS
+Testing DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████| 50/50 [00:46<00:00,  1.07it/s]
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       Test metric             DataLoader 0
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       image_AUROC          0.9871999621391296
+      image_F1Score          0.943396270275116
+       pixel_AUPR           0.6684403419494629
+      pixel_F1Score         0.6216078400611877
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+
+k-shot: 10
+run: 1
+category: runway
+
+
+
+2026-07-04 12:14:52,591 - anomalib - INFO - Doing category: runway
+2026-07-04 12:14:52,602 - anomalib.data - INFO - Loading the datamodule
+2026-07-04 12:14:52,603 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 12:14:52,604 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 12:16:17,580 - anomalib - INFO - Training on 170 examples
+2026-07-04 12:16:17,580 - anomalib - INFO -                         path  split label                                         image_path  l
+abel_index mask_path
+0    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+1    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+2    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+3    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+4    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+..                       ...    ...   ...                                                ...          ...       ...
+165                      NaN    NaN  good  /tmp/tmp0am9xeso/imgRAW_2025_10_22_19_42_36_87...            0
+166                      NaN    NaN  good  /tmp/tmp0am9xeso/imgRAW_2025_10_22_19_42_36_87...            0
+167                      NaN    NaN  good  /tmp/tmp0am9xeso/imgRAW_2025_10_22_19_42_36_87...            0
+168                      NaN    NaN  good  /tmp/tmp0am9xeso/imgRAW_2025_10_22_19_42_36_87...            0
+169                      NaN    NaN  good  /tmp/tmp0am9xeso/imgRAW_2025_10_22_19_42_36_87...            0
+
+[170 rows x 6 columns]
+2026-07-04 12:16:17,590 - anomalib.models - INFO - Loading the model.
+2026-07-04 12:16:17,592 - anomalib.models.components.base.anomaly_module - INFO - Initializing PatchcoreLightning model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `PrecisionRecallCurve` will save all targets
+ and predictions in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+Loading model antialiased_wide_resnet50_2 from antialias_cnn
+2026-07-04 12:16:19,088 - anomalib.utils.loggers - INFO - Loading the experiment logger(s)
+2026-07-04 12:16:19,088 - anomalib.utils.callbacks - INFO - Loading the callbacks
+/app/patchcore-few-shot/src/anomalib/utils/callbacks/__init__.py:142: UserWarning: Export option: None not found. Defaulting to no model ex
+port
+  warnings.warn(f"Export option: {config.optimization.export_mode} not found. Defaulting to no model export")
+2026-07-04 12:16:19,119 - pytorch_lightning.utilities.rank_zero - INFO - GPU available: True (cuda), used: True
+2026-07-04 12:16:19,119 - pytorch_lightning.utilities.rank_zero - INFO - TPU available: False, using: 0 TPU cores
+2026-07-04 12:16:19,119 - pytorch_lightning.utilities.rank_zero - INFO - IPU available: False, using: 0 IPUs
+2026-07-04 12:16:19,119 - pytorch_lightning.utilities.rank_zero - INFO - HPU available: False, using: 0 HPUs
+2026-07-04 12:16:19,120 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_train_batches=1.0)` was configured so 100% of the b
+atches per epoch will be used..
+2026-07-04 12:16:19,120 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_val_batches=1.0)` was configured so 100% of the bat
+ches will be used..
+2026-07-04 12:16:19,120 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_test_batches=1.0)` was configured so 100% of the ba
+tches will be used..
+2026-07-04 12:16:19,120 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_predict_batches=1.0)` was configured so 100% of the
+ batches will be used..
+2026-07-04 12:16:19,120 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(val_check_interval=1.0)` was configured so validation wil
+l run at the end of the training epoch..
+2026-07-04 12:16:19,120 - anomalib - INFO - Training the model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `ROC` will save all targets and predictions
+in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:613: UserWarning: Checkpoint directory results/patchc
+ore/airport/run.2026-07-04_12-01-08/weights exists and is not empty.
+  rank_zero_warn(f"Checkpoint directory {dirpath} exists and is not empty.")
+2026-07-04 12:16:19,537 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/core/optimizer.py:183: UserWarning: `LightningModule.configure_optimizers` returned
+ `None`, this fit will run with no optimizer
+  rank_zero_warn(
+2026-07-04 12:16:19,544 - pytorch_lightning.callbacks.model_summary - INFO -
+  | Name                  | Type                     | Params
+-------------------------------------------------------------------
+0 | image_threshold       | AnomalyScoreThreshold    | 0
+1 | pixel_threshold       | AnomalyScoreThreshold    | 0
+2 | model                 | PatchcoreModel           | 24.9 M
+3 | image_metrics         | AnomalibMetricCollection | 0
+4 | pixel_metrics         | AnomalibMetricCollection | 0
+5 | normalization_metrics | MinMax                   | 0
+-------------------------------------------------------------------
+24.9 M    Trainable params
+0         Non-trainable params
+24.9 M    Total params
+99.450    Total estimated model params size (MB)
+Epoch 0:  11%|█████████       2026-07-04 12:16:26,407 - anomalib.models.patchcore.lightning_model - INFO - Aggregating the embedding extrac
+ted from the training set.t/s]
+2026-07-04 12:16:26,408 - anomalib.models.patchcore.lightning_model - INFO - Applying core-set subsampling to get the embedding.
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████| 3136/3136 [00:11<00:00, 275.59it/s]
+Epoch 0: 100%|████████████████████████████████████████████| 56/56 [00:23<00:00,  2.35it/s, loss=nan, pixel_F1Score=0.628, pixel_AUPR=0.678]
+2026-07-04 12:16:43,732 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer.fit` stopped: `max_epochs=1` reached.
+Epoch 0: 100%|████████████████████████████████████████████| 56/56 [00:24<00:00,  2.32it/s, loss=nan, pixel_F1Score=0.628, pixel_AUPR=0.678]
+2026-07-04 12:16:44,037 - anomalib.utils.callbacks.timer - INFO - Training took 24.50 seconds
+2026-07-04 12:16:44,122 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Testing DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████| 50/50 [00:32<00:00,  1.56it/s]
+2026-07-04 12:17:17,311 - anomalib.utils.callbacks.timer - INFO - Testing took 33.17966365814209 seconds
+Throughput (batch_size=1) : 1.5069471624294268 FPS
+Testing DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████| 50/50 [00:32<00:00,  1.52it/s]
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       Test metric             DataLoader 0
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       image_AUROC                  1.0
+      image_F1Score                 1.0
+       pixel_AUPR           0.6779417991638184
+      pixel_F1Score         0.6275268793106079
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+
+k-shot: 10
+run: 2
+category: runway
+
+
+
+2026-07-04 12:17:18,671 - anomalib - INFO - Doing category: runway
+2026-07-04 12:17:18,684 - anomalib.data - INFO - Loading the datamodule
+2026-07-04 12:17:18,685 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 12:17:18,686 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 12:18:44,256 - anomalib - INFO - Training on 170 examples
+2026-07-04 12:18:44,256 - anomalib - INFO -                         path  split label                                         image_path  l
+abel_index mask_path
+0    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+1    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+2    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+3    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+4    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+..                       ...    ...   ...                                                ...          ...       ...
+165                      NaN    NaN  good  /tmp/tmp8oq4m7uk/imgRAW_2025_10_22_19_42_18_05...            0
+166                      NaN    NaN  good  /tmp/tmp8oq4m7uk/imgRAW_2025_10_22_19_42_18_05...            0
+167                      NaN    NaN  good  /tmp/tmp8oq4m7uk/imgRAW_2025_10_22_19_42_18_05...            0
+168                      NaN    NaN  good  /tmp/tmp8oq4m7uk/imgRAW_2025_10_22_19_42_18_05...            0
+169                      NaN    NaN  good  /tmp/tmp8oq4m7uk/imgRAW_2025_10_22_19_42_18_05...            0
+
+[170 rows x 6 columns]
+2026-07-04 12:18:44,263 - anomalib.models - INFO - Loading the model.
+2026-07-04 12:18:44,264 - anomalib.models.components.base.anomaly_module - INFO - Initializing PatchcoreLightning model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `PrecisionRecallCurve` will save all targets
+ and predictions in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+Loading model antialiased_wide_resnet50_2 from antialias_cnn
+2026-07-04 12:18:45,854 - anomalib.utils.loggers - INFO - Loading the experiment logger(s)
+2026-07-04 12:18:45,854 - anomalib.utils.callbacks - INFO - Loading the callbacks
+/app/patchcore-few-shot/src/anomalib/utils/callbacks/__init__.py:142: UserWarning: Export option: None not found. Defaulting to no model ex
+port
+  warnings.warn(f"Export option: {config.optimization.export_mode} not found. Defaulting to no model export")
+2026-07-04 12:18:45,883 - pytorch_lightning.utilities.rank_zero - INFO - GPU available: True (cuda), used: True
+2026-07-04 12:18:45,883 - pytorch_lightning.utilities.rank_zero - INFO - TPU available: False, using: 0 TPU cores
+2026-07-04 12:18:45,883 - pytorch_lightning.utilities.rank_zero - INFO - IPU available: False, using: 0 IPUs
+2026-07-04 12:18:45,883 - pytorch_lightning.utilities.rank_zero - INFO - HPU available: False, using: 0 HPUs
+2026-07-04 12:18:45,883 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_train_batches=1.0)` was configured so 100% of the b
+atches per epoch will be used..
+2026-07-04 12:18:45,883 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_val_batches=1.0)` was configured so 100% of the bat
+ches will be used..
+2026-07-04 12:18:45,883 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_test_batches=1.0)` was configured so 100% of the ba
+tches will be used..
+2026-07-04 12:18:45,883 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_predict_batches=1.0)` was configured so 100% of the
+ batches will be used..
+2026-07-04 12:18:45,883 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(val_check_interval=1.0)` was configured so validation wil
+l run at the end of the training epoch..
+2026-07-04 12:18:45,883 - anomalib - INFO - Training the model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `ROC` will save all targets and predictions
+in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:613: UserWarning: Checkpoint directory results/patchc
+ore/airport/run.2026-07-04_12-01-08/weights exists and is not empty.
+  rank_zero_warn(f"Checkpoint directory {dirpath} exists and is not empty.")
+2026-07-04 12:18:46,213 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/core/optimizer.py:183: UserWarning: `LightningModule.configure_optimizers` returned
+ `None`, this fit will run with no optimizer
+  rank_zero_warn(
+2026-07-04 12:18:46,220 - pytorch_lightning.callbacks.model_summary - INFO -
+  | Name                  | Type                     | Params
+-------------------------------------------------------------------
+0 | image_threshold       | AnomalyScoreThreshold    | 0
+1 | pixel_threshold       | AnomalyScoreThreshold    | 0
+2 | model                 | PatchcoreModel           | 24.9 M
+3 | image_metrics         | AnomalibMetricCollection | 0
+4 | pixel_metrics         | AnomalibMetricCollection | 0
+5 | normalization_metrics | MinMax                   | 0
+-------------------------------------------------------------------
+24.9 M    Trainable params
+0         Non-trainable params
+24.9 M    Total params
+99.450    Total estimated model params size (MB)
+Epoch 0:  11%|█████████       2026-07-04 12:18:52,809 - anomalib.models.patchcore.lightning_model - INFO - Aggregating the embedding extrac
+ted from the training set.t/s]
+2026-07-04 12:18:52,809 - anomalib.models.patchcore.lightning_model - INFO - Applying core-set subsampling to get the embedding.
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████| 3136/3136 [00:09<00:00, 317.01it/s]
+Epoch 0: 100%|████████████████████████████████████████████| 56/56 [00:22<00:00,  2.50it/s, loss=nan, pixel_F1Score=0.611, pixel_AUPR=0.664]
+2026-07-04 12:19:09,025 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer.fit` stopped: `max_epochs=1` reached.
+Epoch 0: 100%|████████████████████████████████████████████| 56/56 [00:22<00:00,  2.46it/s, loss=nan, pixel_F1Score=0.611, pixel_AUPR=0.664]
+2026-07-04 12:19:09,321 - anomalib.utils.callbacks.timer - INFO - Training took 23.11 seconds
+2026-07-04 12:19:09,386 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Testing DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████| 50/50 [00:22<00:00,  2.27it/s]
+2026-07-04 12:19:33,197 - anomalib.utils.callbacks.timer - INFO - Testing took 23.800147771835327 seconds
+Throughput (batch_size=1) : 2.100827292306526 FPS
+Testing DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████| 50/50 [00:23<00:00,  2.13it/s]
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       Test metric             DataLoader 0
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       image_AUROC                  1.0
+      image_F1Score                 1.0
+       pixel_AUPR            0.664068341255188
+      pixel_F1Score         0.6114292740821838
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+
+k-shot: 10
+run: 3
+category: runway
+
+
+
+2026-07-04 12:19:34,556 - anomalib - INFO - Doing category: runway
+2026-07-04 12:19:34,564 - anomalib.data - INFO - Loading the datamodule
+2026-07-04 12:19:34,565 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 12:19:34,565 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 12:20:58,154 - anomalib - INFO - Training on 170 examples
+2026-07-04 12:20:58,154 - anomalib - INFO -                         path  split label                                         image_path  l
+abel_index mask_path
+0    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+1    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+2    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+3    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+4    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+..                       ...    ...   ...                                                ...          ...       ...
+165                      NaN    NaN  good  /tmp/tmpap844kge/imgRAW_2025_10_22_19_42_36_87...            0
+166                      NaN    NaN  good  /tmp/tmpap844kge/imgRAW_2025_10_22_19_42_36_87...            0
+167                      NaN    NaN  good  /tmp/tmpap844kge/imgRAW_2025_10_22_19_42_36_87...            0
+168                      NaN    NaN  good  /tmp/tmpap844kge/imgRAW_2025_10_22_19_42_36_87...            0
+169                      NaN    NaN  good  /tmp/tmpap844kge/imgRAW_2025_10_22_19_42_36_87...            0
+
+[170 rows x 6 columns]
+2026-07-04 12:20:58,162 - anomalib.models - INFO - Loading the model.
+2026-07-04 12:20:58,163 - anomalib.models.components.base.anomaly_module - INFO - Initializing PatchcoreLightning model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `PrecisionRecallCurve` will save all targets
+ and predictions in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+Loading model antialiased_wide_resnet50_2 from antialias_cnn
+2026-07-04 12:20:59,681 - anomalib.utils.loggers - INFO - Loading the experiment logger(s)
+2026-07-04 12:20:59,681 - anomalib.utils.callbacks - INFO - Loading the callbacks
+/app/patchcore-few-shot/src/anomalib/utils/callbacks/__init__.py:142: UserWarning: Export option: None not found. Defaulting to no model ex
+port
+  warnings.warn(f"Export option: {config.optimization.export_mode} not found. Defaulting to no model export")
+2026-07-04 12:20:59,713 - pytorch_lightning.utilities.rank_zero - INFO - GPU available: True (cuda), used: True
+2026-07-04 12:20:59,713 - pytorch_lightning.utilities.rank_zero - INFO - TPU available: False, using: 0 TPU cores
+2026-07-04 12:20:59,713 - pytorch_lightning.utilities.rank_zero - INFO - IPU available: False, using: 0 IPUs
+2026-07-04 12:20:59,713 - pytorch_lightning.utilities.rank_zero - INFO - HPU available: False, using: 0 HPUs
+2026-07-04 12:20:59,713 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_train_batches=1.0)` was configured so 100% of the b
+atches per epoch will be used..
+2026-07-04 12:20:59,713 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_val_batches=1.0)` was configured so 100% of the bat
+ches will be used..
+2026-07-04 12:20:59,713 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_test_batches=1.0)` was configured so 100% of the ba
+tches will be used..
+2026-07-04 12:20:59,713 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_predict_batches=1.0)` was configured so 100% of the
+ batches will be used..
+2026-07-04 12:20:59,713 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(val_check_interval=1.0)` was configured so validation wil
+l run at the end of the training epoch..
+2026-07-04 12:20:59,713 - anomalib - INFO - Training the model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `ROC` will save all targets and predictions
+in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:613: UserWarning: Checkpoint directory results/patchc
+ore/airport/run.2026-07-04_12-01-08/weights exists and is not empty.
+  rank_zero_warn(f"Checkpoint directory {dirpath} exists and is not empty.")
+2026-07-04 12:21:00,080 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/core/optimizer.py:183: UserWarning: `LightningModule.configure_optimizers` returned
+ `None`, this fit will run with no optimizer
+  rank_zero_warn(
+2026-07-04 12:21:00,083 - pytorch_lightning.callbacks.model_summary - INFO -
+  | Name                  | Type                     | Params
+-------------------------------------------------------------------
+0 | image_threshold       | AnomalyScoreThreshold    | 0
+1 | pixel_threshold       | AnomalyScoreThreshold    | 0
+2 | model                 | PatchcoreModel           | 24.9 M
+3 | image_metrics         | AnomalibMetricCollection | 0
+4 | pixel_metrics         | AnomalibMetricCollection | 0
+5 | normalization_metrics | MinMax                   | 0
+-------------------------------------------------------------------
+24.9 M    Trainable params
+0         Non-trainable params
+24.9 M    Total params
+99.450    Total estimated model params size (MB)
+Epoch 0:  11%|█████████       2026-07-04 12:21:06,723 - anomalib.models.patchcore.lightning_model - INFO - Aggregating the embedding extrac
+ted from the training set.t/s]
+2026-07-04 12:21:06,724 - anomalib.models.patchcore.lightning_model - INFO - Applying core-set subsampling to get the embedding.
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████| 3136/3136 [00:07<00:00, 420.62it/s]
+Epoch 0: 100%|████████████████████████████████████████████| 56/56 [00:18<00:00,  3.03it/s, loss=nan, pixel_F1Score=0.619, pixel_AUPR=0.672]
+2026-07-04 12:21:18,902 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer.fit` stopped: `max_epochs=1` reached.
+Epoch 0: 100%|████████████████████████████████████████████| 56/56 [00:18<00:00,  2.98it/s, loss=nan, pixel_F1Score=0.619, pixel_AUPR=0.672]
+2026-07-04 12:21:19,180 - anomalib.utils.callbacks.timer - INFO - Training took 19.10 seconds
+2026-07-04 12:21:19,263 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Testing DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████| 50/50 [00:21<00:00,  2.29it/s]
+2026-07-04 12:21:42,032 - anomalib.utils.callbacks.timer - INFO - Testing took 22.76139259338379 seconds
+Throughput (batch_size=1) : 2.1967021479403614 FPS
+Testing DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████| 50/50 [00:22<00:00,  2.22it/s]
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       Test metric             DataLoader 0
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       image_AUROC                  1.0
+      image_F1Score                 1.0
+       pixel_AUPR           0.6721916794776917
+      pixel_F1Score         0.6191980838775635
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+
+k-shot: 10
+run: 4
+category: runway
+
+
+
+2026-07-04 12:21:43,306 - anomalib - INFO - Doing category: runway
+2026-07-04 12:21:43,318 - anomalib.data - INFO - Loading the datamodule
+2026-07-04 12:21:43,320 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 12:21:43,321 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 12:23:07,767 - anomalib - INFO - Training on 170 examples
+2026-07-04 12:23:07,767 - anomalib - INFO -                         path  split label                                         image_path  l
+abel_index mask_path
+0    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+1    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+2    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+3    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+4    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+..                       ...    ...   ...                                                ...          ...       ...
+165                      NaN    NaN  good  /tmp/tmp60py8hkz/imgRAW_2025_10_22_19_42_50_62...            0
+166                      NaN    NaN  good  /tmp/tmp60py8hkz/imgRAW_2025_10_22_19_42_50_62...            0
+167                      NaN    NaN  good  /tmp/tmp60py8hkz/imgRAW_2025_10_22_19_42_50_62...            0
+168                      NaN    NaN  good  /tmp/tmp60py8hkz/imgRAW_2025_10_22_19_42_50_62...            0
+169                      NaN    NaN  good  /tmp/tmp60py8hkz/imgRAW_2025_10_22_19_42_50_62...            0
+
+[170 rows x 6 columns]
+2026-07-04 12:23:07,775 - anomalib.models - INFO - Loading the model.
+2026-07-04 12:23:07,776 - anomalib.models.components.base.anomaly_module - INFO - Initializing PatchcoreLightning model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `PrecisionRecallCurve` will save all targets
+ and predictions in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+Loading model antialiased_wide_resnet50_2 from antialias_cnn
+2026-07-04 12:23:09,268 - anomalib.utils.loggers - INFO - Loading the experiment logger(s)
+2026-07-04 12:23:09,268 - anomalib.utils.callbacks - INFO - Loading the callbacks
+/app/patchcore-few-shot/src/anomalib/utils/callbacks/__init__.py:142: UserWarning: Export option: None not found. Defaulting to no model ex
+port
+  warnings.warn(f"Export option: {config.optimization.export_mode} not found. Defaulting to no model export")
+2026-07-04 12:23:09,293 - pytorch_lightning.utilities.rank_zero - INFO - GPU available: True (cuda), used: True
+2026-07-04 12:23:09,293 - pytorch_lightning.utilities.rank_zero - INFO - TPU available: False, using: 0 TPU cores
+2026-07-04 12:23:09,294 - pytorch_lightning.utilities.rank_zero - INFO - IPU available: False, using: 0 IPUs
+2026-07-04 12:23:09,294 - pytorch_lightning.utilities.rank_zero - INFO - HPU available: False, using: 0 HPUs
+2026-07-04 12:23:09,294 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_train_batches=1.0)` was configured so 100% of the b
+atches per epoch will be used..
+2026-07-04 12:23:09,294 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_val_batches=1.0)` was configured so 100% of the bat
+ches will be used..
+2026-07-04 12:23:09,294 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_test_batches=1.0)` was configured so 100% of the ba
+tches will be used..
+2026-07-04 12:23:09,294 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_predict_batches=1.0)` was configured so 100% of the
+ batches will be used..
+2026-07-04 12:23:09,294 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(val_check_interval=1.0)` was configured so validation wil
+l run at the end of the training epoch..
+2026-07-04 12:23:09,294 - anomalib - INFO - Training the model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `ROC` will save all targets and predictions
+in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:613: UserWarning: Checkpoint directory results/patchc
+ore/airport/run.2026-07-04_12-01-08/weights exists and is not empty.
+  rank_zero_warn(f"Checkpoint directory {dirpath} exists and is not empty.")
+2026-07-04 12:23:09,663 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/core/optimizer.py:183: UserWarning: `LightningModule.configure_optimizers` returned
+ `None`, this fit will run with no optimizer
+  rank_zero_warn(
+2026-07-04 12:23:09,671 - pytorch_lightning.callbacks.model_summary - INFO -
+  | Name                  | Type                     | Params
+-------------------------------------------------------------------
+0 | image_threshold       | AnomalyScoreThreshold    | 0
+1 | pixel_threshold       | AnomalyScoreThreshold    | 0
+2 | model                 | PatchcoreModel           | 24.9 M
+3 | image_metrics         | AnomalibMetricCollection | 0
+4 | pixel_metrics         | AnomalibMetricCollection | 0
+5 | normalization_metrics | MinMax                   | 0
+-------------------------------------------------------------------
+24.9 M    Trainable params
+0         Non-trainable params
+24.9 M    Total params
+99.450    Total estimated model params size (MB)
+Epoch 0:  11%|█████████       2026-07-04 12:23:16,336 - anomalib.models.patchcore.lightning_model - INFO - Aggregating the embedding extrac
+ted from the training set.t/s]
+2026-07-04 12:23:16,337 - anomalib.models.patchcore.lightning_model - INFO - Applying core-set subsampling to get the embedding.
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████| 3136/3136 [00:07<00:00, 418.78it/s]
+Epoch 0: 100%|████████████████████████████████████████████| 56/56 [00:18<00:00,  3.10it/s, loss=nan, pixel_F1Score=0.619, pixel_AUPR=0.666]
+2026-07-04 12:23:28,077 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer.fit` stopped: `max_epochs=1` reached.
+Epoch 0: 100%|████████████████████████████████████████████| 56/56 [00:18<00:00,  3.04it/s, loss=nan, pixel_F1Score=0.619, pixel_AUPR=0.666]
+2026-07-04 12:23:28,335 - anomalib.utils.callbacks.timer - INFO - Training took 18.67 seconds
+2026-07-04 12:23:28,419 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Testing DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████| 50/50 [00:21<00:00,  2.33it/s]
+2026-07-04 12:23:51,160 - anomalib.utils.callbacks.timer - INFO - Testing took 22.727895975112915 seconds
+Throughput (batch_size=1) : 2.199939671263459 FPS
+Testing DataLoader 0: 100%|████████████████████████████████████████████████████████████████████████████████| 50/50 [00:22<00:00,  2.23it/s]
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       Test metric             DataLoader 0
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+       image_AUROC          0.9967999458312988
+      image_F1Score         0.9803921580314636
+       pixel_AUPR           0.6662764549255371
+      pixel_F1Score         0.6191938519477844
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+2026-07-04 12:23:52,574 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or
+ dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-07-04 12:23:52,578 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or
+ dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-07-04 12:23:52,600 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or
+ dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-07-04 12:23:52,607 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or
+ dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-07-04 12:23:52,655 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or
+ dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-07-04 12:23:52,659 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or
+ dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-07-04 12:23:52,690 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or
+ dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-07-04 12:23:52,696 - matplotlib.category - INFO - Using categorical units to plot a list of strings that are all parsable as floats or
+ dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+(venv) root@c571f08e6ad4:/app/patchcore-few-shot# tmux capture-pane -S -100000 -p > tmux_output_run_shot_study_airport_coreset_augmentation
+s.txt
+(venv) root@c571f08e6ad4:/app/patchcore-few-shot# tmux capture-pane -S -100000 -p > tmux_output_run_shot_study_airport_coreset_augmentation
+s.txt
+(venv) root@c571f08e6ad4:/app/patchcore-few-shot# script -f output.txt
+bash experiments/run_shot_study_airport_coreset_augmentations.sh
+exit
+Script started, output log file is 'output.txt'.
+root@c571f08e6ad4:/app/patchcore-few-shot# bash experiments/run_shot_study_airport_coreset_augmentations.sh
+/app/venv/lib/python3.8/site-packages/albumentations/__init__.py:13: UserWarning: A new version of Albumentations is available: 2.0.8 (you
+have 1.4.18). Upgrade using: pip install -U albumentations. To disable automatic update checks, set the environment variable NO_ALBUMENTATI
+ONS_UPDATE to 1.
+  check_for_updates()
+To use wandb logger install it using `pip install wandb`
+[4, 4, 1]
+[16, 16, 16]
+/app/patchcore-few-shot/src/anomalib/config/config.py:306: UserWarning: The seed value is now fixed to 0. Up to v0.3.7, the seed was not fi
+xed when the seed value was set to 0. If you want to use the random seed, please select `None` for the seed value (`null` in the YAML file)
+ or remove the `seed` key from the YAML file.
+  warn(
+Global seed set to 0
+/app/venv/lib/python3.8/site-packages/albumentations/core/composition.py:260: UserWarning: transforms is single transform, but a sequence i
+s expected! Transform will be wrapped into list.
+  super().__init__(transforms, p)
+
+
+
+k-shot: 1
+run: 0
+category: runway
+
+
+
+2026-07-04 14:45:09,308 - anomalib - INFO - Doing category: runway
+2026-07-04 14:45:09,316 - anomalib.data - INFO - Loading the datamodule
+2026-07-04 14:45:09,317 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 14:45:09,317 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 14:45:18,023 - anomalib - INFO - Training on 17 examples
+2026-07-04 14:45:18,024 - anomalib - INFO -                        path  split label                                         image_path  la
+bel_index mask_path
+0   datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+1                       NaN    NaN  good  /tmp/tmpn5cangak/imgRAW_2025_10_22_19_39_45_18...            0
+2                       NaN    NaN  good  /tmp/tmpn5cangak/imgRAW_2025_10_22_19_39_45_18...            0
+3                       NaN    NaN  good  /tmp/tmpn5cangak/imgRAW_2025_10_22_19_39_45_18...            0
+4                       NaN    NaN  good  /tmp/tmpn5cangak/imgRAW_2025_10_22_19_39_45_18...            0
+5                       NaN    NaN  good  /tmp/tmpn5cangak/imgRAW_2025_10_22_19_39_45_18...            0
+6                       NaN    NaN  good  /tmp/tmpn5cangak/imgRAW_2025_10_22_19_39_45_18...            0
+7                       NaN    NaN  good  /tmp/tmpn5cangak/imgRAW_2025_10_22_19_39_45_18...            0
+8                       NaN    NaN  good  /tmp/tmpn5cangak/imgRAW_2025_10_22_19_39_45_18...            0
+9                       NaN    NaN  good  /tmp/tmpn5cangak/imgRAW_2025_10_22_19_39_45_18...            0
+10                      NaN    NaN  good  /tmp/tmpn5cangak/imgRAW_2025_10_22_19_39_45_18...            0
+11                      NaN    NaN  good  /tmp/tmpn5cangak/imgRAW_2025_10_22_19_39_45_18...            0
+12                      NaN    NaN  good  /tmp/tmpn5cangak/imgRAW_2025_10_22_19_39_45_18...            0
+13                      NaN    NaN  good  /tmp/tmpn5cangak/imgRAW_2025_10_22_19_39_45_18...            0
+14                      NaN    NaN  good  /tmp/tmpn5cangak/imgRAW_2025_10_22_19_39_45_18...            0
+15                      NaN    NaN  good  /tmp/tmpn5cangak/imgRAW_2025_10_22_19_39_45_18...            0
+16                      NaN    NaN  good  /tmp/tmpn5cangak/imgRAW_2025_10_22_19_39_45_18...            0
+2026-07-04 14:45:18,031 - anomalib.models - INFO - Loading the model.
+2026-07-04 14:45:18,032 - anomalib.models.components.base.anomaly_module - INFO - Initializing PatchcoreLightning model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `PrecisionRecallCurve` will save all targets
+ and predictions in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+Loading model antialiased_wide_resnet50_2 from antialias_cnn
+2026-07-04 14:45:20,030 - anomalib.utils.loggers - INFO - Loading the experiment logger(s)
+2026-07-04 14:45:20,030 - anomalib.utils.callbacks - INFO - Loading the callbacks
+/app/patchcore-few-shot/src/anomalib/utils/callbacks/__init__.py:142: UserWarning: Export option: None not found. Defaulting to no model ex
+port
+  warnings.warn(f"Export option: {config.optimization.export_mode} not found. Defaulting to no model export")
+2026-07-04 14:45:20,085 - pytorch_lightning.utilities.rank_zero - INFO - GPU available: True (cuda), used: True
+2026-07-04 14:45:20,085 - pytorch_lightning.utilities.rank_zero - INFO - TPU available: False, using: 0 TPU cores
+2026-07-04 14:45:20,085 - pytorch_lightning.utilities.rank_zero - INFO - IPU available: False, using: 0 IPUs
+2026-07-04 14:45:20,085 - pytorch_lightning.utilities.rank_zero - INFO - HPU available: False, using: 0 HPUs
+2026-07-04 14:45:20,085 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_train_batches=1.0)` was configured so 100% of the b
+atches per epoch will be used..
+2026-07-04 14:45:20,085 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_val_batches=1.0)` was configured so 100% of the bat
+ches will be used..
+2026-07-04 14:45:20,085 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_test_batches=1.0)` was configured so 100% of the ba
+tches will be used..
+2026-07-04 14:45:20,085 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_predict_batches=1.0)` was configured so 100% of the
+ batches will be used..
+2026-07-04 14:45:20,085 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(val_check_interval=1.0)` was configured so validation wil
+l run at the end of the training epoch..
+2026-07-04 14:45:20,085 - anomalib - INFO - Training the model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `ROC` will save all targets and predictions
+in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+2026-07-04 14:45:20,948 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/core/optimizer.py:183: UserWarning: `LightningModule.configure_optimizers` returned
+ `None`, this fit will run with no optimizer
+  rank_zero_warn(
+2026-07-04 14:45:20,956 - pytorch_lightning.callbacks.model_summary - INFO -
+  | Name                  | Type                     | Params
+-------------------------------------------------------------------
+0 | image_threshold       | AnomalyScoreThreshold    | 0
+1 | pixel_threshold       | AnomalyScoreThreshold    | 0
+2 | model                 | PatchcoreModel           | 24.9 M
+3 | image_metrics         | AnomalibMetricCollection | 0
+4 | pixel_metrics         | AnomalibMetricCollection | 0
+5 | normalization_metrics | MinMax                   | 0
+-------------------------------------------------------------------
+24.9 M    Trainable params
+0         Non-trainable params
+24.9 M    Total params
+99.450    Total estimated model params size (MB)
+Epoch 0:   0%|                                                                                                      | 0/14 [00:00<?, ?it/s]
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/loops/optimization/optimizer_loop.py:138: UserWarning: `training_step` returned `No
+ne`. If this was on purpose, ignore this warning...
+  self.warning_cache.warn("`training_step` returned `None`. If this was on purpose, ignore this warning...")
+Epoch 0:   7%|██████          2026-07-04 14:45:25,062 - anomalib.models.patchcore.lightning_model - INFO - Aggregating the embedding extrac
+ted from the training set.t/s]
+2026-07-04 14:45:25,062 - anomalib.models.patchcore.lightning_model - INFO - Applying core-set subsampling to get the embedding.
+Traceback (most recent call last):
+  File "scripts/few_shot_training_airport.py", line 344, in <module>
+    train()
+  File "scripts/few_shot_training_airport.py", line 324, in train
+    train_step(
+  File "scripts/few_shot_training_airport.py", line 139, in train_step
+    trainer.fit(model=model, datamodule=datamodule)
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/trainer/trainer.py", line 608, in fit
+    call._call_and_handle_interrupt(
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/trainer/call.py", line 38, in _call_and_handle_interrupt
+    return trainer_fn(*args, **kwargs)
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/trainer/trainer.py", line 650, in _fit_impl
+    self._run(model, ckpt_path=self.ckpt_path)
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/trainer/trainer.py", line 1112, in _run
+    results = self._run_stage()
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/trainer/trainer.py", line 1191, in _run_stage
+    self._run_train()
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/trainer/trainer.py", line 1214, in _run_train
+    self.fit_loop.run()
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/loops/loop.py", line 199, in run
+    self.advance(*args, **kwargs)
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/loops/fit_loop.py", line 267, in advance
+    self._outputs = self.epoch_loop.run(self._data_fetcher)
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/loops/loop.py", line 200, in run
+    self.on_advance_end()
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/loops/epoch/training_epoch_loop.py", line 250, in on_advance_end
+    self._run_validation()
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/loops/epoch/training_epoch_loop.py", line 308, in _run_validation
+    self.val_loop.run()
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/loops/loop.py", line 194, in run
+    self.on_run_start(*args, **kwargs)
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/loops/dataloader/evaluation_loop.py", line 132, in on_run_start
+    self._on_evaluation_start()
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/loops/dataloader/evaluation_loop.py", line 246, in _on_evaluation_start
+    self.trainer._call_lightning_module_hook(hook_name, *args, **kwargs)
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/trainer/trainer.py", line 1356, in _call_lightning_module_hook
+    output = fn(*args, **kwargs)
+  File "/app/patchcore-few-shot/src/anomalib/models/patchcore/lightning_model.py", line 99, in on_validation_start
+    self.model.subsample_embedding(embeddings, self.coreset_sampling_ratio)
+  File "/app/patchcore-few-shot/src/anomalib/models/patchcore/torch_model.py", line 190, in subsample_embedding
+    sampler = KCenterGreedy(embedding=embedding, sampling_ratio=sampling_ratio)
+  File "/app/patchcore-few-shot/src/anomalib/models/components/sampling/k_center_greedy.py", line 54, in __init__
+    assert self.embedding.size(0) >= self.coreset_size
+AssertionError
+Epoch 0:   7%|▋         | 1/14 [00:04<01:02,  4.82s/it, loss=nan]
+                              /app/venv/lib/python3.8/site-packages/albumentations/__init__.py:13: UserWarning: A new version of Albumentat
+ions is available: 2.0.8 (you have 1.4.18). Upgrade using: pip install -U albumentations. To disable automatic update checks, set the envir
+onment variable NO_ALBUMENTATIONS_UPDATE to 1.
+  check_for_updates()
+To use wandb logger install it using `pip install wandb`
+[4, 4, 1]
+[16, 16, 16]
+/app/patchcore-few-shot/src/anomalib/config/config.py:306: UserWarning: The seed value is now fixed to 0. Up to v0.3.7, the seed was not fi
+xed when the seed value was set to 0. If you want to use the random seed, please select `None` for the seed value (`null` in the YAML file)
+ or remove the `seed` key from the YAML file.
+  warn(
+Global seed set to 0
+/app/venv/lib/python3.8/site-packages/albumentations/core/composition.py:260: UserWarning: transforms is single transform, but a sequence i
+s expected! Transform will be wrapped into list.
+  super().__init__(transforms, p)
+
+
+
+k-shot: 1
+run: 0
+category: runway
+
+
+
+2026-07-04 14:45:32,973 - anomalib - INFO - Doing category: runway
+2026-07-04 14:45:32,989 - anomalib.data - INFO - Loading the datamodule
+2026-07-04 14:45:32,991 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 14:45:32,992 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-04 14:45:41,627 - anomalib - INFO - Training on 17 examples
+2026-07-04 14:45:41,627 - anomalib - INFO -                        path  split label                                         image_path  la
+bel_index mask_path
+0   datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+1                       NaN    NaN  good  /tmp/tmpq5xhmqi5/imgRAW_2025_10_22_19_39_45_18...            0
+2                       NaN    NaN  good  /tmp/tmpq5xhmqi5/imgRAW_2025_10_22_19_39_45_18...            0
+3                       NaN    NaN  good  /tmp/tmpq5xhmqi5/imgRAW_2025_10_22_19_39_45_18...            0
+4                       NaN    NaN  good  /tmp/tmpq5xhmqi5/imgRAW_2025_10_22_19_39_45_18...            0
+5                       NaN    NaN  good  /tmp/tmpq5xhmqi5/imgRAW_2025_10_22_19_39_45_18...            0
+6                       NaN    NaN  good  /tmp/tmpq5xhmqi5/imgRAW_2025_10_22_19_39_45_18...            0
+7                       NaN    NaN  good  /tmp/tmpq5xhmqi5/imgRAW_2025_10_22_19_39_45_18...            0
+8                       NaN    NaN  good  /tmp/tmpq5xhmqi5/imgRAW_2025_10_22_19_39_45_18...            0
+9                       NaN    NaN  good  /tmp/tmpq5xhmqi5/imgRAW_2025_10_22_19_39_45_18...            0
+10                      NaN    NaN  good  /tmp/tmpq5xhmqi5/imgRAW_2025_10_22_19_39_45_18...            0
+11                      NaN    NaN  good  /tmp/tmpq5xhmqi5/imgRAW_2025_10_22_19_39_45_18...            0
+12                      NaN    NaN  good  /tmp/tmpq5xhmqi5/imgRAW_2025_10_22_19_39_45_18...            0
+13                      NaN    NaN  good  /tmp/tmpq5xhmqi5/imgRAW_2025_10_22_19_39_45_18...            0
+14                      NaN    NaN  good  /tmp/tmpq5xhmqi5/imgRAW_2025_10_22_19_39_45_18...            0
+15                      NaN    NaN  good  /tmp/tmpq5xhmqi5/imgRAW_2025_10_22_19_39_45_18...            0
+16                      NaN    NaN  good  /tmp/tmpq5xhmqi5/imgRAW_2025_10_22_19_39_45_18...            0
+2026-07-04 14:45:41,638 - anomalib.models - INFO - Loading the model.
+2026-07-04 14:45:41,639 - anomalib.models.components.base.anomaly_module - INFO - Initializing PatchcoreLightning model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `PrecisionRecallCurve` will save all targets
+ and predictions in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+Loading model antialiased_wide_resnet50_2 from antialias_cnn
+2026-07-04 14:45:43,173 - anomalib.utils.loggers - INFO - Loading the experiment logger(s)
+2026-07-04 14:45:43,174 - anomalib.utils.callbacks - INFO - Loading the callbacks
+/app/patchcore-few-shot/src/anomalib/utils/callbacks/__init__.py:142: UserWarning: Export option: None not found. Defaulting to no model ex
+port
+  warnings.warn(f"Export option: {config.optimization.export_mode} not found. Defaulting to no model export")
+2026-07-04 14:45:43,240 - pytorch_lightning.utilities.rank_zero - INFO - GPU available: True (cuda), used: True
+2026-07-04 14:45:43,241 - pytorch_lightning.utilities.rank_zero - INFO - TPU available: False, using: 0 TPU cores
+2026-07-04 14:45:43,241 - pytorch_lightning.utilities.rank_zero - INFO - IPU available: False, using: 0 IPUs
+2026-07-04 14:45:43,241 - pytorch_lightning.utilities.rank_zero - INFO - HPU available: False, using: 0 HPUs
+2026-07-04 14:45:43,241 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_train_batches=1.0)` was configured so 100% of the b
+atches per epoch will be used..
+2026-07-04 14:45:43,241 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_val_batches=1.0)` was configured so 100% of the bat
+ches will be used..
+2026-07-04 14:45:43,241 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_test_batches=1.0)` was configured so 100% of the ba
+tches will be used..
+2026-07-04 14:45:43,241 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_predict_batches=1.0)` was configured so 100% of the
+ batches will be used..
+2026-07-04 14:45:43,241 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(val_check_interval=1.0)` was configured so validation wil
+l run at the end of the training epoch..
+2026-07-04 14:45:43,241 - anomalib - INFO - Training the model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `ROC` will save all targets and predictions
+in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+2026-07-04 14:45:43,972 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/core/optimizer.py:183: UserWarning: `LightningModule.configure_optimizers` returned
+ `None`, this fit will run with no optimizer
+  rank_zero_warn(
+2026-07-04 14:45:43,980 - pytorch_lightning.callbacks.model_summary - INFO -
+  | Name                  | Type                     | Params
+-------------------------------------------------------------------
+0 | image_threshold       | AnomalyScoreThreshold    | 0
+1 | pixel_threshold       | AnomalyScoreThreshold    | 0
+2 | model                 | PatchcoreModel           | 24.9 M
+3 | image_metrics         | AnomalibMetricCollection | 0
+4 | pixel_metrics         | AnomalibMetricCollection | 0
+5 | normalization_metrics | MinMax                   | 0
+-------------------------------------------------------------------
+24.9 M    Trainable params
+0         Non-trainable params
+24.9 M    Total params
+99.450    Total estimated model params size (MB)
+Epoch 0:   0%|                                                                                                      | 0/14 [00:00<?, ?it/s]
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/loops/optimization/optimizer_loop.py:138: UserWarning: `training_step` returned `No
+ne`. If this was on purpose, ignore this warning...
+  self.warning_cache.warn("`training_step` returned `None`. If this was on purpose, ignore this warning...")
+Epoch 0:   7%|██████          2026-07-04 14:45:47,991 - anomalib.models.patchcore.lightning_model - INFO - Aggregating the embedding extrac
+ted from the training set.t/s]
+2026-07-04 14:45:47,991 - anomalib.models.patchcore.lightning_model - INFO - Applying core-set subsampling to get the embedding.
+                                                                                                                                          ^
+ 19%|█████████████████▋                                                                             | 2331/12544 [00:00<00:04, 2532.93it/s]
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/trainer/call.py:48: UserWarning: Detected KeyboardInterrupt, attempting graceful sh
+utdown...
+  rank_zero_warn("Detected KeyboardInterrupt, attempting graceful shutdown...")
+2026-07-04 14:45:49,046 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Testing DataLoader 0:   0%|                                                                                         | 0/13 [00:00<?, ?it/s]
+Traceback (most recent call last):
+  File "scripts/few_shot_training_airport.py", line 344, in <module>
+    train()
+  File "scripts/few_shot_training_airport.py", line 324, in train
+    train_step(
+  File "scripts/few_shot_training_airport.py", line 140, in train_step
+    trainer.test(model=model, datamodule=datamodule)
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/trainer/trainer.py", line 794, in test
+    return call._call_and_handle_interrupt(
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/trainer/call.py", line 38, in _call_and_handle_interrupt
+    return trainer_fn(*args, **kwargs)
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/trainer/trainer.py", line 842, in _test_impl
+    results = self._run(model, ckpt_path=self.ckpt_path)
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/trainer/trainer.py", line 1112, in _run
+    results = self._run_stage()
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/trainer/trainer.py", line 1188, in _run_stage
+    return self._run_evaluate()
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/trainer/trainer.py", line 1228, in _run_evaluate
+    eval_loop_results = self._evaluation_loop.run()
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/loops/loop.py", line 199, in run
+    self.advance(*args, **kwargs)
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/loops/dataloader/evaluation_loop.py", line 152, in advance
+    dl_outputs = self.epoch_loop.run(self._data_fetcher, dl_max_batches, kwargs)
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/loops/loop.py", line 199, in run
+    self.advance(*args, **kwargs)
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/loops/epoch/evaluation_epoch_loop.py", line 137, in advance
+    output = self._evaluation_step(**kwargs)
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/loops/epoch/evaluation_epoch_loop.py", line 234, in _evaluation_step
+    output = self.trainer._call_strategy_hook(hook_name, *kwargs.values())
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/trainer/trainer.py", line 1494, in _call_strategy_hook
+    output = fn(*args, **kwargs)
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/strategies/strategy.py", line 399, in test_step
+    return self.model.test_step(*args, **kwargs)
+  File "/app/patchcore-few-shot/src/anomalib/models/components/base/anomaly_module.py", line 120, in test_step
+    return self.predict_step(batch, batch_idx)
+  File "/app/patchcore-few-shot/src/anomalib/models/components/base/anomaly_module.py", line 89, in predict_step
+    outputs: Tensor | dict[str, Any] = self.validation_step(batch)
+  File "/app/patchcore-few-shot/src/anomalib/models/patchcore/lightning_model.py", line 116, in validation_step
+    anomaly_maps, anomaly_score = self.model(batch["image"])
+  File "/app/venv/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1553, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/app/venv/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1562, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/app/patchcore-few-shot/src/anomalib/models/patchcore/torch_model.py", line 130, in forward
+    patch_scores, locations = self.nearest_neighbors(embedding=embedding, n_neighbors=1)
+  File "/app/patchcore-few-shot/src/anomalib/models/patchcore/torch_model.py", line 205, in nearest_neighbors
+    distances = torch.cdist(embedding, self.memory_bank, p=2.0)  # euclidean norm
+  File "/app/venv/lib/python3.8/site-packages/torch/functional.py", line 1336, in cdist
+    return _VF.cdist(x1, x2, p, None)  # type: ignore[attr-defined]
+RuntimeError: cdist only supports at least 2D tensors, X2 got: 1D
+Epoch 0:   7%|▋         | 1/14 [00:06<01:22,  6.32s/it, loss=nan]
+Testing DataLoader 0:   0%|          | 0/13 [00:00<?, ?it/s]
+^CTraceback (most recent call last):
+  File "<frozen importlib._bootstrap>", line 986, in _find_and_load
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "scripts/few_shot_training_airport.py", line 22, in <module>
+    import albumentations as A
+  File "/app/venv/lib/python3.8/site-packages/albumentations/__init__.py", line 6, in <module>
+    from .augmentations import *
+  File "/app/venv/lib/python3.8/site-packages/albumentations/augmentations/__init__.py", line 1, in <module>
+    from .blur.functional import *
+  File "/app/venv/lib/python3.8/site-packages/albumentations/augmentations/blur/__init__.py", line 1, in <module>
+    from .functional import *
+  File "/app/venv/lib/python3.8/site-packages/albumentations/augmentations/blur/functional.py", line 7, in <module>
+    import cv2
+  File "/app/venv/lib/python3.8/site-packages/cv2/__init__.py", line 181, in <module>
+    bootstrap()
+  File "/app/venv/lib/python3.8/site-packages/cv2/__init__.py", line 153, in bootstrap
+    native_module = importlib.import_module("cv2")
+  File "/usr/lib/python3.8/importlib/__init__.py", line 127, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+ImportError: numpy._core.multiarray failed to import
+root@c571f08e6ad4:/app/patchcore-few-shot# tmux capture-pane -S -100000 -p > tmux_output_run_shot_study_airport_coreset_augmentations.txt
+

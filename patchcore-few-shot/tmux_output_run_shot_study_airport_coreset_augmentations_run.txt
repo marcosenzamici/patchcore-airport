@@ -1,0 +1,1928 @@
+[codecarbon INFO @ 19:23:17] Energy consumed for All CPU : 0.124110 kWh
+[codecarbon INFO @ 19:23:17] Energy consumed for all GPUs : 0.070563 kWh. Total GPU Power : 94.67991814948294 W
+[codecarbon INFO @ 19:23:17] 0.228214 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:23:31] Energy consumed for RAM : 0.033823 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:23:32] Delta energy consumed for CPU with cpu_load : 0.001040 kWh, power : 258.174301315 W
+[codecarbon INFO @ 19:23:32] Energy consumed for All CPU : 0.125150 kWh
+[codecarbon INFO @ 19:23:32] Energy consumed for all GPUs : 0.070943 kWh. Total GPU Power : 91.18092791716008 W
+[codecarbon INFO @ 19:23:32] 0.229916 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:23:32] 0.044792 g.CO2eq/s mean an estimation of 1,412.5669344515998 kg.CO2eq/year
+[codecarbon INFO @ 19:23:46] Energy consumed for RAM : 0.034105 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:23:47] Delta energy consumed for CPU with cpu_load : 0.001038 kWh, power : 257.67424173999996 W
+[codecarbon INFO @ 19:23:47] Energy consumed for All CPU : 0.126187 kWh
+[codecarbon INFO @ 19:23:47] Energy consumed for all GPUs : 0.071312 kWh. Total GPU Power : 88.36198406692021 W
+[codecarbon INFO @ 19:23:47] 0.231604 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:24:01] Energy consumed for RAM : 0.034387 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:24:02] Delta energy consumed for CPU with cpu_load : 0.001030 kWh, power : 255.88121032749999 W
+[codecarbon INFO @ 19:24:02] Energy consumed for All CPU : 0.127218 kWh
+[codecarbon INFO @ 19:24:02] Energy consumed for all GPUs : 0.071678 kWh. Total GPU Power : 87.89435130221304 W
+[codecarbon INFO @ 19:24:02] 0.233282 kWh of electricity and 0.000000 L of water were used since the beginning.
+2026-07-09 19:24:07,824 - anomalib - INFO - Training on 135 examples
+2026-07-09 19:24:07,824 - anomalib - INFO -                         path  split label                                         image_path  label_index
+ mask_path
+0    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+1    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+2    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+3    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+4    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+..                       ...    ...   ...                                                ...          ...       ...
+130                      NaN    NaN  good  /tmp/tmp9_4_lxpz/imgRAW_2025_10_22_19_42_24_80...            0
+131                      NaN    NaN  good  /tmp/tmp9_4_lxpz/imgRAW_2025_10_22_19_42_24_80...            0
+132                      NaN    NaN  good  /tmp/tmp9_4_lxpz/imgRAW_2025_10_22_19_42_24_80...            0
+133                      NaN    NaN  good  /tmp/tmp9_4_lxpz/imgRAW_2025_10_22_19_42_24_80...            0
+134                      NaN    NaN  good  /tmp/tmp9_4_lxpz/imgRAW_2025_10_22_19_42_24_80...            0
+
+[135 rows x 6 columns]
+2026-07-09 19:24:07,832 - anomalib.models - INFO - Loading the model.
+2026-07-09 19:24:07,833 - anomalib.models.components.base.anomaly_module - INFO - Initializing PatchcoreLightning model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `PrecisionRecallCurve` will save all targets and predi
+ctions in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+Loading model antialiased_wide_resnet50_2 from antialias_cnn
+2026-07-09 19:24:09,708 - anomalib.utils.loggers - INFO - Loading the experiment logger(s)
+2026-07-09 19:24:09,708 - anomalib.utils.callbacks - INFO - Loading the callbacks
+/app/patchcore-few-shot/src/anomalib/utils/callbacks/__init__.py:142: UserWarning: Export option: None not found. Defaulting to no model export
+  warnings.warn(f"Export option: {config.optimization.export_mode} not found. Defaulting to no model export")
+2026-07-09 19:24:09,749 - pytorch_lightning.utilities.rank_zero - INFO - GPU available: True (cuda), used: True
+2026-07-09 19:24:09,750 - pytorch_lightning.utilities.rank_zero - INFO - TPU available: False, using: 0 TPU cores
+2026-07-09 19:24:09,750 - pytorch_lightning.utilities.rank_zero - INFO - IPU available: False, using: 0 IPUs
+2026-07-09 19:24:09,750 - pytorch_lightning.utilities.rank_zero - INFO - HPU available: False, using: 0 HPUs
+2026-07-09 19:24:09,750 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_train_batches=1.0)` was configured so 100% of the batches per
+ epoch will be used..
+2026-07-09 19:24:09,750 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_val_batches=1.0)` was configured so 100% of the batches will
+be used..
+2026-07-09 19:24:09,750 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_test_batches=1.0)` was configured so 100% of the batches will
+ be used..
+2026-07-09 19:24:09,750 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_predict_batches=1.0)` was configured so 100% of the batches w
+ill be used..
+2026-07-09 19:24:09,750 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(val_check_interval=1.0)` was configured so validation will run at t
+he end of the training epoch..
+2026-07-09 19:24:09,750 - anomalib - INFO - Training the model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `ROC` will save all targets and predictions in buffer.
+ For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:613: UserWarning: Checkpoint directory results/patchcore/airpor
+t/run.2026-07-09_18-53-29/weights exists and is not empty.
+  rank_zero_warn(f"Checkpoint directory {dirpath} exists and is not empty.")
+2026-07-09 19:24:10,150 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/core/optimizer.py:183: UserWarning: `LightningModule.configure_optimizers` returned `None`, t
+his fit will run with no optimizer
+  rank_zero_warn(
+2026-07-09 19:24:10,154 - pytorch_lightning.callbacks.model_summary - INFO -
+  | Name                  | Type                     | Params
+-------------------------------------------------------------------
+0 | image_threshold       | AnomalyScoreThreshold    | 0
+1 | pixel_threshold       | AnomalyScoreThreshold    | 0
+2 | model                 | PatchcoreModel           | 24.9 M
+3 | image_metrics         | AnomalibMetricCollection | 0
+4 | pixel_metrics         | AnomalibMetricCollection | 0
+5 | normalization_metrics | MinMax                   | 0
+-------------------------------------------------------------------
+24.9 M    Trainable params
+0         Non-trainable params
+24.9 M    Total params
+99.450    Total estimated model params size (MB)
+Epoch 0:   2%|█▋                                                                                            | 1/55 [00:05<05:01,  5.59s/it, loss=nan]
+[codecarbon INFO @ 19:24:16] Energy consumed for RAM : 0.034669 kWh. RAM Power : 70.0 W
+Epoch 0:   4%|███▍                                                                                          | 2/55 [00:06<02:56,  3.33s/it, loss=nan]
+[codecarbon INFO @ 19:24:17] Delta energy consumed for CPU with cpu_load : 0.001095 kWh, power : 271.777498672 W
+[codecarbon INFO @ 19:24:17] Energy consumed for All CPU : 0.128312 kWh
+[codecarbon INFO @ 19:24:17] Energy consumed for all GPUs : 0.072078 kWh. Total GPU Power : 96.04729887471164 W
+[codecarbon INFO @ 19:24:17] 0.235059 kWh of electricity and 0.000000 L of water were used since the beginning.
+Epoch 0:   9%|████████▌       2026-07-09 19:24:17,461 - anomalib.models.patchcore.lightning_model - INFO - Aggregating the embedding extracted from t
+he training set.[00:00, ?it/s]
+2026-07-09 19:24:17,462 - anomalib.models.patchcore.lightning_model - INFO - Applying core-set subsampling to get the embedding.
+                                                                                                                                                    [
+codecarbon INFO @ 19:24:31] Energy consumed for RAM : 0.034951 kWh. RAM Power : 70.0 W
+ 27%|████████████████████████████▏                                                                             | 3336/12544 [00:13<00:37, 242.35it/s[
+codecarbon INFO @ 19:24:32] Delta energy consumed for CPU with cpu_load : 0.001042 kWh, power : 258.87608185000005 W
+[codecarbon INFO @ 19:24:32] Energy consumed for All CPU : 0.129355 kWh                                        | 3461/12544 [00:14<00:37, 242.42it/s]
+[codecarbon INFO @ 19:24:32] Energy consumed for all GPUs : 0.073295 kWh. Total GPU Power : 292.1783151049719 W
+[codecarbon INFO @ 19:24:32] 0.237600 kWh of electricity and 0.000000 L of water were used since the beginning.
+                                                                                                                                                    [
+codecarbon INFO @ 19:24:46] Energy consumed for RAM : 0.035232 kWh. RAM Power : 70.0 W
+ 55%|██████████████████████████████████████████████████████████▊                                               | 6956/12544 [00:28<00:22, 243.04it/s[
+codecarbon INFO @ 19:24:47] Delta energy consumed for CPU with cpu_load : 0.001074 kWh, power : 266.73184696 W
+[codecarbon INFO @ 19:24:47] Energy consumed for All CPU : 0.130429 kWh                                        | 7081/12544 [00:29<00:22, 242.47it/s]
+[codecarbon INFO @ 19:24:47] Energy consumed for all GPUs : 0.074511 kWh. Total GPU Power : 291.6351534344164 W
+[codecarbon INFO @ 19:24:47] 0.240172 kWh of electricity and 0.000000 L of water were used since the beginning.
+                                                                                                                                                    [
+codecarbon INFO @ 19:25:01] Energy consumed for RAM : 0.035514 kWh. RAM Power : 70.0 W
+ 84%|████████████████████████████████████████████████████████████████████████████████████████▌                | 10576/12544 [00:43<00:08, 240.40it/s[
+codecarbon INFO @ 19:25:02] Delta energy consumed for CPU with cpu_load : 0.001075 kWh, power : 267.1275147025001 W
+[codecarbon INFO @ 19:25:02] Energy consumed for All CPU : 0.131504 kWh███████████████████████▌               | 10701/12544 [00:44<00:07, 240.80it/s]
+[codecarbon INFO @ 19:25:02] Energy consumed for all GPUs : 0.075654 kWh. Total GPU Power : 274.5358730311337 W
+[codecarbon INFO @ 19:25:02] 0.242672 kWh of electricity and 0.000000 L of water were used since the beginning.
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████| 12544/12544 [00:52<00:00, 241.01it/s]
+Epoch 0: 100%|█████████████████████████████████████████████████████████████████████████████████████████████| 55/55 [01:05<00:00,  1.19s/it, loss=nan]
+[codecarbon INFO @ 19:25:16] Energy consumed for RAM : 0.035796 kWh. RAM Power : 70.0 W██████████████████████████████| 50/50 [00:05<00:00,  9.08it/s]
+[codecarbon INFO @ 19:25:17] Delta energy consumed for CPU with cpu_load : 0.001095 kWh, power : 271.9976382625 W
+[codecarbon INFO @ 19:25:17] Energy consumed for All CPU : 0.132599 kWh
+[codecarbon INFO @ 19:25:17] Energy consumed for all GPUs : 0.076494 kWh. Total GPU Power : 201.66259991949383 W
+[codecarbon INFO @ 19:25:17] 0.244889 kWh of electricity and 0.000000 L of water were used since the beginning.
+Epoch 0: 100%|██████████████████████████████████████████████████████| 55/55 [01:08<00:00,  1.24s/it, loss=nan, pixel_F1Score=0.646, pixel_AUPR=0.665]
+2026-07-09 19:25:18,963 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer.fit` stopped: `max_epochs=1` reached.
+Epoch 0: 100%|██████████████████████████████████████████████████████| 55/55 [01:08<00:00,  1.25s/it, loss=nan, pixel_F1Score=0.646, pixel_AUPR=0.665]
+2026-07-09 19:25:19,402 - anomalib.utils.callbacks.timer - INFO - Training took 69.25 seconds
+2026-07-09 19:25:19,582 - anomalib - INFO - Tabella della struttura del modello salvata in: results/patchcore/airport/run.2026-07-09_18-53-29/images/
+15shot/1/runway/model_layers_summary.txt
+/app/venv/lib/python3.8/site-packages/torch/onnx/_internal/jit_utils.py:314: UserWarning: Constant folding - Only steps=1 can be constant folded for
+opset >= 10 onnx::Slice op. Constant folding not applied. (Triggered internally at ../torch/csrc/jit/passes/onnx/constant_fold.cpp:179.)
+  _C._jit_pass_onnx_node_shape_type_inference(node, params_dict, opset_version)
+/app/venv/lib/python3.8/site-packages/torch/onnx/utils.py:739: UserWarning: Constant folding - Only steps=1 can be constant folded for opset >= 10 on
+nx::Slice op. Constant folding not applied. (Triggered internally at ../torch/csrc/jit/passes/onnx/constant_fold.cpp:179.)
+  _C._jit_pass_onnx_graph_shape_type_inference(
+/app/venv/lib/python3.8/site-packages/torch/onnx/utils.py:1244: UserWarning: Constant folding - Only steps=1 can be constant folded for opset >= 10 o
+nnx::Slice op. Constant folding not applied. (Triggered internally at ../torch/csrc/jit/passes/onnx/constant_fold.cpp:179.)
+  _C._jit_pass_onnx_graph_shape_type_inference(
+2026-07-09 19:25:22,316 - anomalib - INFO - Modello ONNX salvato con successo in: results/patchcore/airport/run.2026-07-09_18-53-29/images/15shot/1/r
+unway/model.onnx
+2026-07-09 19:25:22,326 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Testing DataLoader 0:  36%|████████████████████████████████▍                                                         | 18/50 [00:08<00:14,  2.15it/s]
+[codecarbon INFO @ 19:25:31] Energy consumed for RAM : 0.036078 kWh. RAM Power : 70.0 W
+Testing DataLoader 0:  38%|██████████████████████████████████▏                                                       | 19/50 [00:08<00:14,  2.14it/s]
+[codecarbon INFO @ 19:25:32] Delta energy consumed for CPU with cpu_load : 0.001065 kWh, power : 264.5055440725 W
+[codecarbon INFO @ 19:25:32] Energy consumed for All CPU : 0.133664 kWh
+[codecarbon INFO @ 19:25:32] Energy consumed for all GPUs : 0.076971 kWh. Total GPU Power : 114.38448083831766 W
+[codecarbon INFO @ 19:25:32] 0.246713 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:25:32] 0.046288 g.CO2eq/s mean an estimation of 1,459.7419814309924 kg.CO2eq/year
+Testing DataLoader 0:  90%|█████████████████████████████████████████████████████████████████████████████████         | 45/50 [00:23<00:02,  1.94it/s]
+[codecarbon INFO @ 19:25:46] Energy consumed for RAM : 0.036360 kWh. RAM Power : 70.0 W
+Testing DataLoader 0:  92%|██████████████████████████████████████████████████████████████████████████████████▊       | 46/50 [00:23<00:02,  1.94it/s]
+[codecarbon INFO @ 19:25:47] Delta energy consumed for CPU with cpu_load : 0.001081 kWh, power : 268.51189693000003 W
+[codecarbon INFO @ 19:25:47] Energy consumed for All CPU : 0.134746 kWh
+[codecarbon INFO @ 19:25:47] Energy consumed for all GPUs : 0.077429 kWh. Total GPU Power : 109.77800392739928 W
+[codecarbon INFO @ 19:25:47] 0.248534 kWh of electricity and 0.000000 L of water were used since the beginning.
+Testing DataLoader 0: 100%|██████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:26<00:00,  1.90it/s]
+2026-07-09 19:25:50,774 - anomalib.utils.callbacks.timer - INFO - Testing took 28.440458059310913 seconds
+Throughput (batch_size=1) : 1.758058885540026 FPS
+Testing DataLoader 0: 100%|██████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:28<00:00,  1.78it/s]
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃        Test metric        ┃       DataLoader 0        ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│        image_AUROC        │    0.9039999842643738     │
+│       image_F1Score       │    0.8928571939468384     │
+│        pixel_AUPR         │    0.6652921438217163     │
+│       pixel_F1Score       │    0.6460635662078857     │
+└───────────────────────────┴───────────────────────────┘
+
+
+
+k-shot: 15
+run: 2
+category: runway
+
+
+
+2026-07-09 19:25:52,465 - anomalib - INFO - Doing category: runway
+2026-07-09 19:25:52,473 - anomalib.data - INFO - Loading the datamodule
+2026-07-09 19:25:52,474 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-09 19:25:52,475 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+[codecarbon INFO @ 19:26:01] Energy consumed for RAM : 0.036641 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:26:02] Delta energy consumed for CPU with cpu_load : 0.001022 kWh, power : 253.98186810400009 W
+[codecarbon INFO @ 19:26:02] Energy consumed for All CPU : 0.135767 kWh
+[codecarbon INFO @ 19:26:02] Energy consumed for all GPUs : 0.077837 kWh. Total GPU Power : 98.03237473343844 W
+[codecarbon INFO @ 19:26:02] 0.250245 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:26:16] Energy consumed for RAM : 0.036923 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:26:17] Delta energy consumed for CPU with cpu_load : 0.000992 kWh, power : 246.27880372 W
+[codecarbon INFO @ 19:26:17] Energy consumed for All CPU : 0.136760 kWh
+[codecarbon INFO @ 19:26:17] Energy consumed for all GPUs : 0.078213 kWh. Total GPU Power : 90.34698640330403 W
+[codecarbon INFO @ 19:26:17] 0.251896 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:26:31] Energy consumed for RAM : 0.037205 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:26:32] Delta energy consumed for CPU with cpu_load : 0.000957 kWh, power : 237.75230983 W
+[codecarbon INFO @ 19:26:32] Energy consumed for All CPU : 0.137717 kWh
+[codecarbon INFO @ 19:26:32] Energy consumed for all GPUs : 0.078575 kWh. Total GPU Power : 86.92744945441049 W
+[codecarbon INFO @ 19:26:32] 0.253497 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:26:46] Energy consumed for RAM : 0.037487 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:26:47] Delta energy consumed for CPU with cpu_load : 0.001009 kWh, power : 250.51962673750006 W
+[codecarbon INFO @ 19:26:47] Energy consumed for All CPU : 0.138726 kWh
+[codecarbon INFO @ 19:26:47] Energy consumed for all GPUs : 0.078943 kWh. Total GPU Power : 88.33195819629368 W
+[codecarbon INFO @ 19:26:47] 0.255156 kWh of electricity and 0.000000 L of water were used since the beginning.
+2026-07-09 19:26:59,463 - anomalib - INFO - Training on 135 examples
+2026-07-09 19:26:59,463 - anomalib - INFO -                         path  split label                                         image_path  label_index
+ mask_path
+0    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+1    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+2    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+3    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+4    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+..                       ...    ...   ...                                                ...          ...       ...
+130                      NaN    NaN  good  /tmp/tmp63ao944b/imgRAW_2025_10_22_19_42_36_87...            0
+131                      NaN    NaN  good  /tmp/tmp63ao944b/imgRAW_2025_10_22_19_42_36_87...            0
+132                      NaN    NaN  good  /tmp/tmp63ao944b/imgRAW_2025_10_22_19_42_36_87...            0
+133                      NaN    NaN  good  /tmp/tmp63ao944b/imgRAW_2025_10_22_19_42_36_87...            0
+134                      NaN    NaN  good  /tmp/tmp63ao944b/imgRAW_2025_10_22_19_42_36_87...            0
+
+[135 rows x 6 columns]
+2026-07-09 19:26:59,472 - anomalib.models - INFO - Loading the model.
+2026-07-09 19:26:59,474 - anomalib.models.components.base.anomaly_module - INFO - Initializing PatchcoreLightning model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `PrecisionRecallCurve` will save all targets and predi
+ctions in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+Loading model antialiased_wide_resnet50_2 from antialias_cnn
+2026-07-09 19:27:01,007 - anomalib.utils.loggers - INFO - Loading the experiment logger(s)
+2026-07-09 19:27:01,008 - anomalib.utils.callbacks - INFO - Loading the callbacks
+/app/patchcore-few-shot/src/anomalib/utils/callbacks/__init__.py:142: UserWarning: Export option: None not found. Defaulting to no model export
+  warnings.warn(f"Export option: {config.optimization.export_mode} not found. Defaulting to no model export")
+2026-07-09 19:27:01,042 - pytorch_lightning.utilities.rank_zero - INFO - GPU available: True (cuda), used: True
+2026-07-09 19:27:01,042 - pytorch_lightning.utilities.rank_zero - INFO - TPU available: False, using: 0 TPU cores
+2026-07-09 19:27:01,042 - pytorch_lightning.utilities.rank_zero - INFO - IPU available: False, using: 0 IPUs
+2026-07-09 19:27:01,042 - pytorch_lightning.utilities.rank_zero - INFO - HPU available: False, using: 0 HPUs
+2026-07-09 19:27:01,042 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_train_batches=1.0)` was configured so 100% of the batches per
+ epoch will be used..
+2026-07-09 19:27:01,042 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_val_batches=1.0)` was configured so 100% of the batches will
+be used..
+2026-07-09 19:27:01,042 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_test_batches=1.0)` was configured so 100% of the batches will
+ be used..
+2026-07-09 19:27:01,042 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_predict_batches=1.0)` was configured so 100% of the batches w
+ill be used..
+2026-07-09 19:27:01,042 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(val_check_interval=1.0)` was configured so validation will run at t
+he end of the training epoch..
+2026-07-09 19:27:01,042 - anomalib - INFO - Training the model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `ROC` will save all targets and predictions in buffer.
+ For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:613: UserWarning: Checkpoint directory results/patchcore/airpor
+t/run.2026-07-09_18-53-29/weights exists and is not empty.
+  rank_zero_warn(f"Checkpoint directory {dirpath} exists and is not empty.")
+2026-07-09 19:27:01,392 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/core/optimizer.py:183: UserWarning: `LightningModule.configure_optimizers` returned `None`, t
+his fit will run with no optimizer
+  rank_zero_warn(
+2026-07-09 19:27:01,398 - pytorch_lightning.callbacks.model_summary - INFO -
+  | Name                  | Type                     | Params
+-------------------------------------------------------------------
+0 | image_threshold       | AnomalyScoreThreshold    | 0
+1 | pixel_threshold       | AnomalyScoreThreshold    | 0
+2 | model                 | PatchcoreModel           | 24.9 M
+3 | image_metrics         | AnomalibMetricCollection | 0
+4 | pixel_metrics         | AnomalibMetricCollection | 0
+5 | normalization_metrics | MinMax                   | 0
+-------------------------------------------------------------------
+24.9 M    Trainable params
+0         Non-trainable params
+24.9 M    Total params
+99.450    Total estimated model params size (MB)
+Epoch 0:   0%|                                                                                                                | 0/55 [00:00<?, ?it/s]
+[codecarbon INFO @ 19:27:01] Energy consumed for RAM : 0.037772 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:27:02] Delta energy consumed for CPU with cpu_load : 0.000985 kWh, power : 242.202196705 W
+[codecarbon INFO @ 19:27:02] Energy consumed for All CPU : 0.139711 kWh
+[codecarbon INFO @ 19:27:02] Energy consumed for all GPUs : 0.079332 kWh. Total GPU Power : 92.43474262833918 W
+[codecarbon INFO @ 19:27:02] 0.256815 kWh of electricity and 0.000000 L of water were used since the beginning.
+Epoch 0:   9%|████████▌       2026-07-09 19:27:08,617 - anomalib.models.patchcore.lightning_model - INFO - Aggregating the embedding extracted from t
+he training set.[00:00, ?it/s]
+2026-07-09 19:27:08,619 - anomalib.models.patchcore.lightning_model - INFO - Applying core-set subsampling to get the embedding.
+                                                                                                                                                    [
+codecarbon INFO @ 19:27:16] Energy consumed for RAM : 0.038052 kWh. RAM Power : 70.0 W
+ 15%|███████████████▉                                                                                          | 1879/12544 [00:07<00:44, 240.80it/s[
+codecarbon INFO @ 19:27:17] Delta energy consumed for CPU with cpu_load : 0.001071 kWh, power : 267.04747783749997 W
+[codecarbon INFO @ 19:27:17] Energy consumed for All CPU : 0.140782 kWh                                        | 2003/12544 [00:08<00:43, 240.46it/s]
+[codecarbon INFO @ 19:27:17] Energy consumed for all GPUs : 0.080219 kWh. Total GPU Power : 213.81662017843746 W
+[codecarbon INFO @ 19:27:17] 0.259053 kWh of electricity and 0.000000 L of water were used since the beginning.
+                                                                                                                                                    [
+codecarbon INFO @ 19:27:31] Energy consumed for RAM : 0.038334 kWh. RAM Power : 70.0 W
+ 44%|██████████████████████████████████████████████▍                                                           | 5494/12544 [00:22<00:29, 240.75it/s[
+codecarbon INFO @ 19:27:32] Delta energy consumed for CPU with cpu_load : 0.001022 kWh, power : 253.74790016499998 W
+[codecarbon INFO @ 19:27:32] Energy consumed for All CPU : 0.141803 kWh                                        | 5619/12544 [00:23<00:28, 240.99it/s]
+[codecarbon INFO @ 19:27:32] Energy consumed for all GPUs : 0.081445 kWh. Total GPU Power : 294.2135728349496 W
+[codecarbon INFO @ 19:27:32] 0.261583 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:27:32] 0.040951 g.CO2eq/s mean an estimation of 1,291.4224190719428 kg.CO2eq/year
+                                                                                                                                                    [
+codecarbon INFO @ 19:27:46] Energy consumed for RAM : 0.038616 kWh. RAM Power : 70.0 W
+ 73%|████████████████████████████████████████████████████████████████████████████▉                             | 9111/12544 [00:37<00:14, 241.44it/s[
+codecarbon INFO @ 19:27:47] Delta energy consumed for CPU with cpu_load : 0.001008 kWh, power : 250.16431359999996 W
+[codecarbon INFO @ 19:27:47] Energy consumed for All CPU : 0.142811 kWh███████████▊                            | 9211/12544 [00:38<00:13, 240.17it/s]
+[codecarbon INFO @ 19:27:47] Energy consumed for all GPUs : 0.082623 kWh. Total GPU Power : 282.6880158805964 W
+[codecarbon INFO @ 19:27:47] 0.264051 kWh of electricity and 0.000000 L of water were used since the beginning.
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████| 12544/12544 [00:52<00:00, 240.57it/s]
+                                                                                                                                                    [
+codecarbon INFO @ 19:28:01] Energy consumed for RAM : 0.038898 kWh. RAM Power : 70.0 W                                        | 0/50 [00:00<?, ?it/s]
+Epoch 0:  25%|███████████████████████▋                                                                     | 14/55 [01:00<02:57,  4.33s/it, loss=nan]
+[codecarbon INFO @ 19:28:02] Delta energy consumed for CPU with cpu_load : 0.001069 kWh, power : 265.4374327825 W     | 9/50 [00:00<00:02, 18.45it/s]
+[codecarbon INFO @ 19:28:02] Energy consumed for All CPU : 0.143880 kWh
+[codecarbon INFO @ 19:28:02] Energy consumed for all GPUs : 0.083712 kWh. Total GPU Power : 261.22093048537835 W
+[codecarbon INFO @ 19:28:02] 0.266490 kWh of electricity and 0.000000 L of water were used since the beginning.
+Epoch 0: 100%|██████████████████████████████████████████████████████| 55/55 [01:06<00:00,  1.21s/it, loss=nan, pixel_F1Score=0.657, pixel_AUPR=0.676]
+2026-07-09 19:28:08,854 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer.fit` stopped: `max_epochs=1` reached.
+Epoch 0: 100%|██████████████████████████████████████████████████████| 55/55 [01:07<00:00,  1.23s/it, loss=nan, pixel_F1Score=0.657, pixel_AUPR=0.676]
+2026-07-09 19:28:09,277 - anomalib.utils.callbacks.timer - INFO - Training took 67.88 seconds
+2026-07-09 19:28:09,418 - anomalib - INFO - Tabella della struttura del modello salvata in: results/patchcore/airport/run.2026-07-09_18-53-29/images/
+15shot/2/runway/model_layers_summary.txt
+/app/venv/lib/python3.8/site-packages/torch/onnx/_internal/jit_utils.py:314: UserWarning: Constant folding - Only steps=1 can be constant folded for
+opset >= 10 onnx::Slice op. Constant folding not applied. (Triggered internally at ../torch/csrc/jit/passes/onnx/constant_fold.cpp:179.)
+  _C._jit_pass_onnx_node_shape_type_inference(node, params_dict, opset_version)
+/app/venv/lib/python3.8/site-packages/torch/onnx/utils.py:739: UserWarning: Constant folding - Only steps=1 can be constant folded for opset >= 10 on
+nx::Slice op. Constant folding not applied. (Triggered internally at ../torch/csrc/jit/passes/onnx/constant_fold.cpp:179.)
+  _C._jit_pass_onnx_graph_shape_type_inference(
+/app/venv/lib/python3.8/site-packages/torch/onnx/utils.py:1244: UserWarning: Constant folding - Only steps=1 can be constant folded for opset >= 10 o
+nnx::Slice op. Constant folding not applied. (Triggered internally at ../torch/csrc/jit/passes/onnx/constant_fold.cpp:179.)
+  _C._jit_pass_onnx_graph_shape_type_inference(
+2026-07-09 19:28:12,199 - anomalib - INFO - Modello ONNX salvato con successo in: results/patchcore/airport/run.2026-07-09_18-53-29/images/15shot/2/r
+unway/model.onnx
+2026-07-09 19:28:12,211 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Testing DataLoader 0:  18%|████████████████▍                                                                          | 9/50 [00:03<00:16,  2.43it/s]
+[codecarbon INFO @ 19:28:16] Energy consumed for RAM : 0.039180 kWh. RAM Power : 70.0 W
+Testing DataLoader 0:  20%|██████████████████                                                                        | 10/50 [00:04<00:16,  2.40it/s]
+[codecarbon INFO @ 19:28:17] Delta energy consumed for CPU with cpu_load : 0.001129 kWh, power : 280.448420344 W
+[codecarbon INFO @ 19:28:17] Energy consumed for All CPU : 0.145009 kWh
+[codecarbon INFO @ 19:28:17] Energy consumed for all GPUs : 0.084219 kWh. Total GPU Power : 121.66376950024447 W
+[codecarbon INFO @ 19:28:17] 0.268408 kWh of electricity and 0.000000 L of water were used since the beginning.
+Testing DataLoader 0:  78%|██████████████████████████████████████████████████████████████████████▏                   | 39/50 [00:18<00:05,  2.07it/s]
+[codecarbon INFO @ 19:28:31] Energy consumed for RAM : 0.039462 kWh. RAM Power : 70.0 W
+Testing DataLoader 0:  80%|████████████████████████████████████████████████████████████████████████                  | 40/50 [00:19<00:04,  2.07it/s]
+[codecarbon INFO @ 19:28:32] Delta energy consumed for CPU with cpu_load : 0.001048 kWh, power : 260.266884295 W
+[codecarbon INFO @ 19:28:32] Energy consumed for All CPU : 0.146058 kWh
+[codecarbon INFO @ 19:28:32] Energy consumed for all GPUs : 0.084686 kWh. Total GPU Power : 112.22504193456531 W
+[codecarbon INFO @ 19:28:32] 0.270206 kWh of electricity and 0.000000 L of water were used since the beginning.
+Testing DataLoader 0: 100%|██████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:24<00:00,  2.03it/s]
+2026-07-09 19:28:39,044 - anomalib.utils.callbacks.timer - INFO - Testing took 26.818845510482788 seconds
+Throughput (batch_size=1) : 1.8643606407463105 FPS
+Testing DataLoader 0: 100%|██████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:26<00:00,  1.88it/s]
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃        Test metric        ┃       DataLoader 0        ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│        image_AUROC        │            1.0            │
+│       image_F1Score       │            1.0            │
+│        pixel_AUPR         │    0.6764421463012695     │
+│       pixel_F1Score       │    0.6566875576972961     │
+└───────────────────────────┴───────────────────────────┘
+
+
+
+k-shot: 15
+run: 3
+category: runway
+
+
+
+2026-07-09 19:28:40,796 - anomalib - INFO - Doing category: runway
+2026-07-09 19:28:40,808 - anomalib.data - INFO - Loading the datamodule
+2026-07-09 19:28:40,809 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-09 19:28:40,809 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+[codecarbon INFO @ 19:28:46] Energy consumed for RAM : 0.039744 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:28:47] Delta energy consumed for CPU with cpu_load : 0.001079 kWh, power : 267.9989357875001 W
+[codecarbon INFO @ 19:28:47] Energy consumed for All CPU : 0.147137 kWh
+[codecarbon INFO @ 19:28:47] Energy consumed for all GPUs : 0.085115 kWh. Total GPU Power : 102.83997741585536 W
+[codecarbon INFO @ 19:28:47] 0.271995 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:29:01] Energy consumed for RAM : 0.040026 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:29:02] Delta energy consumed for CPU with cpu_load : 0.000941 kWh, power : 233.6097257725 W
+[codecarbon INFO @ 19:29:02] Energy consumed for All CPU : 0.148078 kWh
+[codecarbon INFO @ 19:29:02] Energy consumed for all GPUs : 0.085510 kWh. Total GPU Power : 94.89516867226986 W
+[codecarbon INFO @ 19:29:02] 0.273614 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:29:16] Energy consumed for RAM : 0.040307 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:29:17] Delta energy consumed for CPU with cpu_load : 0.000947 kWh, power : 235.031381365 W
+[codecarbon INFO @ 19:29:17] Energy consumed for All CPU : 0.149024 kWh
+[codecarbon INFO @ 19:29:17] Energy consumed for all GPUs : 0.085893 kWh. Total GPU Power : 91.88536066871734 W
+[codecarbon INFO @ 19:29:17] 0.275225 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:29:31] Energy consumed for RAM : 0.040589 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:29:32] Delta energy consumed for CPU with cpu_load : 0.000960 kWh, power : 238.35118830250002 W
+[codecarbon INFO @ 19:29:32] Energy consumed for All CPU : 0.149984 kWh
+[codecarbon INFO @ 19:29:32] Energy consumed for all GPUs : 0.086262 kWh. Total GPU Power : 88.49953360237008 W
+[codecarbon INFO @ 19:29:32] 0.276835 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:29:32] 0.042032 g.CO2eq/s mean an estimation of 1,325.5081847245335 kg.CO2eq/year
+[codecarbon INFO @ 19:29:46] Energy consumed for RAM : 0.040871 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:29:47] Delta energy consumed for CPU with cpu_load : 0.000977 kWh, power : 242.3898805225 W
+[codecarbon INFO @ 19:29:47] Energy consumed for All CPU : 0.150961 kWh
+[codecarbon INFO @ 19:29:47] Energy consumed for all GPUs : 0.086623 kWh. Total GPU Power : 86.65585088201244 W
+[codecarbon INFO @ 19:29:47] 0.278455 kWh of electricity and 0.000000 L of water were used since the beginning.
+2026-07-09 19:29:49,702 - anomalib - INFO - Training on 135 examples
+2026-07-09 19:29:49,702 - anomalib - INFO -                         path  split label                                         image_path  label_index
+ mask_path
+0    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+1    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+2    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+3    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+4    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+..                       ...    ...   ...                                                ...          ...       ...
+130                      NaN    NaN  good  /tmp/tmpjsmsb7s0/imgRAW_2025_10_22_19_42_59_18...            0
+131                      NaN    NaN  good  /tmp/tmpjsmsb7s0/imgRAW_2025_10_22_19_42_59_18...            0
+132                      NaN    NaN  good  /tmp/tmpjsmsb7s0/imgRAW_2025_10_22_19_42_59_18...            0
+133                      NaN    NaN  good  /tmp/tmpjsmsb7s0/imgRAW_2025_10_22_19_42_59_18...            0
+134                      NaN    NaN  good  /tmp/tmpjsmsb7s0/imgRAW_2025_10_22_19_42_59_18...            0
+
+[135 rows x 6 columns]
+2026-07-09 19:29:49,712 - anomalib.models - INFO - Loading the model.
+2026-07-09 19:29:49,715 - anomalib.models.components.base.anomaly_module - INFO - Initializing PatchcoreLightning model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `PrecisionRecallCurve` will save all targets and predi
+ctions in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+Loading model antialiased_wide_resnet50_2 from antialias_cnn
+2026-07-09 19:29:51,709 - anomalib.utils.loggers - INFO - Loading the experiment logger(s)
+2026-07-09 19:29:51,709 - anomalib.utils.callbacks - INFO - Loading the callbacks
+/app/patchcore-few-shot/src/anomalib/utils/callbacks/__init__.py:142: UserWarning: Export option: None not found. Defaulting to no model export
+  warnings.warn(f"Export option: {config.optimization.export_mode} not found. Defaulting to no model export")
+2026-07-09 19:29:51,746 - pytorch_lightning.utilities.rank_zero - INFO - GPU available: True (cuda), used: True
+2026-07-09 19:29:51,746 - pytorch_lightning.utilities.rank_zero - INFO - TPU available: False, using: 0 TPU cores
+2026-07-09 19:29:51,746 - pytorch_lightning.utilities.rank_zero - INFO - IPU available: False, using: 0 IPUs
+2026-07-09 19:29:51,746 - pytorch_lightning.utilities.rank_zero - INFO - HPU available: False, using: 0 HPUs
+2026-07-09 19:29:51,746 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_train_batches=1.0)` was configured so 100% of the batches per
+ epoch will be used..
+2026-07-09 19:29:51,746 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_val_batches=1.0)` was configured so 100% of the batches will
+be used..
+2026-07-09 19:29:51,746 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_test_batches=1.0)` was configured so 100% of the batches will
+ be used..
+2026-07-09 19:29:51,746 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_predict_batches=1.0)` was configured so 100% of the batches w
+ill be used..
+2026-07-09 19:29:51,746 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(val_check_interval=1.0)` was configured so validation will run at t
+he end of the training epoch..
+2026-07-09 19:29:51,746 - anomalib - INFO - Training the model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `ROC` will save all targets and predictions in buffer.
+ For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:613: UserWarning: Checkpoint directory results/patchcore/airpor
+t/run.2026-07-09_18-53-29/weights exists and is not empty.
+  rank_zero_warn(f"Checkpoint directory {dirpath} exists and is not empty.")
+2026-07-09 19:29:52,185 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/core/optimizer.py:183: UserWarning: `LightningModule.configure_optimizers` returned `None`, t
+his fit will run with no optimizer
+  rank_zero_warn(
+2026-07-09 19:29:52,190 - pytorch_lightning.callbacks.model_summary - INFO -
+  | Name                  | Type                     | Params
+-------------------------------------------------------------------
+0 | image_threshold       | AnomalyScoreThreshold    | 0
+1 | pixel_threshold       | AnomalyScoreThreshold    | 0
+2 | model                 | PatchcoreModel           | 24.9 M
+3 | image_metrics         | AnomalibMetricCollection | 0
+4 | pixel_metrics         | AnomalibMetricCollection | 0
+5 | normalization_metrics | MinMax                   | 0
+-------------------------------------------------------------------
+24.9 M    Trainable params
+0         Non-trainable params
+24.9 M    Total params
+99.450    Total estimated model params size (MB)
+Epoch 0:   9%|████████▌       2026-07-09 19:29:59,719 - anomalib.models.patchcore.lightning_model - INFO - Aggregating the embedding extracted from t
+he training set.[00:00, ?it/s]
+2026-07-09 19:29:59,720 - anomalib.models.patchcore.lightning_model - INFO - Applying core-set subsampling to get the embedding.
+                                                                                                                                                    [
+codecarbon INFO @ 19:30:01] Energy consumed for RAM : 0.041153 kWh. RAM Power : 70.0 W
+  3%|███▌                                                                                                       | 422/12544 [00:01<00:50, 241.44it/s[
+codecarbon INFO @ 19:30:02] Delta energy consumed for CPU with cpu_load : 0.001094 kWh, power : 271.76246785750004 W
+[codecarbon INFO @ 19:30:02] Energy consumed for All CPU : 0.152055 kWh                                         | 547/12544 [00:02<00:49, 242.29it/s]
+[codecarbon INFO @ 19:30:02] Energy consumed for all GPUs : 0.087162 kWh. Total GPU Power : 129.26664752536342 W
+[codecarbon INFO @ 19:30:02] 0.280370 kWh of electricity and 0.000000 L of water were used since the beginning.
+                                                                                                                                                    [
+codecarbon INFO @ 19:30:16] Energy consumed for RAM : 0.041435 kWh. RAM Power : 70.0 W
+ 32%|██████████████████████████████████                                                                        | 4036/12544 [00:16<00:35, 241.08it/s[
+codecarbon INFO @ 19:30:17] Delta energy consumed for CPU with cpu_load : 0.000987 kWh, power : 245.05928747500005 W
+[codecarbon INFO @ 19:30:17] Energy consumed for All CPU : 0.153042 kWh                                        | 4161/12544 [00:17<00:34, 240.35it/s]
+[codecarbon INFO @ 19:30:17] Energy consumed for all GPUs : 0.088390 kWh. Total GPU Power : 294.9442103849014 W
+[codecarbon INFO @ 19:30:17] 0.282867 kWh of electricity and 0.000000 L of water were used since the beginning.
+                                                                                                                                                    [
+codecarbon INFO @ 19:30:31] Energy consumed for RAM : 0.041717 kWh. RAM Power : 70.0 W
+ 61%|████████████████████████████████████████████████████████████████▍                                         | 7632/12544 [00:31<00:20, 239.90it/s[
+codecarbon INFO @ 19:30:32] Delta energy consumed for CPU with cpu_load : 0.001032 kWh, power : 256.20086038000005 W
+[codecarbon INFO @ 19:30:32] Energy consumed for All CPU : 0.154073 kWh                                        | 7756/12544 [00:32<00:19, 240.38it/s]
+[codecarbon INFO @ 19:30:32] Energy consumed for all GPUs : 0.089605 kWh. Total GPU Power : 291.61497931067026 W
+[codecarbon INFO @ 19:30:32] 0.285396 kWh of electricity and 0.000000 L of water were used since the beginning.
+                                                                                                                                                    [
+codecarbon INFO @ 19:30:46] Energy consumed for RAM : 0.041999 kWh. RAM Power : 70.0 W
+ 90%|██████████████████████████████████████████████████████████████████████████████████████████████▏          | 11245/12544 [00:46<00:05, 239.39it/s[
+codecarbon INFO @ 19:30:47] Delta energy consumed for CPU with cpu_load : 0.001018 kWh, power : 252.77630327500006 W
+[codecarbon INFO @ 19:30:47] Energy consumed for All CPU : 0.155091 kWh█████████████████████████████▏         | 11366/12544 [00:47<00:04, 237.78it/s]
+[codecarbon INFO @ 19:30:47] Energy consumed for all GPUs : 0.090795 kWh. Total GPU Power : 285.40302408943927 W
+[codecarbon INFO @ 19:30:47] 0.287885 kWh of electricity and 0.000000 L of water were used since the beginning.
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████| 12544/12544 [00:52<00:00, 240.56it/s]
+Epoch 0: 100%|██████████████████████████████████████████████████████| 55/55 [01:06<00:00,  1.21s/it, loss=nan, pixel_F1Score=0.657, pixel_AUPR=0.677]
+2026-07-09 19:30:59,417 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer.fit` stopped: `max_epochs=1` reached.
+Epoch 0: 100%|██████████████████████████████████████████████████████| 55/55 [01:07<00:00,  1.22s/it, loss=nan, pixel_F1Score=0.657, pixel_AUPR=0.677]
+2026-07-09 19:30:59,810 - anomalib.utils.callbacks.timer - INFO - Training took 67.62 seconds
+2026-07-09 19:30:59,969 - anomalib - INFO - Tabella della struttura del modello salvata in: results/patchcore/airport/run.2026-07-09_18-53-29/images/
+15shot/3/runway/model_layers_summary.txt
+/app/venv/lib/python3.8/site-packages/torch/onnx/_internal/jit_utils.py:314: UserWarning: Constant folding - Only steps=1 can be constant folded for
+opset >= 10 onnx::Slice op. Constant folding not applied. (Triggered internally at ../torch/csrc/jit/passes/onnx/constant_fold.cpp:179.)
+  _C._jit_pass_onnx_node_shape_type_inference(node, params_dict, opset_version)
+/app/venv/lib/python3.8/site-packages/torch/onnx/utils.py:739: UserWarning: Constant folding - Only steps=1 can be constant folded for opset >= 10 on
+nx::Slice op. Constant folding not applied. (Triggered internally at ../torch/csrc/jit/passes/onnx/constant_fold.cpp:179.)
+  _C._jit_pass_onnx_graph_shape_type_inference(
+/app/venv/lib/python3.8/site-packages/torch/onnx/utils.py:1244: UserWarning: Constant folding - Only steps=1 can be constant folded for opset >= 10 o
+nnx::Slice op. Constant folding not applied. (Triggered internally at ../torch/csrc/jit/passes/onnx/constant_fold.cpp:179.)
+  _C._jit_pass_onnx_graph_shape_type_inference(
+[codecarbon INFO @ 19:31:02] Energy consumed for RAM : 0.042282 kWh. RAM Power : 70.0 W
+2026-07-09 19:31:02,685 - anomalib - INFO - Modello ONNX salvato con successo in: results/patchcore/airport/run.2026-07-09_18-53-29/images/15shot/3/r
+unway/model.onnx
+2026-07-09 19:31:02,700 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Testing: 0it [00:00, ?it/s][codecarbon INFO @ 19:31:02] Delta energy consumed for CPU with cpu_load : 0.001177 kWh, power : 280.18330144 W
+[codecarbon INFO @ 19:31:02] Energy consumed for All CPU : 0.156269 kWh
+[codecarbon INFO @ 19:31:02] Energy consumed for all GPUs : 0.091540 kWh. Total GPU Power : 170.61779711481938 W
+[codecarbon INFO @ 19:31:02] 0.290091 kWh of electricity and 0.000000 L of water were used since the beginning.
+Testing DataLoader 0:  52%|██████████████████████████████████████████████▊                                           | 26/50 [00:12<00:11,  2.02it/s]
+[codecarbon INFO @ 19:31:16] Energy consumed for RAM : 0.042550 kWh. RAM Power : 70.0 W
+Testing DataLoader 0:  54%|████████████████████████████████████████████████▌                                         | 27/50 [00:13<00:11,  2.02it/s]
+[codecarbon INFO @ 19:31:17] Delta energy consumed for CPU with cpu_load : 0.001027 kWh, power : 267.56241691 W
+[codecarbon INFO @ 19:31:17] Energy consumed for All CPU : 0.157296 kWh
+[codecarbon INFO @ 19:31:17] Energy consumed for all GPUs : 0.091991 kWh. Total GPU Power : 113.38803254660357 W
+[codecarbon INFO @ 19:31:17] 0.291838 kWh of electricity and 0.000000 L of water were used since the beginning.
+Testing DataLoader 0: 100%|██████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:25<00:00,  1.96it/s]
+2026-07-09 19:31:30,577 - anomalib.utils.callbacks.timer - INFO - Testing took 27.860466480255127 seconds
+Throughput (batch_size=1) : 1.794657675076449 FPS
+Testing DataLoader 0: 100%|██████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:27<00:00,  1.82it/s]
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃        Test metric        ┃       DataLoader 0        ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│        image_AUROC        │    0.9983999729156494     │
+│       image_F1Score       │    0.9803921580314636     │
+│        pixel_AUPR         │     0.677008867263794     │
+│       pixel_F1Score       │    0.6567625999450684     │
+└───────────────────────────┴───────────────────────────┘
+[codecarbon INFO @ 19:31:31] Energy consumed for RAM : 0.042832 kWh. RAM Power : 70.0 W
+
+
+
+k-shot: 15
+run: 4
+category: runway
+
+
+
+2026-07-09 19:31:32,019 - anomalib - INFO - Doing category: runway
+2026-07-09 19:31:32,028 - anomalib.data - INFO - Loading the datamodule
+2026-07-09 19:31:32,029 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-09 19:31:32,030 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+[codecarbon INFO @ 19:31:32] Delta energy consumed for CPU with cpu_load : 0.001097 kWh, power : 272.4666226 W
+[codecarbon INFO @ 19:31:32] Energy consumed for All CPU : 0.158393 kWh
+[codecarbon INFO @ 19:31:32] Energy consumed for all GPUs : 0.092429 kWh. Total GPU Power : 105.06609634368479 W
+[codecarbon INFO @ 19:31:32] 0.293654 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:31:32] 0.046328 g.CO2eq/s mean an estimation of 1,461.0118071024392 kg.CO2eq/year
+[codecarbon INFO @ 19:31:46] Energy consumed for RAM : 0.043114 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:31:47] Delta energy consumed for CPU with cpu_load : 0.000933 kWh, power : 231.7265323375 W
+[codecarbon INFO @ 19:31:47] Energy consumed for All CPU : 0.159326 kWh
+[codecarbon INFO @ 19:31:47] Energy consumed for all GPUs : 0.092805 kWh. Total GPU Power : 90.3937990372443 W
+[codecarbon INFO @ 19:31:47] 0.295246 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:32:01] Energy consumed for RAM : 0.043396 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:32:02] Delta energy consumed for CPU with cpu_load : 0.000996 kWh, power : 247.3870484875 W
+[codecarbon INFO @ 19:32:02] Energy consumed for All CPU : 0.160323 kWh
+[codecarbon INFO @ 19:32:02] Energy consumed for all GPUs : 0.093186 kWh. Total GPU Power : 91.2360619680988 W
+[codecarbon INFO @ 19:32:02] 0.296904 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:32:16] Energy consumed for RAM : 0.043678 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:32:17] Delta energy consumed for CPU with cpu_load : 0.000955 kWh, power : 237.21499677999998 W
+[codecarbon INFO @ 19:32:17] Energy consumed for All CPU : 0.161278 kWh
+[codecarbon INFO @ 19:32:17] Energy consumed for all GPUs : 0.093556 kWh. Total GPU Power : 88.89783380072839 W
+[codecarbon INFO @ 19:32:17] 0.298512 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:32:31] Energy consumed for RAM : 0.043960 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:32:32] Delta energy consumed for CPU with cpu_load : 0.001006 kWh, power : 249.71636049250003 W
+[codecarbon INFO @ 19:32:32] Energy consumed for All CPU : 0.162284 kWh
+[codecarbon INFO @ 19:32:32] Energy consumed for all GPUs : 0.093919 kWh. Total GPU Power : 87.21725956817382 W
+[codecarbon INFO @ 19:32:32] 0.300163 kWh of electricity and 0.000000 L of water were used since the beginning.
+2026-07-09 19:32:39,514 - anomalib - INFO - Training on 135 examples
+2026-07-09 19:32:39,514 - anomalib - INFO -                         path  split label                                         image_path  label_index
+ mask_path
+0    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+1    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+2    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+3    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+4    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+..                       ...    ...   ...                                                ...          ...       ...
+130                      NaN    NaN  good  /tmp/tmpq65drkqc/imgRAW_2025_10_22_19_42_50_62...            0
+131                      NaN    NaN  good  /tmp/tmpq65drkqc/imgRAW_2025_10_22_19_42_50_62...            0
+132                      NaN    NaN  good  /tmp/tmpq65drkqc/imgRAW_2025_10_22_19_42_50_62...            0
+133                      NaN    NaN  good  /tmp/tmpq65drkqc/imgRAW_2025_10_22_19_42_50_62...            0
+134                      NaN    NaN  good  /tmp/tmpq65drkqc/imgRAW_2025_10_22_19_42_50_62...            0
+
+[135 rows x 6 columns]
+2026-07-09 19:32:39,526 - anomalib.models - INFO - Loading the model.
+2026-07-09 19:32:39,527 - anomalib.models.components.base.anomaly_module - INFO - Initializing PatchcoreLightning model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `PrecisionRecallCurve` will save all targets and predi
+ctions in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+Loading model antialiased_wide_resnet50_2 from antialias_cnn
+2026-07-09 19:32:41,119 - anomalib.utils.loggers - INFO - Loading the experiment logger(s)
+2026-07-09 19:32:41,119 - anomalib.utils.callbacks - INFO - Loading the callbacks
+/app/patchcore-few-shot/src/anomalib/utils/callbacks/__init__.py:142: UserWarning: Export option: None not found. Defaulting to no model export
+  warnings.warn(f"Export option: {config.optimization.export_mode} not found. Defaulting to no model export")
+2026-07-09 19:32:41,161 - pytorch_lightning.utilities.rank_zero - INFO - GPU available: True (cuda), used: True
+2026-07-09 19:32:41,161 - pytorch_lightning.utilities.rank_zero - INFO - TPU available: False, using: 0 TPU cores
+2026-07-09 19:32:41,162 - pytorch_lightning.utilities.rank_zero - INFO - IPU available: False, using: 0 IPUs
+2026-07-09 19:32:41,162 - pytorch_lightning.utilities.rank_zero - INFO - HPU available: False, using: 0 HPUs
+2026-07-09 19:32:41,162 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_train_batches=1.0)` was configured so 100% of the batches per
+ epoch will be used..
+2026-07-09 19:32:41,162 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_val_batches=1.0)` was configured so 100% of the batches will
+be used..
+2026-07-09 19:32:41,162 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_test_batches=1.0)` was configured so 100% of the batches will
+ be used..
+2026-07-09 19:32:41,162 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_predict_batches=1.0)` was configured so 100% of the batches w
+ill be used..
+2026-07-09 19:32:41,162 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(val_check_interval=1.0)` was configured so validation will run at t
+he end of the training epoch..
+2026-07-09 19:32:41,162 - anomalib - INFO - Training the model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `ROC` will save all targets and predictions in buffer.
+ For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:613: UserWarning: Checkpoint directory results/patchcore/airpor
+t/run.2026-07-09_18-53-29/weights exists and is not empty.
+  rank_zero_warn(f"Checkpoint directory {dirpath} exists and is not empty.")
+2026-07-09 19:32:41,581 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/core/optimizer.py:183: UserWarning: `LightningModule.configure_optimizers` returned `None`, t
+his fit will run with no optimizer
+  rank_zero_warn(
+2026-07-09 19:32:41,589 - pytorch_lightning.callbacks.model_summary - INFO -
+  | Name                  | Type                     | Params
+-------------------------------------------------------------------
+0 | image_threshold       | AnomalyScoreThreshold    | 0
+1 | pixel_threshold       | AnomalyScoreThreshold    | 0
+2 | model                 | PatchcoreModel           | 24.9 M
+3 | image_metrics         | AnomalibMetricCollection | 0
+4 | pixel_metrics         | AnomalibMetricCollection | 0
+5 | normalization_metrics | MinMax                   | 0
+-------------------------------------------------------------------
+24.9 M    Trainable params
+0         Non-trainable params
+24.9 M    Total params
+99.450    Total estimated model params size (MB)
+Epoch 0:   0%|                                                                                                                | 0/55 [00:00<?, ?it/s]
+[codecarbon INFO @ 19:32:46] Energy consumed for RAM : 0.044242 kWh. RAM Power : 70.0 W
+Epoch 0:   2%|█▋                                                                                            | 1/55 [00:05<04:44,  5.27s/it, loss=nan]
+[codecarbon INFO @ 19:32:47] Delta energy consumed for CPU with cpu_load : 0.000996 kWh, power : 247.407768805 W
+[codecarbon INFO @ 19:32:47] Energy consumed for All CPU : 0.163280 kWh
+[codecarbon INFO @ 19:32:47] Energy consumed for all GPUs : 0.094288 kWh. Total GPU Power : 88.35807991221499 W
+[codecarbon INFO @ 19:32:47] 0.301809 kWh of electricity and 0.000000 L of water were used since the beginning.
+Epoch 0:   9%|████████▌       2026-07-09 19:32:49,158 - anomalib.models.patchcore.lightning_model - INFO - Aggregating the embedding extracted from t
+he training set.[00:00, ?it/s]
+2026-07-09 19:32:49,159 - anomalib.models.patchcore.lightning_model - INFO - Applying core-set subsampling to get the embedding.
+                                                                                                                                                    [
+codecarbon INFO @ 19:33:01] Energy consumed for RAM : 0.044524 kWh. RAM Power : 70.0 W
+ 24%|█████████████████████████                                                                                 | 2962/12544 [00:12<00:40, 238.47it/s[
+codecarbon INFO @ 19:33:02] Delta energy consumed for CPU with cpu_load : 0.001032 kWh, power : 256.32394366 W
+[codecarbon INFO @ 19:33:02] Energy consumed for All CPU : 0.164312 kWh                                        | 3086/12544 [00:12<00:39, 239.79it/s]
+[codecarbon INFO @ 19:33:02] Energy consumed for all GPUs : 0.095420 kWh. Total GPU Power : 271.8011521213248 W
+[codecarbon INFO @ 19:33:02] 0.304256 kWh of electricity and 0.000000 L of water were used since the beginning.
+                                                                                                                                                    [
+codecarbon INFO @ 19:33:16] Energy consumed for RAM : 0.044805 kWh. RAM Power : 70.0 W
+ 52%|███████████████████████████████████████████████████████▌                                                  | 6579/12544 [00:27<00:24, 241.76it/s[
+codecarbon INFO @ 19:33:17] Delta energy consumed for CPU with cpu_load : 0.000970 kWh, power : 240.76100647750002 W
+[codecarbon INFO @ 19:33:17] Energy consumed for All CPU : 0.165282 kWh                                        | 6704/12544 [00:27<00:24, 242.10it/s]
+[codecarbon INFO @ 19:33:17] Energy consumed for all GPUs : 0.096645 kWh. Total GPU Power : 294.0410259507578 W
+[codecarbon INFO @ 19:33:17] 0.306732 kWh of electricity and 0.000000 L of water were used since the beginning.
+                                                                                                                                                    [
+codecarbon INFO @ 19:33:31] Energy consumed for RAM : 0.045087 kWh. RAM Power : 70.0 W
+ 81%|█████████████████████████████████████████████████████████████████████████████████████▍                   | 10200/12544 [00:42<00:09, 239.22it/s[
+codecarbon INFO @ 19:33:32] Delta energy consumed for CPU with cpu_load : 0.000990 kWh, power : 245.71296964750002 W
+[codecarbon INFO @ 19:33:32] Energy consumed for All CPU : 0.166271 kWh████████████████████▍                  | 10322/12544 [00:42<00:09, 240.07it/s]
+[codecarbon INFO @ 19:33:32] Energy consumed for all GPUs : 0.097851 kWh. Total GPU Power : 289.3827348137196 W
+[codecarbon INFO @ 19:33:32] 0.309209 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:33:32] 0.042867 g.CO2eq/s mean an estimation of 1,351.8443148812762 kg.CO2eq/year
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████| 12544/12544 [00:52<00:00, 240.96it/s]
+Epoch 0: 100%|█████████████████████████████████████████████████████████████████████████████████████████████| 55/55 [01:03<00:00,  1.16s/it, loss=nan]
+[codecarbon INFO @ 19:33:46] Energy consumed for RAM : 0.045369 kWh. RAM Power : 70.0 W██████████████████████████████| 50/50 [00:03<00:00, 14.48it/s]
+[codecarbon INFO @ 19:33:47] Delta energy consumed for CPU with cpu_load : 0.001080 kWh, power : 268.027273885 W
+[codecarbon INFO @ 19:33:47] Energy consumed for All CPU : 0.167351 kWh
+[codecarbon INFO @ 19:33:47] Energy consumed for all GPUs : 0.098787 kWh. Total GPU Power : 224.71973447696274 W
+[codecarbon INFO @ 19:33:47] 0.311507 kWh of electricity and 0.000000 L of water were used since the beginning.
+Epoch 0: 100%|██████████████████████████████████████████████████████| 55/55 [01:06<00:00,  1.20s/it, loss=nan, pixel_F1Score=0.649, pixel_AUPR=0.669]
+2026-07-09 19:33:48,307 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer.fit` stopped: `max_epochs=1` reached.
+Epoch 0: 100%|██████████████████████████████████████████████████████| 55/55 [01:06<00:00,  1.21s/it, loss=nan, pixel_F1Score=0.649, pixel_AUPR=0.669]
+2026-07-09 19:33:48,680 - anomalib.utils.callbacks.timer - INFO - Training took 67.10 seconds
+2026-07-09 19:33:48,830 - anomalib - INFO - Tabella della struttura del modello salvata in: results/patchcore/airport/run.2026-07-09_18-53-29/images/
+15shot/4/runway/model_layers_summary.txt
+/app/venv/lib/python3.8/site-packages/torch/onnx/_internal/jit_utils.py:314: UserWarning: Constant folding - Only steps=1 can be constant folded for
+opset >= 10 onnx::Slice op. Constant folding not applied. (Triggered internally at ../torch/csrc/jit/passes/onnx/constant_fold.cpp:179.)
+  _C._jit_pass_onnx_node_shape_type_inference(node, params_dict, opset_version)
+/app/venv/lib/python3.8/site-packages/torch/onnx/utils.py:739: UserWarning: Constant folding - Only steps=1 can be constant folded for opset >= 10 on
+nx::Slice op. Constant folding not applied. (Triggered internally at ../torch/csrc/jit/passes/onnx/constant_fold.cpp:179.)
+  _C._jit_pass_onnx_graph_shape_type_inference(
+/app/venv/lib/python3.8/site-packages/torch/onnx/utils.py:1244: UserWarning: Constant folding - Only steps=1 can be constant folded for opset >= 10 o
+nnx::Slice op. Constant folding not applied. (Triggered internally at ../torch/csrc/jit/passes/onnx/constant_fold.cpp:179.)
+  _C._jit_pass_onnx_graph_shape_type_inference(
+2026-07-09 19:33:51,438 - anomalib - INFO - Modello ONNX salvato con successo in: results/patchcore/airport/run.2026-07-09_18-53-29/images/15shot/4/r
+unway/model.onnx
+2026-07-09 19:33:51,456 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Testing DataLoader 0:  42%|█████████████████████████████████████▊                                                    | 21/50 [00:09<00:12,  2.27it/s]
+[codecarbon INFO @ 19:34:01] Energy consumed for RAM : 0.045651 kWh. RAM Power : 70.0 W
+Testing DataLoader 0:  44%|███████████████████████████████████████▌                                                  | 22/50 [00:09<00:12,  2.28it/s]
+[codecarbon INFO @ 19:34:02] Delta energy consumed for CPU with cpu_load : 0.001027 kWh, power : 254.7617386 W
+[codecarbon INFO @ 19:34:02] Energy consumed for All CPU : 0.168377 kWh
+[codecarbon INFO @ 19:34:02] Energy consumed for all GPUs : 0.099263 kWh. Total GPU Power : 114.08140277878698 W
+[codecarbon INFO @ 19:34:02] 0.313291 kWh of electricity and 0.000000 L of water were used since the beginning.
+Testing DataLoader 0:  98%|████████████████████████████████████████████████████████████████████████████████████████▏ | 49/50 [00:23<00:00,  2.07it/s]
+[codecarbon INFO @ 19:34:16] Energy consumed for RAM : 0.045933 kWh. RAM Power : 70.0 W
+Testing DataLoader 0: 100%|██████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:24<00:00,  2.04it/s]
+[codecarbon INFO @ 19:34:17] Delta energy consumed for CPU with cpu_load : 0.001112 kWh, power : 276.1524369625 W
+[codecarbon INFO @ 19:34:17] Energy consumed for All CPU : 0.169489 kWh
+[codecarbon INFO @ 19:34:17] Energy consumed for all GPUs : 0.099712 kWh. Total GPU Power : 107.9273518614716 W
+[codecarbon INFO @ 19:34:17] 0.315135 kWh of electricity and 0.000000 L of water were used since the beginning.
+2026-07-09 19:34:17,723 - anomalib.utils.callbacks.timer - INFO - Testing took 26.253299951553345 seconds
+Throughput (batch_size=1) : 1.9045224825933404 FPS
+Testing DataLoader 0: 100%|██████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:25<00:00,  1.94it/s]
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃        Test metric        ┃       DataLoader 0        ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│        image_AUROC        │    0.9791999459266663     │
+│       image_F1Score       │    0.9411764740943909     │
+│        pixel_AUPR         │     0.668839693069458     │
+│       pixel_F1Score       │     0.648902416229248     │
+└───────────────────────────┴───────────────────────────┘
+
+
+
+k-shot: 20
+run: 0
+category: runway
+
+
+
+2026-07-09 19:34:19,599 - anomalib - INFO - Doing category: runway
+2026-07-09 19:34:19,608 - anomalib.data - INFO - Loading the datamodule
+2026-07-09 19:34:19,609 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-09 19:34:19,610 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+[codecarbon INFO @ 19:34:31] Energy consumed for RAM : 0.046215 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:34:32] Delta energy consumed for CPU with cpu_load : 0.000955 kWh, power : 236.95901812 W
+[codecarbon INFO @ 19:34:32] Energy consumed for All CPU : 0.170444 kWh
+[codecarbon INFO @ 19:34:32] Energy consumed for all GPUs : 0.100103 kWh. Total GPU Power : 93.67768115331113 W
+[codecarbon INFO @ 19:34:32] 0.316762 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:34:46] Energy consumed for RAM : 0.046497 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:34:47] Delta energy consumed for CPU with cpu_load : 0.001007 kWh, power : 250.03955386750005 W
+[codecarbon INFO @ 19:34:47] Energy consumed for All CPU : 0.171450 kWh
+[codecarbon INFO @ 19:34:47] Energy consumed for all GPUs : 0.100466 kWh. Total GPU Power : 87.1157809165987 W
+[codecarbon INFO @ 19:34:47] 0.318413 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:35:01] Energy consumed for RAM : 0.046779 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:35:02] Delta energy consumed for CPU with cpu_load : 0.001018 kWh, power : 252.86044623249998 W
+[codecarbon INFO @ 19:35:02] Energy consumed for All CPU : 0.172469 kWh
+[codecarbon INFO @ 19:35:02] Energy consumed for all GPUs : 0.100841 kWh. Total GPU Power : 90.02487035746303 W
+[codecarbon INFO @ 19:35:02] 0.320088 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:35:16] Energy consumed for RAM : 0.047061 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:35:17] Delta energy consumed for CPU with cpu_load : 0.000989 kWh, power : 245.511521005 W
+[codecarbon INFO @ 19:35:17] Energy consumed for All CPU : 0.173458 kWh
+[codecarbon INFO @ 19:35:17] Energy consumed for all GPUs : 0.101221 kWh. Total GPU Power : 91.2234206794522 W
+[codecarbon INFO @ 19:35:17] 0.321739 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:35:31] Energy consumed for RAM : 0.047343 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:35:32] Delta energy consumed for CPU with cpu_load : 0.000985 kWh, power : 244.61496256000007 W
+[codecarbon INFO @ 19:35:32] Energy consumed for All CPU : 0.174443 kWh
+[codecarbon INFO @ 19:35:32] Energy consumed for all GPUs : 0.101590 kWh. Total GPU Power : 88.56283002625551 W
+[codecarbon INFO @ 19:35:32] 0.323375 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:35:32] 0.039037 g.CO2eq/s mean an estimation of 1,231.0672505230166 kg.CO2eq/year
+[codecarbon INFO @ 19:35:46] Energy consumed for RAM : 0.047624 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:35:47] Delta energy consumed for CPU with cpu_load : 0.001035 kWh, power : 257.02638816999996 W
+[codecarbon INFO @ 19:35:47] Energy consumed for All CPU : 0.175478 kWh
+[codecarbon INFO @ 19:35:47] Energy consumed for all GPUs : 0.101949 kWh. Total GPU Power : 86.16133731788977 W
+[codecarbon INFO @ 19:35:47] 0.325051 kWh of electricity and 0.000000 L of water were used since the beginning.
+2026-07-09 19:35:50,099 - anomalib - INFO - Training on 180 examples
+2026-07-09 19:35:50,099 - anomalib - INFO -                         path  split label                                         image_path  label_index
+ mask_path
+0    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+1    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+2    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+3    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+4    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+..                       ...    ...   ...                                                ...          ...       ...
+175                      NaN    NaN  good  /tmp/tmpmsnvvto2/imgRAW_2025_10_22_19_42_50_62...            0
+176                      NaN    NaN  good  /tmp/tmpmsnvvto2/imgRAW_2025_10_22_19_42_50_62...            0
+177                      NaN    NaN  good  /tmp/tmpmsnvvto2/imgRAW_2025_10_22_19_42_50_62...            0
+178                      NaN    NaN  good  /tmp/tmpmsnvvto2/imgRAW_2025_10_22_19_42_50_62...            0
+179                      NaN    NaN  good  /tmp/tmpmsnvvto2/imgRAW_2025_10_22_19_42_50_62...            0
+
+[180 rows x 6 columns]
+2026-07-09 19:35:50,112 - anomalib.models - INFO - Loading the model.
+2026-07-09 19:35:50,114 - anomalib.models.components.base.anomaly_module - INFO - Initializing PatchcoreLightning model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `PrecisionRecallCurve` will save all targets and predi
+ctions in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+Loading model antialiased_wide_resnet50_2 from antialias_cnn
+2026-07-09 19:35:51,675 - anomalib.utils.loggers - INFO - Loading the experiment logger(s)
+2026-07-09 19:35:51,675 - anomalib.utils.callbacks - INFO - Loading the callbacks
+/app/patchcore-few-shot/src/anomalib/utils/callbacks/__init__.py:142: UserWarning: Export option: None not found. Defaulting to no model export
+  warnings.warn(f"Export option: {config.optimization.export_mode} not found. Defaulting to no model export")
+2026-07-09 19:35:51,707 - pytorch_lightning.utilities.rank_zero - INFO - GPU available: True (cuda), used: True
+2026-07-09 19:35:51,707 - pytorch_lightning.utilities.rank_zero - INFO - TPU available: False, using: 0 TPU cores
+2026-07-09 19:35:51,707 - pytorch_lightning.utilities.rank_zero - INFO - IPU available: False, using: 0 IPUs
+2026-07-09 19:35:51,707 - pytorch_lightning.utilities.rank_zero - INFO - HPU available: False, using: 0 HPUs
+2026-07-09 19:35:51,707 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_train_batches=1.0)` was configured so 100% of the batches per
+ epoch will be used..
+2026-07-09 19:35:51,707 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_val_batches=1.0)` was configured so 100% of the batches will
+be used..
+2026-07-09 19:35:51,707 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_test_batches=1.0)` was configured so 100% of the batches will
+ be used..
+2026-07-09 19:35:51,707 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_predict_batches=1.0)` was configured so 100% of the batches w
+ill be used..
+2026-07-09 19:35:51,707 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(val_check_interval=1.0)` was configured so validation will run at t
+he end of the training epoch..
+2026-07-09 19:35:51,707 - anomalib - INFO - Training the model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `ROC` will save all targets and predictions in buffer.
+ For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:613: UserWarning: Checkpoint directory results/patchcore/airpor
+t/run.2026-07-09_18-53-29/weights exists and is not empty.
+  rank_zero_warn(f"Checkpoint directory {dirpath} exists and is not empty.")
+2026-07-09 19:35:52,134 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/core/optimizer.py:183: UserWarning: `LightningModule.configure_optimizers` returned `None`, t
+his fit will run with no optimizer
+  rank_zero_warn(
+2026-07-09 19:35:52,141 - pytorch_lightning.callbacks.model_summary - INFO -
+  | Name                  | Type                     | Params
+-------------------------------------------------------------------
+0 | image_threshold       | AnomalyScoreThreshold    | 0
+1 | pixel_threshold       | AnomalyScoreThreshold    | 0
+2 | model                 | PatchcoreModel           | 24.9 M
+3 | image_metrics         | AnomalibMetricCollection | 0
+4 | pixel_metrics         | AnomalibMetricCollection | 0
+5 | normalization_metrics | MinMax                   | 0
+-------------------------------------------------------------------
+24.9 M    Trainable params
+0         Non-trainable params
+24.9 M    Total params
+99.450    Total estimated model params size (MB)
+Epoch 0:  11%|██████████      2026-07-09 19:35:59,562 - anomalib.models.patchcore.lightning_model - INFO - Aggregating the embedding extracted from t
+he training set.[00:00, ?it/s]
+2026-07-09 19:35:59,563 - anomalib.models.patchcore.lightning_model - INFO - Applying core-set subsampling to get the embedding.
+                                                                                                                                                    [
+codecarbon INFO @ 19:36:01] Energy consumed for RAM : 0.047906 kWh. RAM Power : 70.0 W
+  3%|██▉                                                                                                        | 341/12544 [00:01<01:08, 178.08it/s[
+codecarbon INFO @ 19:36:02] Delta energy consumed for CPU with cpu_load : 0.001043 kWh, power : 258.87015868 W
+[codecarbon INFO @ 19:36:02] Energy consumed for All CPU : 0.176520 kWh                                         | 432/12544 [00:02<01:07, 178.81it/s]
+[codecarbon INFO @ 19:36:02] Energy consumed for all GPUs : 0.102506 kWh. Total GPU Power : 133.70484753356166 W
+[codecarbon INFO @ 19:36:02] 0.326933 kWh of electricity and 0.000000 L of water were used since the beginning.
+                                                                                                                                                    [
+codecarbon INFO @ 19:36:16] Energy consumed for RAM : 0.048188 kWh. RAM Power : 70.0 W
+ 24%|█████████████████████████▍                                                                                | 3016/12544 [00:16<00:53, 177.62it/s[
+codecarbon INFO @ 19:36:17] Delta energy consumed for CPU with cpu_load : 0.001041 kWh, power : 258.323553625 W
+[codecarbon INFO @ 19:36:17] Energy consumed for All CPU : 0.177561 kWh                                        | 3108/12544 [00:17<00:52, 178.50it/s]
+[codecarbon INFO @ 19:36:17] Energy consumed for all GPUs : 0.103736 kWh. Total GPU Power : 295.06198858763287 W
+[codecarbon INFO @ 19:36:17] 0.329485 kWh of electricity and 0.000000 L of water were used since the beginning.
+                                                                                                                                                    [
+codecarbon INFO @ 19:36:31] Energy consumed for RAM : 0.048470 kWh. RAM Power : 70.0 W
+ 45%|███████████████████████████████████████████████▉                                                          | 5674/12544 [00:31<00:38, 176.44it/s[
+codecarbon INFO @ 19:36:32] Delta energy consumed for CPU with cpu_load : 0.001058 kWh, power : 262.71900634 W
+[codecarbon INFO @ 19:36:32] Energy consumed for All CPU : 0.178619 kWh                                        | 5764/12544 [00:32<00:38, 177.54it/s]
+[codecarbon INFO @ 19:36:32] Energy consumed for all GPUs : 0.104957 kWh. Total GPU Power : 293.12139897108216 W
+[codecarbon INFO @ 19:36:32] 0.332047 kWh of electricity and 0.000000 L of water were used since the beginning.
+                                                                                                                                                    [
+codecarbon INFO @ 19:36:46] Energy consumed for RAM : 0.048752 kWh. RAM Power : 70.0 W
+ 67%|██████████████████████████████████████████████████████████████████████▌                                   | 8343/12544 [00:47<00:23, 175.99it/s[
+codecarbon INFO @ 19:36:47] Delta energy consumed for CPU with cpu_load : 0.000978 kWh, power : 242.89092634000002 W
+[codecarbon INFO @ 19:36:47] Energy consumed for All CPU : 0.179597 kWh█████▎                                  | 8433/12544 [00:47<00:23, 176.40it/s]
+[codecarbon INFO @ 19:36:47] Energy consumed for all GPUs : 0.106139 kWh. Total GPU Power : 283.7115938085236 W
+[codecarbon INFO @ 19:36:47] 0.334489 kWh of electricity and 0.000000 L of water were used since the beginning.
+                                                                                                                                                    [
+codecarbon INFO @ 19:37:01] Energy consumed for RAM : 0.049034 kWh. RAM Power : 70.0 W
+ 88%|████████████████████████████████████████████████████████████████████████████████████████████             | 11003/12544 [01:01<00:08, 178.06it/s[
+codecarbon INFO @ 19:37:02] Delta energy consumed for CPU with cpu_load : 0.001020 kWh, power : 253.09921936 W
+[codecarbon INFO @ 19:37:02] Energy consumed for All CPU : 0.180617 kWh██████████████████████████▊            | 11093/12544 [01:02<00:08, 177.67it/s]
+[codecarbon INFO @ 19:37:02] Energy consumed for all GPUs : 0.107274 kWh. Total GPU Power : 272.2252516470455 W
+[codecarbon INFO @ 19:37:02] 0.336925 kWh of electricity and 0.000000 L of water were used since the beginning.
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████| 12544/12544 [01:10<00:00, 177.62it/s]
+Epoch 0: 100%|██████████████████████████████████████████████████████| 56/56 [01:23<00:00,  1.49s/it, loss=nan, pixel_F1Score=0.652, pixel_AUPR=0.673]
+2026-07-09 19:37:16,272 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer.fit` stopped: `max_epochs=1` reached.
+Epoch 0: 100%|██████████████████████████████████████████████████████| 56/56 [01:24<00:00,  1.50s/it, loss=nan, pixel_F1Score=0.652, pixel_AUPR=0.673]
+2026-07-09 19:37:16,662 - anomalib.utils.callbacks.timer - INFO - Training took 84.53 seconds
+[codecarbon INFO @ 19:37:16] Energy consumed for RAM : 0.049316 kWh. RAM Power : 70.0 W
+2026-07-09 19:37:16,841 - anomalib - INFO - Tabella della struttura del modello salvata in: results/patchcore/airport/run.2026-07-09_18-53-29/images/
+20shot/0/runway/model_layers_summary.txt
+/app/venv/lib/python3.8/site-packages/torch/onnx/_internal/jit_utils.py:314: UserWarning: Constant folding - Only steps=1 can be constant folded for
+opset >= 10 onnx::Slice op. Constant folding not applied. (Triggered internally at ../torch/csrc/jit/passes/onnx/constant_fold.cpp:179.)
+  _C._jit_pass_onnx_node_shape_type_inference(node, params_dict, opset_version)
+/app/venv/lib/python3.8/site-packages/torch/onnx/utils.py:739: UserWarning: Constant folding - Only steps=1 can be constant folded for opset >= 10 on
+nx::Slice op. Constant folding not applied. (Triggered internally at ../torch/csrc/jit/passes/onnx/constant_fold.cpp:179.)
+  _C._jit_pass_onnx_graph_shape_type_inference(
+[codecarbon INFO @ 19:37:18] Delta energy consumed for CPU with cpu_load : 0.001112 kWh, power : 276.03509089 W
+[codecarbon INFO @ 19:37:18] Energy consumed for All CPU : 0.181729 kWh
+/app/venv/lib/python3.8/site-packages/torch/onnx/utils.py:1244: UserWarning: Constant folding - Only steps=1 can be constant folded for opset >= 10 o
+nnx::Slice op. Constant folding not applied. (Triggered internally at ../torch/csrc/jit/passes/onnx/constant_fold.cpp:179.)
+  _C._jit_pass_onnx_graph_shape_type_inference(
+[codecarbon INFO @ 19:37:18] Energy consumed for all GPUs : 0.108184 kWh. Total GPU Power : 198.49745530956778 W
+[codecarbon INFO @ 19:37:18] 0.339229 kWh of electricity and 0.000000 L of water were used since the beginning.
+2026-07-09 19:37:19,816 - anomalib - INFO - Modello ONNX salvato con successo in: results/patchcore/airport/run.2026-07-09_18-53-29/images/20shot/0/r
+unway/model.onnx
+2026-07-09 19:37:19,828 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Testing DataLoader 0:  48%|███████████████████████████████████████████▏                                              | 24/50 [00:11<00:12,  2.13it/s]
+[codecarbon INFO @ 19:37:31] Energy consumed for RAM : 0.049569 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:37:32] Delta energy consumed for CPU with cpu_load : 0.000942 kWh, power : 261.2591442142857 W
+[codecarbon INFO @ 19:37:32] Energy consumed for All CPU : 0.182671 kWh
+[codecarbon INFO @ 19:37:32] Energy consumed for all GPUs : 0.108621 kWh. Total GPU Power : 114.34423362663094 W
+[codecarbon INFO @ 19:37:32] 0.340861 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:37:32] 0.048073 g.CO2eq/s mean an estimation of 1,516.0236708962645 kg.CO2eq/year
+Testing DataLoader 0: 100%|██████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:25<00:00,  1.95it/s]
+[codecarbon INFO @ 19:37:46] Energy consumed for RAM : 0.049845 kWh. RAM Power : 70.0 W
+2026-07-09 19:37:46,872 - anomalib.utils.callbacks.timer - INFO - Testing took 27.016571283340454 seconds
+Throughput (batch_size=1) : 1.8507159726383224 FPS
+Testing DataLoader 0: 100%|██████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:26<00:00,  1.87it/s]
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃        Test metric        ┃       DataLoader 0        ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│        image_AUROC        │    0.9967999458312988     │
+│       image_F1Score       │    0.9803921580314636     │
+│        pixel_AUPR         │    0.6732277274131775     │
+│       pixel_F1Score       │    0.6515366435050964     │
+└───────────────────────────┴───────────────────────────┘
+[codecarbon INFO @ 19:37:47] Delta energy consumed for CPU with cpu_load : 0.001083 kWh, power : 274.09755647200006 W
+[codecarbon INFO @ 19:37:47] Energy consumed for All CPU : 0.183754 kWh
+[codecarbon INFO @ 19:37:47] Energy consumed for all GPUs : 0.109063 kWh. Total GPU Power : 108.13327732748475 W
+[codecarbon INFO @ 19:37:47] 0.342663 kWh of electricity and 0.000000 L of water were used since the beginning.
+
+
+
+k-shot: 20
+run: 1
+category: runway
+
+
+
+2026-07-09 19:37:48,641 - anomalib - INFO - Doing category: runway
+2026-07-09 19:37:48,650 - anomalib.data - INFO - Loading the datamodule
+2026-07-09 19:37:48,651 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-09 19:37:48,651 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+[codecarbon INFO @ 19:38:01] Energy consumed for RAM : 0.050127 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:38:02] Delta energy consumed for CPU with cpu_load : 0.000937 kWh, power : 232.68978519250004 W
+[codecarbon INFO @ 19:38:02] Energy consumed for All CPU : 0.184691 kWh
+[codecarbon INFO @ 19:38:02] Energy consumed for all GPUs : 0.109451 kWh. Total GPU Power : 93.00988969081118 W
+[codecarbon INFO @ 19:38:02] 0.344269 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:38:16] Energy consumed for RAM : 0.050409 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:38:17] Delta energy consumed for CPU with cpu_load : 0.001034 kWh, power : 256.73818090000003 W
+[codecarbon INFO @ 19:38:17] Energy consumed for All CPU : 0.185725 kWh
+[codecarbon INFO @ 19:38:17] Energy consumed for all GPUs : 0.109812 kWh. Total GPU Power : 86.64169202471635 W
+[codecarbon INFO @ 19:38:17] 0.345946 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:38:31] Energy consumed for RAM : 0.050691 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:38:32] Delta energy consumed for CPU with cpu_load : 0.000992 kWh, power : 246.3979227025 W
+[codecarbon INFO @ 19:38:32] Energy consumed for All CPU : 0.186717 kWh
+[codecarbon INFO @ 19:38:32] Energy consumed for all GPUs : 0.110170 kWh. Total GPU Power : 85.84132364520644 W
+[codecarbon INFO @ 19:38:32] 0.347578 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:38:46] Energy consumed for RAM : 0.050973 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:38:47] Delta energy consumed for CPU with cpu_load : 0.001044 kWh, power : 259.11667255 W
+[codecarbon INFO @ 19:38:47] Energy consumed for All CPU : 0.187761 kWh
+[codecarbon INFO @ 19:38:47] Energy consumed for all GPUs : 0.110550 kWh. Total GPU Power : 91.19397808746535 W
+[codecarbon INFO @ 19:38:47] 0.349284 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:39:01] Energy consumed for RAM : 0.051255 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:39:02] Delta energy consumed for CPU with cpu_load : 0.001048 kWh, power : 260.17415583250005 W
+[codecarbon INFO @ 19:39:02] Energy consumed for All CPU : 0.188809 kWh
+[codecarbon INFO @ 19:39:02] Energy consumed for all GPUs : 0.110919 kWh. Total GPU Power : 88.51399046269498 W
+[codecarbon INFO @ 19:39:02] 0.350983 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:39:16] Energy consumed for RAM : 0.051537 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:39:17] Delta energy consumed for CPU with cpu_load : 0.001040 kWh, power : 258.3978930850001 W
+[codecarbon INFO @ 19:39:17] Energy consumed for All CPU : 0.189850 kWh
+[codecarbon INFO @ 19:39:17] Energy consumed for all GPUs : 0.111278 kWh. Total GPU Power : 86.1858447997848 W
+[codecarbon INFO @ 19:39:17] 0.352664 kWh of electricity and 0.000000 L of water were used since the beginning.
+2026-07-09 19:39:23,858 - anomalib - INFO - Training on 180 examples
+2026-07-09 19:39:23,858 - anomalib - INFO -                         path  split label                                         image_path  label_index
+ mask_path
+0    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+1    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+2    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+3    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+4    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+..                       ...    ...   ...                                                ...          ...       ...
+175                      NaN    NaN  good  /tmp/tmpga7sfsj1/imgRAW_2025_10_22_19_42_59_18...            0
+176                      NaN    NaN  good  /tmp/tmpga7sfsj1/imgRAW_2025_10_22_19_42_59_18...            0
+177                      NaN    NaN  good  /tmp/tmpga7sfsj1/imgRAW_2025_10_22_19_42_59_18...            0
+178                      NaN    NaN  good  /tmp/tmpga7sfsj1/imgRAW_2025_10_22_19_42_59_18...            0
+179                      NaN    NaN  good  /tmp/tmpga7sfsj1/imgRAW_2025_10_22_19_42_59_18...            0
+
+[180 rows x 6 columns]
+2026-07-09 19:39:23,871 - anomalib.models - INFO - Loading the model.
+2026-07-09 19:39:23,872 - anomalib.models.components.base.anomaly_module - INFO - Initializing PatchcoreLightning model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `PrecisionRecallCurve` will save all targets and predi
+ctions in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+Loading model antialiased_wide_resnet50_2 from antialias_cnn
+2026-07-09 19:39:25,538 - anomalib.utils.loggers - INFO - Loading the experiment logger(s)
+2026-07-09 19:39:25,538 - anomalib.utils.callbacks - INFO - Loading the callbacks
+/app/patchcore-few-shot/src/anomalib/utils/callbacks/__init__.py:142: UserWarning: Export option: None not found. Defaulting to no model export
+  warnings.warn(f"Export option: {config.optimization.export_mode} not found. Defaulting to no model export")
+2026-07-09 19:39:25,587 - pytorch_lightning.utilities.rank_zero - INFO - GPU available: True (cuda), used: True
+2026-07-09 19:39:25,588 - pytorch_lightning.utilities.rank_zero - INFO - TPU available: False, using: 0 TPU cores
+2026-07-09 19:39:25,588 - pytorch_lightning.utilities.rank_zero - INFO - IPU available: False, using: 0 IPUs
+2026-07-09 19:39:25,588 - pytorch_lightning.utilities.rank_zero - INFO - HPU available: False, using: 0 HPUs
+2026-07-09 19:39:25,588 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_train_batches=1.0)` was configured so 100% of the batches per
+ epoch will be used..
+2026-07-09 19:39:25,588 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_val_batches=1.0)` was configured so 100% of the batches will
+be used..
+2026-07-09 19:39:25,588 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_test_batches=1.0)` was configured so 100% of the batches will
+ be used..
+2026-07-09 19:39:25,588 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_predict_batches=1.0)` was configured so 100% of the batches w
+ill be used..
+2026-07-09 19:39:25,588 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(val_check_interval=1.0)` was configured so validation will run at t
+he end of the training epoch..
+2026-07-09 19:39:25,588 - anomalib - INFO - Training the model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `ROC` will save all targets and predictions in buffer.
+ For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:613: UserWarning: Checkpoint directory results/patchcore/airpor
+t/run.2026-07-09_18-53-29/weights exists and is not empty.
+  rank_zero_warn(f"Checkpoint directory {dirpath} exists and is not empty.")
+2026-07-09 19:39:26,068 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/core/optimizer.py:183: UserWarning: `LightningModule.configure_optimizers` returned `None`, t
+his fit will run with no optimizer
+  rank_zero_warn(
+2026-07-09 19:39:26,074 - pytorch_lightning.callbacks.model_summary - INFO -
+  | Name                  | Type                     | Params
+-------------------------------------------------------------------
+0 | image_threshold       | AnomalyScoreThreshold    | 0
+1 | pixel_threshold       | AnomalyScoreThreshold    | 0
+2 | model                 | PatchcoreModel           | 24.9 M
+3 | image_metrics         | AnomalibMetricCollection | 0
+4 | pixel_metrics         | AnomalibMetricCollection | 0
+5 | normalization_metrics | MinMax                   | 0
+-------------------------------------------------------------------
+24.9 M    Trainable params
+0         Non-trainable params
+24.9 M    Total params
+99.450    Total estimated model params size (MB)
+Epoch 0:   2%|█▋                                                                                            | 1/56 [00:04<04:30,  4.92s/it, loss=nan]
+[codecarbon INFO @ 19:39:31] Energy consumed for RAM : 0.051819 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:39:32] Delta energy consumed for CPU with cpu_load : 0.001085 kWh, power : 269.32699183000005 W
+[codecarbon INFO @ 19:39:32] Energy consumed for All CPU : 0.190934 kWh
+[codecarbon INFO @ 19:39:32] Energy consumed for all GPUs : 0.111645 kWh. Total GPU Power : 88.26474236878413 W
+[codecarbon INFO @ 19:39:32] 0.354398 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:39:32] 0.037390 g.CO2eq/s mean an estimation of 1,179.143333978046 kg.CO2eq/year
+Epoch 0:  11%|██████████      2026-07-09 19:39:33,677 - anomalib.models.patchcore.lightning_model - INFO - Aggregating the embedding extracted from t
+he training set.[00:00, ?it/s]
+2026-07-09 19:39:33,678 - anomalib.models.patchcore.lightning_model - INFO - Applying core-set subsampling to get the embedding.
+                                                                                                                                                    [
+codecarbon INFO @ 19:39:46] Energy consumed for RAM : 0.052101 kWh. RAM Power : 70.0 W
+ 18%|███████████████████▏                                                                                      | 2275/12544 [00:12<00:57, 177.16it/s[
+codecarbon INFO @ 19:39:47] Delta energy consumed for CPU with cpu_load : 0.001069 kWh, power : 265.40617236250006 W
+[codecarbon INFO @ 19:39:47] Energy consumed for All CPU : 0.192004 kWh                                        | 2366/12544 [00:13<00:57, 176.98it/s]
+[codecarbon INFO @ 19:39:47] Energy consumed for all GPUs : 0.112820 kWh. Total GPU Power : 281.7587616825969 W
+[codecarbon INFO @ 19:39:47] 0.356924 kWh of electricity and 0.000000 L of water were used since the beginning.
+                                                                                                                                                    [
+codecarbon INFO @ 19:40:01] Energy consumed for RAM : 0.052382 kWh. RAM Power : 70.0 W
+ 39%|█████████████████████████████████████████▊                                                                | 4945/12544 [00:27<00:42, 177.72it/s[
+codecarbon INFO @ 19:40:02] Delta energy consumed for CPU with cpu_load : 0.001002 kWh, power : 248.851694155 W
+[codecarbon INFO @ 19:40:02] Energy consumed for All CPU : 0.193006 kWh                                        | 5036/12544 [00:28<00:42, 178.24it/s]
+[codecarbon INFO @ 19:40:02] Energy consumed for all GPUs : 0.114042 kWh. Total GPU Power : 293.3482927144221 W
+[codecarbon INFO @ 19:40:02] 0.359430 kWh of electricity and 0.000000 L of water were used since the beginning.
+                                                                                                                                                    [
+codecarbon INFO @ 19:40:16] Energy consumed for RAM : 0.052664 kWh. RAM Power : 70.0 W
+ 61%|████████████████████████████████████████████████████████████████▏                                         | 7596/12544 [00:42<00:27, 177.22it/s[
+codecarbon INFO @ 19:40:17] Delta energy consumed for CPU with cpu_load : 0.001059 kWh, power : 263.02540742499997 W
+[codecarbon INFO @ 19:40:17] Energy consumed for All CPU : 0.194065 kWh                                        | 7686/12544 [00:43<00:27, 177.54it/s]
+[codecarbon INFO @ 19:40:17] Energy consumed for all GPUs : 0.115221 kWh. Total GPU Power : 283.0254621664105 W
+[codecarbon INFO @ 19:40:17] 0.361950 kWh of electricity and 0.000000 L of water were used since the beginning.
+                                                                                                                                                    [
+codecarbon INFO @ 19:40:31] Energy consumed for RAM : 0.052946 kWh. RAM Power : 70.0 W
+ 82%|█████████████████████████████████████████████████████████████████████████████████████▊                   | 10250/12544 [00:57<00:12, 177.75it/s[
+codecarbon INFO @ 19:40:32] Delta energy consumed for CPU with cpu_load : 0.000993 kWh, power : 246.47697202000003 W
+[codecarbon INFO @ 19:40:32] Energy consumed for All CPU : 0.195057 kWh████████████████████▌                  | 10341/12544 [00:58<00:12, 176.16it/s]
+[codecarbon INFO @ 19:40:32] Energy consumed for all GPUs : 0.116349 kWh. Total GPU Power : 270.61166611870084 W
+[codecarbon INFO @ 19:40:32] 0.364352 kWh of electricity and 0.000000 L of water were used since the beginning.
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████| 12544/12544 [01:10<00:00, 177.36it/s]
+Epoch 0:  52%|████████████████████████████████████████████████▏                                            | 29/56 [01:20<01:15,  2.78s/it, loss=nan]
+[codecarbon INFO @ 19:40:46] Energy consumed for RAM : 0.053228 kWh. RAM Power : 70.0 W                              | 23/50 [00:01<00:01, 16.29it/s]
+Epoch 0:  64%|███████████████████████████████████████████████████████████▊                                 | 36/56 [01:21<00:45,  2.25s/it, loss=nan]
+[codecarbon INFO @ 19:40:47] Delta energy consumed for CPU with cpu_load : 0.001092 kWh, power : 271.1291408275 W    | 30/50 [00:01<00:01, 15.96it/s]
+[codecarbon INFO @ 19:40:47] Energy consumed for All CPU : 0.196149 kWh
+[codecarbon INFO @ 19:40:47] Energy consumed for all GPUs : 0.117381 kWh. Total GPU Power : 247.7849170923077 W
+[codecarbon INFO @ 19:40:47] 0.366758 kWh of electricity and 0.000000 L of water were used since the beginning.
+Epoch 0: 100%|██████████████████████████████████████████████████████| 56/56 [01:25<00:00,  1.52s/it, loss=nan, pixel_F1Score=0.641, pixel_AUPR=0.665]
+2026-07-09 19:40:51,757 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer.fit` stopped: `max_epochs=1` reached.
+Epoch 0: 100%|██████████████████████████████████████████████████████| 56/56 [01:25<00:00,  1.53s/it, loss=nan, pixel_F1Score=0.641, pixel_AUPR=0.665]
+2026-07-09 19:40:52,226 - anomalib.utils.callbacks.timer - INFO - Training took 86.16 seconds
+2026-07-09 19:40:52,413 - anomalib - INFO - Tabella della struttura del modello salvata in: results/patchcore/airport/run.2026-07-09_18-53-29/images/
+20shot/1/runway/model_layers_summary.txt
+/app/venv/lib/python3.8/site-packages/torch/onnx/_internal/jit_utils.py:314: UserWarning: Constant folding - Only steps=1 can be constant folded for
+opset >= 10 onnx::Slice op. Constant folding not applied. (Triggered internally at ../torch/csrc/jit/passes/onnx/constant_fold.cpp:179.)
+  _C._jit_pass_onnx_node_shape_type_inference(node, params_dict, opset_version)
+/app/venv/lib/python3.8/site-packages/torch/onnx/utils.py:739: UserWarning: Constant folding - Only steps=1 can be constant folded for opset >= 10 on
+nx::Slice op. Constant folding not applied. (Triggered internally at ../torch/csrc/jit/passes/onnx/constant_fold.cpp:179.)
+  _C._jit_pass_onnx_graph_shape_type_inference(
+/app/venv/lib/python3.8/site-packages/torch/onnx/utils.py:1244: UserWarning: Constant folding - Only steps=1 can be constant folded for opset >= 10 o
+nnx::Slice op. Constant folding not applied. (Triggered internally at ../torch/csrc/jit/passes/onnx/constant_fold.cpp:179.)
+  _C._jit_pass_onnx_graph_shape_type_inference(
+2026-07-09 19:40:55,325 - anomalib - INFO - Modello ONNX salvato con successo in: results/patchcore/airport/run.2026-07-09_18-53-29/images/20shot/1/r
+unway/model.onnx
+2026-07-09 19:40:55,339 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Testing DataLoader 0:  24%|█████████████████████▌                                                                    | 12/50 [00:05<00:16,  2.34it/s]
+[codecarbon INFO @ 19:41:01] Energy consumed for RAM : 0.053510 kWh. RAM Power : 70.0 W
+Testing DataLoader 0:  26%|███████████████████████▍                                                                  | 13/50 [00:06<00:17,  2.15it/s]
+[codecarbon INFO @ 19:41:02] Delta energy consumed for CPU with cpu_load : 0.001072 kWh, power : 265.99937761600006 W
+[codecarbon INFO @ 19:41:02] Energy consumed for All CPU : 0.197222 kWh
+[codecarbon INFO @ 19:41:02] Energy consumed for all GPUs : 0.117872 kWh. Total GPU Power : 117.53837466345524 W
+[codecarbon INFO @ 19:41:02] 0.368603 kWh of electricity and 0.000000 L of water were used since the beginning.
+Testing DataLoader 0:  84%|███████████████████████████████████████████████████████████████████████████▌              | 42/50 [00:20<00:03,  2.05it/s]
+[codecarbon INFO @ 19:41:16] Energy consumed for RAM : 0.053792 kWh. RAM Power : 70.0 W
+Testing DataLoader 0:  86%|█████████████████████████████████████████████████████████████████████████████▍            | 43/50 [00:20<00:03,  2.05it/s]
+[codecarbon INFO @ 19:41:17] Delta energy consumed for CPU with cpu_load : 0.001073 kWh, power : 266.32590565000004 W
+[codecarbon INFO @ 19:41:17] Energy consumed for All CPU : 0.198294 kWh
+[codecarbon INFO @ 19:41:17] Energy consumed for all GPUs : 0.118338 kWh. Total GPU Power : 111.84924202269062 W
+[codecarbon INFO @ 19:41:17] 0.370424 kWh of electricity and 0.000000 L of water were used since the beginning.
+Testing DataLoader 0: 100%|██████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:25<00:00,  1.99it/s]
+2026-07-09 19:41:24,056 - anomalib.utils.callbacks.timer - INFO - Testing took 28.699315547943115 seconds
+Throughput (batch_size=1) : 1.7422018276524196 FPS
+Testing DataLoader 0: 100%|██████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:28<00:00,  1.77it/s]
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃        Test metric        ┃       DataLoader 0        ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│        image_AUROC        │            1.0            │
+│       image_F1Score       │            1.0            │
+│        pixel_AUPR         │    0.6650927662849426     │
+│       pixel_F1Score       │    0.6408528685569763     │
+└───────────────────────────┴───────────────────────────┘
+
+
+
+k-shot: 20
+run: 2
+category: runway
+
+
+
+2026-07-09 19:41:25,688 - anomalib - INFO - Doing category: runway
+2026-07-09 19:41:25,700 - anomalib.data - INFO - Loading the datamodule
+2026-07-09 19:41:25,701 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-09 19:41:25,702 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+[codecarbon INFO @ 19:41:31] Energy consumed for RAM : 0.054074 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:41:32] Delta energy consumed for CPU with cpu_load : 0.001055 kWh, power : 262.04925904 W
+[codecarbon INFO @ 19:41:32] Energy consumed for All CPU : 0.199349 kWh
+[codecarbon INFO @ 19:41:32] Energy consumed for all GPUs : 0.118741 kWh. Total GPU Power : 96.81283440062879 W
+[codecarbon INFO @ 19:41:32] 0.372164 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:41:32] 0.048932 g.CO2eq/s mean an estimation of 1,543.1263109508666 kg.CO2eq/year
+[codecarbon INFO @ 19:41:46] Energy consumed for RAM : 0.054356 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:41:47] Delta energy consumed for CPU with cpu_load : 0.000959 kWh, power : 238.0387494775 W
+[codecarbon INFO @ 19:41:47] Energy consumed for All CPU : 0.200308 kWh
+[codecarbon INFO @ 19:41:47] Energy consumed for all GPUs : 0.119110 kWh. Total GPU Power : 88.53460257304538 W
+[codecarbon INFO @ 19:41:47] 0.373774 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:42:01] Energy consumed for RAM : 0.054637 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:42:02] Delta energy consumed for CPU with cpu_load : 0.001036 kWh, power : 257.3898371275 W
+[codecarbon INFO @ 19:42:02] Energy consumed for All CPU : 0.201344 kWh
+[codecarbon INFO @ 19:42:02] Energy consumed for all GPUs : 0.119497 kWh. Total GPU Power : 92.88272386023819 W
+[codecarbon INFO @ 19:42:02] 0.375479 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:42:16] Energy consumed for RAM : 0.054919 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:42:17] Delta energy consumed for CPU with cpu_load : 0.001039 kWh, power : 257.98804991500003 W
+[codecarbon INFO @ 19:42:17] Energy consumed for All CPU : 0.202383 kWh
+[codecarbon INFO @ 19:42:17] Energy consumed for all GPUs : 0.119875 kWh. Total GPU Power : 90.69835023171751 W
+[codecarbon INFO @ 19:42:17] 0.377177 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:42:31] Energy consumed for RAM : 0.055201 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:42:32] Delta energy consumed for CPU with cpu_load : 0.001027 kWh, power : 255.0967575025 W
+[codecarbon INFO @ 19:42:32] Energy consumed for All CPU : 0.203410 kWh
+[codecarbon INFO @ 19:42:32] Energy consumed for all GPUs : 0.120244 kWh. Total GPU Power : 88.58969143185097 W
+[codecarbon INFO @ 19:42:32] 0.378856 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:42:46] Energy consumed for RAM : 0.055483 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:42:47] Delta energy consumed for CPU with cpu_load : 0.001068 kWh, power : 265.16212750750003 W
+[codecarbon INFO @ 19:42:47] Energy consumed for All CPU : 0.204478 kWh
+[codecarbon INFO @ 19:42:47] Energy consumed for all GPUs : 0.120603 kWh. Total GPU Power : 86.23391250005609 W
+[codecarbon INFO @ 19:42:47] 0.380565 kWh of electricity and 0.000000 L of water were used since the beginning.
+2026-07-09 19:43:00,643 - anomalib - INFO - Training on 180 examples
+2026-07-09 19:43:00,643 - anomalib - INFO -                         path  split label                                         image_path  label_index
+ mask_path
+0    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+1    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+2    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+3    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+4    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+..                       ...    ...   ...                                                ...          ...       ...
+175                      NaN    NaN  good  /tmp/tmplmnvicvl/imgRAW_2025_10_22_19_42_59_18...            0
+176                      NaN    NaN  good  /tmp/tmplmnvicvl/imgRAW_2025_10_22_19_42_59_18...            0
+177                      NaN    NaN  good  /tmp/tmplmnvicvl/imgRAW_2025_10_22_19_42_59_18...            0
+178                      NaN    NaN  good  /tmp/tmplmnvicvl/imgRAW_2025_10_22_19_42_59_18...            0
+179                      NaN    NaN  good  /tmp/tmplmnvicvl/imgRAW_2025_10_22_19_42_59_18...            0
+
+[180 rows x 6 columns]
+2026-07-09 19:43:00,654 - anomalib.models - INFO - Loading the model.
+2026-07-09 19:43:00,655 - anomalib.models.components.base.anomaly_module - INFO - Initializing PatchcoreLightning model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `PrecisionRecallCurve` will save all targets and predi
+ctions in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+Loading model antialiased_wide_resnet50_2 from antialias_cnn
+[codecarbon INFO @ 19:43:01] Energy consumed for RAM : 0.055765 kWh. RAM Power : 70.0 W
+2026-07-09 19:43:02,237 - anomalib.utils.loggers - INFO - Loading the experiment logger(s)
+2026-07-09 19:43:02,237 - anomalib.utils.callbacks - INFO - Loading the callbacks
+/app/patchcore-few-shot/src/anomalib/utils/callbacks/__init__.py:142: UserWarning: Export option: None not found. Defaulting to no model export
+  warnings.warn(f"Export option: {config.optimization.export_mode} not found. Defaulting to no model export")
+2026-07-09 19:43:02,275 - pytorch_lightning.utilities.rank_zero - INFO - GPU available: True (cuda), used: True
+2026-07-09 19:43:02,275 - pytorch_lightning.utilities.rank_zero - INFO - TPU available: False, using: 0 TPU cores
+2026-07-09 19:43:02,275 - pytorch_lightning.utilities.rank_zero - INFO - IPU available: False, using: 0 IPUs
+2026-07-09 19:43:02,275 - pytorch_lightning.utilities.rank_zero - INFO - HPU available: False, using: 0 HPUs
+2026-07-09 19:43:02,275 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_train_batches=1.0)` was configured so 100% of the batches per
+ epoch will be used..
+2026-07-09 19:43:02,275 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_val_batches=1.0)` was configured so 100% of the batches will
+be used..
+2026-07-09 19:43:02,275 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_test_batches=1.0)` was configured so 100% of the batches will
+ be used..
+2026-07-09 19:43:02,275 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_predict_batches=1.0)` was configured so 100% of the batches w
+ill be used..
+2026-07-09 19:43:02,275 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(val_check_interval=1.0)` was configured so validation will run at t
+he end of the training epoch..
+2026-07-09 19:43:02,275 - anomalib - INFO - Training the model.
+[codecarbon INFO @ 19:43:02] Delta energy consumed for CPU with cpu_load : 0.001008 kWh, power : 250.34026191250004 W
+[codecarbon INFO @ 19:43:02] Energy consumed for All CPU : 0.205487 kWh
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `ROC` will save all targets and predictions in buffer.
+ For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+[codecarbon INFO @ 19:43:02] Energy consumed for all GPUs : 0.120963 kWh. Total GPU Power : 84.7562478763994 W
+[codecarbon INFO @ 19:43:02] 0.382215 kWh of electricity and 0.000000 L of water were used since the beginning.
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:613: UserWarning: Checkpoint directory results/patchcore/airpor
+t/run.2026-07-09_18-53-29/weights exists and is not empty.
+  rank_zero_warn(f"Checkpoint directory {dirpath} exists and is not empty.")
+2026-07-09 19:43:02,647 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/core/optimizer.py:183: UserWarning: `LightningModule.configure_optimizers` returned `None`, t
+his fit will run with no optimizer
+  rank_zero_warn(
+2026-07-09 19:43:02,650 - pytorch_lightning.callbacks.model_summary - INFO -
+  | Name                  | Type                     | Params
+-------------------------------------------------------------------
+0 | image_threshold       | AnomalyScoreThreshold    | 0
+1 | pixel_threshold       | AnomalyScoreThreshold    | 0
+2 | model                 | PatchcoreModel           | 24.9 M
+3 | image_metrics         | AnomalibMetricCollection | 0
+4 | pixel_metrics         | AnomalibMetricCollection | 0
+5 | normalization_metrics | MinMax                   | 0
+-------------------------------------------------------------------
+24.9 M    Trainable params
+0         Non-trainable params
+24.9 M    Total params
+99.450    Total estimated model params size (MB)
+Epoch 0:  11%|██████████      2026-07-09 19:43:10,081 - anomalib.models.patchcore.lightning_model - INFO - Aggregating the embedding extracted from t
+he training set.[00:00, ?it/s]
+2026-07-09 19:43:10,082 - anomalib.models.patchcore.lightning_model - INFO - Applying core-set subsampling to get the embedding.
+                                                                                                                                                    [
+codecarbon INFO @ 19:43:16] Energy consumed for RAM : 0.056042 kWh. RAM Power : 70.0 W
+  9%|█████████▊                                                                                                | 1157/12544 [00:06<01:03, 179.43it/s[
+codecarbon INFO @ 19:43:17] Delta energy consumed for CPU with cpu_load : 0.001091 kWh, power : 276.03322849750003 W
+[codecarbon INFO @ 19:43:17] Energy consumed for All CPU : 0.206578 kWh                                        | 1247/12544 [00:07<01:03, 179.18it/s]
+[codecarbon INFO @ 19:43:17] Energy consumed for all GPUs : 0.121780 kWh. Total GPU Power : 199.60245713659768 W
+[codecarbon INFO @ 19:43:17] 0.384399 kWh of electricity and 0.000000 L of water were used since the beginning.
+                                                                                                                                                    [
+codecarbon INFO @ 19:43:31] Energy consumed for RAM : 0.056324 kWh. RAM Power : 70.0 W
+ 31%|████████████████████████████████▎                                                                         | 3829/12544 [00:21<00:49, 177.40it/s[
+codecarbon INFO @ 19:43:32] Delta energy consumed for CPU with cpu_load : 0.001043 kWh, power : 259.0193603425 W
+[codecarbon INFO @ 19:43:32] Energy consumed for All CPU : 0.207621 kWh                                        | 3919/12544 [00:22<00:48, 177.32it/s]
+[codecarbon INFO @ 19:43:32] Energy consumed for all GPUs : 0.123011 kWh. Total GPU Power : 295.5360344651219 W
+[codecarbon INFO @ 19:43:32] 0.386955 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:43:32] 0.040760 g.CO2eq/s mean an estimation of 1,285.4117647460314 kg.CO2eq/year
+                                                                                                                                                    [
+codecarbon INFO @ 19:43:46] Energy consumed for RAM : 0.056605 kWh. RAM Power : 70.0 W
+ 52%|██████████████████████████████████████████████████████▊                                                   | 6486/12544 [00:36<00:34, 176.75it/s[
+codecarbon INFO @ 19:43:47] Delta energy consumed for CPU with cpu_load : 0.001040 kWh, power : 258.26325895749994 W
+[codecarbon INFO @ 19:43:47] Energy consumed for All CPU : 0.208660 kWh                                        | 6576/12544 [00:37<00:33, 176.42it/s]
+[codecarbon INFO @ 19:43:47] Energy consumed for all GPUs : 0.124216 kWh. Total GPU Power : 289.19002845307296 W
+[codecarbon INFO @ 19:43:47] 0.389482 kWh of electricity and 0.000000 L of water were used since the beginning.
+                                                                                                                                                    [
+codecarbon INFO @ 19:44:01] Energy consumed for RAM : 0.056887 kWh. RAM Power : 70.0 W
+ 73%|█████████████████████████████████████████████████████████████████████████████▏                            | 9137/12544 [00:51<00:19, 176.51it/s[
+codecarbon INFO @ 19:44:02] Delta energy consumed for CPU with cpu_load : 0.001066 kWh, power : 264.68835961 W
+[codecarbon INFO @ 19:44:02] Energy consumed for All CPU : 0.209726 kWh███████████▉                            | 9227/12544 [00:52<00:18, 176.95it/s]
+[codecarbon INFO @ 19:44:02] Energy consumed for all GPUs : 0.125357 kWh. Total GPU Power : 273.8201521478435 W
+[codecarbon INFO @ 19:44:02] 0.391970 kWh of electricity and 0.000000 L of water were used since the beginning.
+                                                                                                                                                    [
+codecarbon INFO @ 19:44:16] Energy consumed for RAM : 0.057169 kWh. RAM Power : 70.0 W
+ 94%|██████████████████████████████████████████████████████████████████████████████████████████████████▊      | 11806/12544 [01:06<00:04, 176.98it/s[
+codecarbon INFO @ 19:44:17] Delta energy consumed for CPU with cpu_load : 0.001022 kWh, power : 253.93772085249998 W
+[codecarbon INFO @ 19:44:17] Energy consumed for All CPU : 0.210749 kWh█████████████████████████████████▌     | 11896/12544 [01:07<00:03, 175.91it/s]
+[codecarbon INFO @ 19:44:17] Energy consumed for all GPUs : 0.126482 kWh. Total GPU Power : 270.2112035013085 W
+[codecarbon INFO @ 19:44:17] 0.394400 kWh of electricity and 0.000000 L of water were used since the beginning.
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████| 12544/12544 [01:10<00:00, 177.24it/s]
+Epoch 0: 100%|██████████████████████████████████████████████████████| 56/56 [01:25<00:00,  1.52s/it, loss=nan, pixel_F1Score=0.649, pixel_AUPR=0.678]
+2026-07-09 19:44:28,693 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer.fit` stopped: `max_epochs=1` reached.
+Epoch 0: 100%|██████████████████████████████████████████████████████| 56/56 [01:26<00:00,  1.54s/it, loss=nan, pixel_F1Score=0.649, pixel_AUPR=0.678]
+2026-07-09 19:44:29,193 - anomalib.utils.callbacks.timer - INFO - Training took 86.55 seconds
+2026-07-09 19:44:29,380 - anomalib - INFO - Tabella della struttura del modello salvata in: results/patchcore/airport/run.2026-07-09_18-53-29/images/
+20shot/2/runway/model_layers_summary.txt
+/app/venv/lib/python3.8/site-packages/torch/onnx/_internal/jit_utils.py:314: UserWarning: Constant folding - Only steps=1 can be constant folded for
+opset >= 10 onnx::Slice op. Constant folding not applied. (Triggered internally at ../torch/csrc/jit/passes/onnx/constant_fold.cpp:179.)
+  _C._jit_pass_onnx_node_shape_type_inference(node, params_dict, opset_version)
+/app/venv/lib/python3.8/site-packages/torch/onnx/utils.py:739: UserWarning: Constant folding - Only steps=1 can be constant folded for opset >= 10 on
+nx::Slice op. Constant folding not applied. (Triggered internally at ../torch/csrc/jit/passes/onnx/constant_fold.cpp:179.)
+  _C._jit_pass_onnx_graph_shape_type_inference(
+/app/venv/lib/python3.8/site-packages/torch/onnx/utils.py:1244: UserWarning: Constant folding - Only steps=1 can be constant folded for opset >= 10 o
+nnx::Slice op. Constant folding not applied. (Triggered internally at ../torch/csrc/jit/passes/onnx/constant_fold.cpp:179.)
+  _C._jit_pass_onnx_graph_shape_type_inference(
+[codecarbon INFO @ 19:44:31] Energy consumed for RAM : 0.057452 kWh. RAM Power : 70.0 W
+2026-07-09 19:44:32,348 - anomalib - INFO - Modello ONNX salvato con successo in: results/patchcore/airport/run.2026-07-09_18-53-29/images/20shot/2/r
+unway/model.onnx
+2026-07-09 19:44:32,366 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Testing: 0it [00:00, ?it/s][codecarbon INFO @ 19:44:32] Delta energy consumed for CPU with cpu_load : 0.001137 kWh, power : 280.99784181999996 W
+[codecarbon INFO @ 19:44:32] Energy consumed for All CPU : 0.211886 kWh
+[codecarbon INFO @ 19:44:32] Energy consumed for all GPUs : 0.127158 kWh. Total GPU Power : 159.93555327214756 W
+[codecarbon INFO @ 19:44:32] 0.396497 kWh of electricity and 0.000000 L of water were used since the beginning.
+Testing DataLoader 0:  56%|██████████████████████████████████████████████████▍                                       | 28/50 [00:13<00:10,  2.05it/s]
+[codecarbon INFO @ 19:44:46] Energy consumed for RAM : 0.057732 kWh. RAM Power : 70.0 W
+Testing DataLoader 0:  58%|████████████████████████████████████████████████████▏                                     | 29/50 [00:14<00:10,  2.05it/s]
+[codecarbon INFO @ 19:44:47] Delta energy consumed for CPU with cpu_load : 0.001070 kWh, power : 268.29633695200005 W
+[codecarbon INFO @ 19:44:47] Energy consumed for All CPU : 0.212956 kWh
+[codecarbon INFO @ 19:44:47] Energy consumed for all GPUs : 0.127630 kWh. Total GPU Power : 113.76627431706935 W
+[codecarbon INFO @ 19:44:47] 0.398318 kWh of electricity and 0.000000 L of water were used since the beginning.
+Testing DataLoader 0: 100%|██████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:25<00:00,  1.99it/s]
+2026-07-09 19:45:00,171 - anomalib.utils.callbacks.timer - INFO - Testing took 27.78235387802124 seconds
+Throughput (batch_size=1) : 1.799703517546627 FPS
+Testing DataLoader 0: 100%|██████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:27<00:00,  1.83it/s]
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃        Test metric        ┃       DataLoader 0        ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│        image_AUROC        │            1.0            │
+│       image_F1Score       │            1.0            │
+│        pixel_AUPR         │    0.6779073476791382     │
+│       pixel_F1Score       │    0.6493191123008728     │
+└───────────────────────────┴───────────────────────────┘
+
+
+
+k-shot: 20
+run: 3
+category: runway
+
+
+
+2026-07-09 19:45:01,818 - anomalib - INFO - Doing category: runway
+2026-07-09 19:45:01,827 - anomalib.data - INFO - Loading the datamodule
+2026-07-09 19:45:01,829 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-09 19:45:01,830 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+[codecarbon INFO @ 19:45:01] Energy consumed for RAM : 0.058012 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:45:02] Delta energy consumed for CPU with cpu_load : 0.001037 kWh, power : 258.926272336 W
+[codecarbon INFO @ 19:45:02] Energy consumed for All CPU : 0.213994 kWh
+[codecarbon INFO @ 19:45:02] Energy consumed for all GPUs : 0.128071 kWh. Total GPU Power : 106.30765947815306 W
+[codecarbon INFO @ 19:45:02] 0.400077 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:45:16] Energy consumed for RAM : 0.058294 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:45:17] Delta energy consumed for CPU with cpu_load : 0.000981 kWh, power : 243.57184678749996 W
+[codecarbon INFO @ 19:45:17] Energy consumed for All CPU : 0.214975 kWh
+[codecarbon INFO @ 19:45:17] Energy consumed for all GPUs : 0.128463 kWh. Total GPU Power : 94.00469407441362 W
+[codecarbon INFO @ 19:45:17] 0.401732 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:45:31] Energy consumed for RAM : 0.058576 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:45:32] Delta energy consumed for CPU with cpu_load : 0.000953 kWh, power : 236.63497463500005 W
+[codecarbon INFO @ 19:45:32] Energy consumed for All CPU : 0.215928 kWh
+[codecarbon INFO @ 19:45:32] Energy consumed for all GPUs : 0.128837 kWh. Total GPU Power : 89.99318913772518 W
+[codecarbon INFO @ 19:45:32] 0.403341 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:45:32] 0.045130 g.CO2eq/s mean an estimation of 1,423.2173786425951 kg.CO2eq/year
+[codecarbon INFO @ 19:45:46] Energy consumed for RAM : 0.058858 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:45:47] Delta energy consumed for CPU with cpu_load : 0.000952 kWh, power : 236.3370820825 W
+[codecarbon INFO @ 19:45:47] Energy consumed for All CPU : 0.216879 kWh
+[codecarbon INFO @ 19:45:47] Energy consumed for all GPUs : 0.129201 kWh. Total GPU Power : 87.26877107819743 W
+[codecarbon INFO @ 19:45:47] 0.404938 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:46:01] Energy consumed for RAM : 0.059140 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:46:02] Delta energy consumed for CPU with cpu_load : 0.000982 kWh, power : 243.79589854749995 W
+[codecarbon INFO @ 19:46:02] Energy consumed for All CPU : 0.217861 kWh
+[codecarbon INFO @ 19:46:02] Energy consumed for all GPUs : 0.129561 kWh. Total GPU Power : 86.40701934226391 W
+[codecarbon INFO @ 19:46:02] 0.406562 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:46:16] Energy consumed for RAM : 0.059422 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:46:17] Delta energy consumed for CPU with cpu_load : 0.000969 kWh, power : 240.62114775999996 W
+[codecarbon INFO @ 19:46:17] Energy consumed for All CPU : 0.218830 kWh
+[codecarbon INFO @ 19:46:17] Energy consumed for all GPUs : 0.129943 kWh. Total GPU Power : 91.74140348697068 W
+[codecarbon INFO @ 19:46:17] 0.408195 kWh of electricity and 0.000000 L of water were used since the beginning.
+2026-07-09 19:46:31,398 - anomalib - INFO - Training on 180 examples
+2026-07-09 19:46:31,399 - anomalib - INFO -                         path  split label                                         image_path  label_index
+ mask_path
+0    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+1    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+2    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+3    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+4    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+..                       ...    ...   ...                                                ...          ...       ...
+175                      NaN    NaN  good  /tmp/tmp9hd92nn3/imgRAW_2025_10_22_19_42_59_18...            0
+176                      NaN    NaN  good  /tmp/tmp9hd92nn3/imgRAW_2025_10_22_19_42_59_18...            0
+177                      NaN    NaN  good  /tmp/tmp9hd92nn3/imgRAW_2025_10_22_19_42_59_18...            0
+178                      NaN    NaN  good  /tmp/tmp9hd92nn3/imgRAW_2025_10_22_19_42_59_18...            0
+179                      NaN    NaN  good  /tmp/tmp9hd92nn3/imgRAW_2025_10_22_19_42_59_18...            0
+
+[180 rows x 6 columns]
+2026-07-09 19:46:31,409 - anomalib.models - INFO - Loading the model.
+2026-07-09 19:46:31,410 - anomalib.models.components.base.anomaly_module - INFO - Initializing PatchcoreLightning model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `PrecisionRecallCurve` will save all targets and predi
+ctions in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+Loading model antialiased_wide_resnet50_2 from antialias_cnn
+[codecarbon INFO @ 19:46:31] Energy consumed for RAM : 0.059703 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:46:32] Delta energy consumed for CPU with cpu_load : 0.001015 kWh, power : 252.02306843500006 W
+[codecarbon INFO @ 19:46:32] Energy consumed for All CPU : 0.219845 kWh
+[codecarbon INFO @ 19:46:32] Energy consumed for all GPUs : 0.130316 kWh. Total GPU Power : 89.39896077855843 W
+[codecarbon INFO @ 19:46:32] 0.409864 kWh of electricity and 0.000000 L of water were used since the beginning.
+2026-07-09 19:46:33,058 - anomalib.utils.loggers - INFO - Loading the experiment logger(s)
+2026-07-09 19:46:33,058 - anomalib.utils.callbacks - INFO - Loading the callbacks
+/app/patchcore-few-shot/src/anomalib/utils/callbacks/__init__.py:142: UserWarning: Export option: None not found. Defaulting to no model export
+  warnings.warn(f"Export option: {config.optimization.export_mode} not found. Defaulting to no model export")
+2026-07-09 19:46:33,093 - pytorch_lightning.utilities.rank_zero - INFO - GPU available: True (cuda), used: True
+2026-07-09 19:46:33,093 - pytorch_lightning.utilities.rank_zero - INFO - TPU available: False, using: 0 TPU cores
+2026-07-09 19:46:33,094 - pytorch_lightning.utilities.rank_zero - INFO - IPU available: False, using: 0 IPUs
+2026-07-09 19:46:33,094 - pytorch_lightning.utilities.rank_zero - INFO - HPU available: False, using: 0 HPUs
+2026-07-09 19:46:33,094 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_train_batches=1.0)` was configured so 100% of the batches per
+ epoch will be used..
+2026-07-09 19:46:33,094 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_val_batches=1.0)` was configured so 100% of the batches will
+be used..
+2026-07-09 19:46:33,094 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_test_batches=1.0)` was configured so 100% of the batches will
+ be used..
+2026-07-09 19:46:33,094 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_predict_batches=1.0)` was configured so 100% of the batches w
+ill be used..
+2026-07-09 19:46:33,094 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(val_check_interval=1.0)` was configured so validation will run at t
+he end of the training epoch..
+2026-07-09 19:46:33,094 - anomalib - INFO - Training the model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `ROC` will save all targets and predictions in buffer.
+ For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:613: UserWarning: Checkpoint directory results/patchcore/airpor
+t/run.2026-07-09_18-53-29/weights exists and is not empty.
+  rank_zero_warn(f"Checkpoint directory {dirpath} exists and is not empty.")
+2026-07-09 19:46:33,453 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/core/optimizer.py:183: UserWarning: `LightningModule.configure_optimizers` returned `None`, t
+his fit will run with no optimizer
+  rank_zero_warn(
+2026-07-09 19:46:33,460 - pytorch_lightning.callbacks.model_summary - INFO -
+  | Name                  | Type                     | Params
+-------------------------------------------------------------------
+0 | image_threshold       | AnomalyScoreThreshold    | 0
+1 | pixel_threshold       | AnomalyScoreThreshold    | 0
+2 | model                 | PatchcoreModel           | 24.9 M
+3 | image_metrics         | AnomalibMetricCollection | 0
+4 | pixel_metrics         | AnomalibMetricCollection | 0
+5 | normalization_metrics | MinMax                   | 0
+-------------------------------------------------------------------
+24.9 M    Trainable params
+0         Non-trainable params
+24.9 M    Total params
+99.450    Total estimated model params size (MB)
+Epoch 0:  11%|██████████      2026-07-09 19:46:41,096 - anomalib.models.patchcore.lightning_model - INFO - Aggregating the embedding extracted from t
+he training set.[00:00, ?it/s]
+2026-07-09 19:46:41,103 - anomalib.models.patchcore.lightning_model - INFO - Applying core-set subsampling to get the embedding.
+                                                                                                                                                    [
+codecarbon INFO @ 19:46:46] Energy consumed for RAM : 0.059985 kWh. RAM Power : 70.0 W
+  8%|████████▍                                                                                                  | 991/12544 [00:05<01:04, 178.22it/s[
+codecarbon INFO @ 19:46:47] Delta energy consumed for CPU with cpu_load : 0.001138 kWh, power : 282.5205800350001 W
+[codecarbon INFO @ 19:46:47] Energy consumed for All CPU : 0.220983 kWh                                        | 1081/12544 [00:06<01:04, 176.98it/s]
+[codecarbon INFO @ 19:46:47] Energy consumed for all GPUs : 0.131090 kWh. Total GPU Power : 185.83257242779408 W
+[codecarbon INFO @ 19:46:47] 0.412058 kWh of electricity and 0.000000 L of water were used since the beginning.
+                                                                                                                                                    [
+codecarbon INFO @ 19:47:01] Energy consumed for RAM : 0.060267 kWh. RAM Power : 70.0 W
+ 29%|██████████████████████████████▊                                                                           | 3644/12544 [00:20<00:50, 177.78it/s[
+codecarbon INFO @ 19:47:02] Delta energy consumed for CPU with cpu_load : 0.001023 kWh, power : 254.02468207 W
+[codecarbon INFO @ 19:47:02] Energy consumed for All CPU : 0.222006 kWh                                        | 3734/12544 [00:21<00:49, 177.59it/s]
+[codecarbon INFO @ 19:47:02] Energy consumed for all GPUs : 0.132322 kWh. Total GPU Power : 295.6748726587085 W
+[codecarbon INFO @ 19:47:02] 0.414595 kWh of electricity and 0.000000 L of water were used since the beginning.
+                                                                                                                                                    [
+codecarbon INFO @ 19:47:16] Energy consumed for RAM : 0.060549 kWh. RAM Power : 70.0 W
+ 50%|█████████████████████████████████████████████████████▎                                                    | 6302/12544 [00:35<00:35, 177.45it/s[
+codecarbon INFO @ 19:47:17] Delta energy consumed for CPU with cpu_load : 0.001081 kWh, power : 268.3067316025 W
+[codecarbon INFO @ 19:47:17] Energy consumed for All CPU : 0.223087 kWh                                        | 6392/12544 [00:36<00:34, 177.20it/s]
+[codecarbon INFO @ 19:47:17] Energy consumed for all GPUs : 0.133516 kWh. Total GPU Power : 286.5390854133133 W
+[codecarbon INFO @ 19:47:17] 0.417152 kWh of electricity and 0.000000 L of water were used since the beginning.
+                                                                                                                                                    [
+codecarbon INFO @ 19:47:31] Energy consumed for RAM : 0.060831 kWh. RAM Power : 70.0 W
+ 71%|███████████████████████████████████████████████████████████████████████████▊                              | 8968/12544 [00:50<00:20, 175.96it/s[
+codecarbon INFO @ 19:47:32] Delta energy consumed for CPU with cpu_load : 0.001026 kWh, power : 254.69612396500003 W
+[codecarbon INFO @ 19:47:32] Energy consumed for All CPU : 0.224113 kWh██████████▌                             | 9058/12544 [00:51<00:19, 175.40it/s]
+[codecarbon INFO @ 19:47:32] Energy consumed for all GPUs : 0.134651 kWh. Total GPU Power : 272.18466764296153 W
+[codecarbon INFO @ 19:47:32] 0.419595 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:47:32] 0.044787 g.CO2eq/s mean an estimation of 1,412.4151835403156 kg.CO2eq/year
+                                                                                                                                                    [
+codecarbon INFO @ 19:47:46] Energy consumed for RAM : 0.061113 kWh. RAM Power : 70.0 W
+ 93%|█████████████████████████████████████████████████████████████████████████████████████████████████▎       | 11625/12544 [01:05<00:05, 177.39it/s[
+codecarbon INFO @ 19:47:47] Delta energy consumed for CPU with cpu_load : 0.001049 kWh, power : 260.4387626725 W
+[codecarbon INFO @ 19:47:47] Energy consumed for All CPU : 0.225162 kWh████████████████████████████████       | 11716/12544 [01:06<00:04, 177.93it/s]
+[codecarbon INFO @ 19:47:47] Energy consumed for all GPUs : 0.135776 kWh. Total GPU Power : 270.0970506829528 W
+[codecarbon INFO @ 19:47:47] 0.422051 kWh of electricity and 0.000000 L of water were used since the beginning.
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████| 12544/12544 [01:10<00:00, 177.16it/s]
+Epoch 0: 100%|██████████████████████████████████████████████████████| 56/56 [01:24<00:00,  1.52s/it, loss=nan, pixel_F1Score=0.653, pixel_AUPR=0.678]
+2026-07-09 19:47:58,894 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer.fit` stopped: `max_epochs=1` reached.
+Epoch 0: 100%|██████████████████████████████████████████████████████| 56/56 [01:25<00:00,  1.53s/it, loss=nan, pixel_F1Score=0.653, pixel_AUPR=0.678]
+2026-07-09 19:47:59,321 - anomalib.utils.callbacks.timer - INFO - Training took 85.87 seconds
+2026-07-09 19:47:59,494 - anomalib - INFO - Tabella della struttura del modello salvata in: results/patchcore/airport/run.2026-07-09_18-53-29/images/
+20shot/3/runway/model_layers_summary.txt
+/app/venv/lib/python3.8/site-packages/torch/onnx/_internal/jit_utils.py:314: UserWarning: Constant folding - Only steps=1 can be constant folded for
+opset >= 10 onnx::Slice op. Constant folding not applied. (Triggered internally at ../torch/csrc/jit/passes/onnx/constant_fold.cpp:179.)
+  _C._jit_pass_onnx_node_shape_type_inference(node, params_dict, opset_version)
+/app/venv/lib/python3.8/site-packages/torch/onnx/utils.py:739: UserWarning: Constant folding - Only steps=1 can be constant folded for opset >= 10 on
+nx::Slice op. Constant folding not applied. (Triggered internally at ../torch/csrc/jit/passes/onnx/constant_fold.cpp:179.)
+  _C._jit_pass_onnx_graph_shape_type_inference(
+/app/venv/lib/python3.8/site-packages/torch/onnx/utils.py:1244: UserWarning: Constant folding - Only steps=1 can be constant folded for opset >= 10 o
+nnx::Slice op. Constant folding not applied. (Triggered internally at ../torch/csrc/jit/passes/onnx/constant_fold.cpp:179.)
+  _C._jit_pass_onnx_graph_shape_type_inference(
+[codecarbon INFO @ 19:48:01] Energy consumed for RAM : 0.061395 kWh. RAM Power : 70.0 W
+2026-07-09 19:48:02,359 - anomalib - INFO - Modello ONNX salvato con successo in: results/patchcore/airport/run.2026-07-09_18-53-29/images/20shot/3/r
+unway/model.onnx
+2026-07-09 19:48:02,374 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Testing: 0it [00:00, ?it/s][codecarbon INFO @ 19:48:02] Delta energy consumed for CPU with cpu_load : 0.001146 kWh, power : 284.546739928 W
+[codecarbon INFO @ 19:48:02] Energy consumed for All CPU : 0.226308 kWh
+[codecarbon INFO @ 19:48:02] Energy consumed for all GPUs : 0.136496 kWh. Total GPU Power : 172.16762579162895 W
+[codecarbon INFO @ 19:48:02] 0.424199 kWh of electricity and 0.000000 L of water were used since the beginning.
+Testing DataLoader 0:  58%|████████████████████████████████████████████████████▏                                     | 29/50 [00:13<00:09,  2.13it/s]
+[codecarbon INFO @ 19:48:16] Energy consumed for RAM : 0.061677 kWh. RAM Power : 70.0 W
+Testing DataLoader 0:  60%|██████████████████████████████████████████████████████                                    | 30/50 [00:14<00:09,  2.13it/s]
+[codecarbon INFO @ 19:48:17] Delta energy consumed for CPU with cpu_load : 0.001012 kWh, power : 250.82655839500006 W
+[codecarbon INFO @ 19:48:17] Energy consumed for All CPU : 0.227320 kWh
+[codecarbon INFO @ 19:48:17] Energy consumed for all GPUs : 0.136971 kWh. Total GPU Power : 113.85706480701802 W
+[codecarbon INFO @ 19:48:17] 0.425968 kWh of electricity and 0.000000 L of water were used since the beginning.
+Testing DataLoader 0: 100%|██████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:25<00:00,  2.00it/s]
+2026-07-09 19:48:29,599 - anomalib.utils.callbacks.timer - INFO - Testing took 27.2040958404541 seconds
+Throughput (batch_size=1) : 1.837958529966912 FPS
+Testing DataLoader 0: 100%|██████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:26<00:00,  1.87it/s]
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃        Test metric        ┃       DataLoader 0        ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│        image_AUROC        │            1.0            │
+│       image_F1Score       │            1.0            │
+│        pixel_AUPR         │    0.6778112649917603     │
+│       pixel_F1Score       │    0.6529905796051025     │
+└───────────────────────────┴───────────────────────────┘
+
+
+
+k-shot: 20
+run: 4
+category: runway
+
+
+
+2026-07-09 19:48:31,255 - anomalib - INFO - Doing category: runway
+2026-07-09 19:48:31,266 - anomalib.data - INFO - Loading the datamodule
+2026-07-09 19:48:31,267 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-09 19:48:31,268 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+[codecarbon INFO @ 19:48:31] Energy consumed for RAM : 0.061958 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:48:32] Delta energy consumed for CPU with cpu_load : 0.001120 kWh, power : 278.83127062750003 W
+[codecarbon INFO @ 19:48:32] Energy consumed for All CPU : 0.228440 kWh
+[codecarbon INFO @ 19:48:32] Energy consumed for all GPUs : 0.137408 kWh. Total GPU Power : 104.9789267467407 W
+[codecarbon INFO @ 19:48:32] 0.427806 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:48:46] Energy consumed for RAM : 0.062240 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:48:47] Delta energy consumed for CPU with cpu_load : 0.000925 kWh, power : 229.56964993750003 W
+[codecarbon INFO @ 19:48:47] Energy consumed for All CPU : 0.229364 kWh
+[codecarbon INFO @ 19:48:47] Energy consumed for all GPUs : 0.137783 kWh. Total GPU Power : 90.12934984297793 W
+[codecarbon INFO @ 19:48:47] 0.429388 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:49:01] Energy consumed for RAM : 0.062522 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:49:02] Delta energy consumed for CPU with cpu_load : 0.001010 kWh, power : 250.68824300800003 W
+[codecarbon INFO @ 19:49:02] Energy consumed for All CPU : 0.230374 kWh
+[codecarbon INFO @ 19:49:02] Energy consumed for all GPUs : 0.138158 kWh. Total GPU Power : 89.94627414687317 W
+[codecarbon INFO @ 19:49:02] 0.431054 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:49:16] Energy consumed for RAM : 0.062804 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:49:17] Delta energy consumed for CPU with cpu_load : 0.000923 kWh, power : 229.35380680750004 W
+[codecarbon INFO @ 19:49:17] Energy consumed for All CPU : 0.231298 kWh
+[codecarbon INFO @ 19:49:17] Energy consumed for all GPUs : 0.138520 kWh. Total GPU Power : 86.84705104573065 W
+[codecarbon INFO @ 19:49:17] 0.432621 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:49:31] Energy consumed for RAM : 0.063086 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:49:32] Delta energy consumed for CPU with cpu_load : 0.000962 kWh, power : 238.8864501175 W
+[codecarbon INFO @ 19:49:32] Energy consumed for All CPU : 0.232260 kWh
+[codecarbon INFO @ 19:49:32] Energy consumed for all GPUs : 0.138880 kWh. Total GPU Power : 86.56512010556136 W
+[codecarbon INFO @ 19:49:32] 0.434226 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:49:32] 0.040306 g.CO2eq/s mean an estimation of 1,271.0908086999855 kg.CO2eq/year
+[codecarbon INFO @ 19:49:46] Energy consumed for RAM : 0.063368 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:49:47] Delta energy consumed for CPU with cpu_load : 0.000965 kWh, power : 239.69404785999998 W
+[codecarbon INFO @ 19:49:47] Energy consumed for All CPU : 0.233225 kWh
+[codecarbon INFO @ 19:49:47] Energy consumed for all GPUs : 0.139258 kWh. Total GPU Power : 90.60442317970136 W
+[codecarbon INFO @ 19:49:47] 0.435851 kWh of electricity and 0.000000 L of water were used since the beginning.
+2026-07-09 19:50:01,548 - anomalib - INFO - Training on 180 examples
+2026-07-09 19:50:01,548 - anomalib - INFO -                         path  split label                                         image_path  label_index
+ mask_path
+0    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+1    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+2    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+3    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+4    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+..                       ...    ...   ...                                                ...          ...       ...
+175                      NaN    NaN  good  /tmp/tmp3bn212sm/imgRAW_2025_10_22_19_42_59_18...            0
+176                      NaN    NaN  good  /tmp/tmp3bn212sm/imgRAW_2025_10_22_19_42_59_18...            0
+177                      NaN    NaN  good  /tmp/tmp3bn212sm/imgRAW_2025_10_22_19_42_59_18...            0
+178                      NaN    NaN  good  /tmp/tmp3bn212sm/imgRAW_2025_10_22_19_42_59_18...            0
+179                      NaN    NaN  good  /tmp/tmp3bn212sm/imgRAW_2025_10_22_19_42_59_18...            0
+
+[180 rows x 6 columns]
+2026-07-09 19:50:01,558 - anomalib.models - INFO - Loading the model.
+2026-07-09 19:50:01,559 - anomalib.models.components.base.anomaly_module - INFO - Initializing PatchcoreLightning model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `PrecisionRecallCurve` will save all targets and predi
+ctions in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+Loading model antialiased_wide_resnet50_2 from antialias_cnn
+[codecarbon INFO @ 19:50:01] Energy consumed for RAM : 0.063650 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:50:02] Delta energy consumed for CPU with cpu_load : 0.000947 kWh, power : 235.12290283750002 W
+[codecarbon INFO @ 19:50:02] Energy consumed for All CPU : 0.234172 kWh
+[codecarbon INFO @ 19:50:02] Energy consumed for all GPUs : 0.139625 kWh. Total GPU Power : 88.09925596587954 W
+[codecarbon INFO @ 19:50:02] 0.437446 kWh of electricity and 0.000000 L of water were used since the beginning.
+2026-07-09 19:50:03,362 - anomalib.utils.loggers - INFO - Loading the experiment logger(s)
+2026-07-09 19:50:03,363 - anomalib.utils.callbacks - INFO - Loading the callbacks
+/app/patchcore-few-shot/src/anomalib/utils/callbacks/__init__.py:142: UserWarning: Export option: None not found. Defaulting to no model export
+  warnings.warn(f"Export option: {config.optimization.export_mode} not found. Defaulting to no model export")
+2026-07-09 19:50:03,403 - pytorch_lightning.utilities.rank_zero - INFO - GPU available: True (cuda), used: True
+2026-07-09 19:50:03,403 - pytorch_lightning.utilities.rank_zero - INFO - TPU available: False, using: 0 TPU cores
+2026-07-09 19:50:03,403 - pytorch_lightning.utilities.rank_zero - INFO - IPU available: False, using: 0 IPUs
+2026-07-09 19:50:03,403 - pytorch_lightning.utilities.rank_zero - INFO - HPU available: False, using: 0 HPUs
+2026-07-09 19:50:03,403 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_train_batches=1.0)` was configured so 100% of the batches per
+ epoch will be used..
+2026-07-09 19:50:03,403 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_val_batches=1.0)` was configured so 100% of the batches will
+be used..
+2026-07-09 19:50:03,403 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_test_batches=1.0)` was configured so 100% of the batches will
+ be used..
+2026-07-09 19:50:03,403 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_predict_batches=1.0)` was configured so 100% of the batches w
+ill be used..
+2026-07-09 19:50:03,403 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(val_check_interval=1.0)` was configured so validation will run at t
+he end of the training epoch..
+2026-07-09 19:50:03,404 - anomalib - INFO - Training the model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `ROC` will save all targets and predictions in buffer.
+ For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:613: UserWarning: Checkpoint directory results/patchcore/airpor
+t/run.2026-07-09_18-53-29/weights exists and is not empty.
+  rank_zero_warn(f"Checkpoint directory {dirpath} exists and is not empty.")
+2026-07-09 19:50:03,837 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/core/optimizer.py:183: UserWarning: `LightningModule.configure_optimizers` returned `None`, t
+his fit will run with no optimizer
+  rank_zero_warn(
+2026-07-09 19:50:03,842 - pytorch_lightning.callbacks.model_summary - INFO -
+  | Name                  | Type                     | Params
+-------------------------------------------------------------------
+0 | image_threshold       | AnomalyScoreThreshold    | 0
+1 | pixel_threshold       | AnomalyScoreThreshold    | 0
+2 | model                 | PatchcoreModel           | 24.9 M
+3 | image_metrics         | AnomalibMetricCollection | 0
+4 | pixel_metrics         | AnomalibMetricCollection | 0
+5 | normalization_metrics | MinMax                   | 0
+-------------------------------------------------------------------
+24.9 M    Trainable params
+0         Non-trainable params
+24.9 M    Total params
+99.450    Total estimated model params size (MB)
+Epoch 0:  11%|██████████      2026-07-09 19:50:11,459 - anomalib.models.patchcore.lightning_model - INFO - Aggregating the embedding extracted from t
+he training set.[00:00, ?it/s]
+2026-07-09 19:50:11,460 - anomalib.models.patchcore.lightning_model - INFO - Applying core-set subsampling to get the embedding.
+                                                                                                                                                    [
+codecarbon INFO @ 19:50:16] Energy consumed for RAM : 0.063931 kWh. RAM Power : 70.0 W
+  7%|███████▉                                                                                                   | 937/12544 [00:05<01:06, 175.68it/s[
+codecarbon INFO @ 19:50:17] Delta energy consumed for CPU with cpu_load : 0.001048 kWh, power : 260.24632019499995 W
+[codecarbon INFO @ 19:50:17] Energy consumed for All CPU : 0.235220 kWh                                        | 1027/12544 [00:05<01:04, 177.42it/s]
+[codecarbon INFO @ 19:50:17] Energy consumed for all GPUs : 0.140372 kWh. Total GPU Power : 179.1675500816731 W
+[codecarbon INFO @ 19:50:17] 0.439523 kWh of electricity and 0.000000 L of water were used since the beginning.
+                                                                                                                                                    [
+codecarbon INFO @ 19:50:31] Energy consumed for RAM : 0.064213 kWh. RAM Power : 70.0 W
+ 29%|██████████████████████████████▍                                                                           | 3605/12544 [00:20<00:50, 176.21it/s[
+codecarbon INFO @ 19:50:32] Delta energy consumed for CPU with cpu_load : 0.001035 kWh, power : 257.01953512000006 W
+[codecarbon INFO @ 19:50:32] Energy consumed for All CPU : 0.236255 kWh                                        | 3695/12544 [00:20<00:49, 177.01it/s]
+[codecarbon INFO @ 19:50:32] Energy consumed for all GPUs : 0.141604 kWh. Total GPU Power : 295.8653062073439 W
+[codecarbon INFO @ 19:50:32] 0.442072 kWh of electricity and 0.000000 L of water were used since the beginning.
+                                                                                                                                                    [
+codecarbon INFO @ 19:50:46] Energy consumed for RAM : 0.064495 kWh. RAM Power : 70.0 W
+ 50%|████████████████████████████████████████████████████▉                                                     | 6271/12544 [00:35<00:35, 177.76it/s[
+codecarbon INFO @ 19:50:47] Delta energy consumed for CPU with cpu_load : 0.001013 kWh, power : 251.58621181 W
+[codecarbon INFO @ 19:50:47] Energy consumed for All CPU : 0.237268 kWh                                        | 6361/12544 [00:35<00:34, 178.11it/s]
+[codecarbon INFO @ 19:50:47] Energy consumed for all GPUs : 0.142821 kWh. Total GPU Power : 292.0097171435973 W
+[codecarbon INFO @ 19:50:47] 0.444584 kWh of electricity and 0.000000 L of water were used since the beginning.
+                                                                                                                                                    [
+codecarbon INFO @ 19:51:01] Energy consumed for RAM : 0.064777 kWh. RAM Power : 70.0 W
+ 71%|███████████████████████████████████████████████████████████████████████████▍                              | 8926/12544 [00:50<00:20, 178.00it/s[
+codecarbon INFO @ 19:51:02] Delta energy consumed for CPU with cpu_load : 0.001001 kWh, power : 248.41688849500005 W
+[codecarbon INFO @ 19:51:02] Energy consumed for All CPU : 0.238269 kWh██████████▏                             | 9016/12544 [00:50<00:19, 176.83it/s]
+[codecarbon INFO @ 19:51:02] Energy consumed for all GPUs : 0.144004 kWh. Total GPU Power : 283.9549354061687 W
+[codecarbon INFO @ 19:51:02] 0.447050 kWh of electricity and 0.000000 L of water were used since the beginning.
+                                                                                                                                                    [
+codecarbon INFO @ 19:51:16] Energy consumed for RAM : 0.065059 kWh. RAM Power : 70.0 W
+ 92%|█████████████████████████████████████████████████████████████████████████████████████████████████        | 11595/12544 [01:05<00:05, 176.82it/s[
+codecarbon INFO @ 19:51:17] Delta energy consumed for CPU with cpu_load : 0.000949 kWh, power : 235.747446655 W
+[codecarbon INFO @ 19:51:17] Energy consumed for All CPU : 0.239218 kWh███████████████████████████████▊       | 11685/12544 [01:05<00:04, 176.95it/s]
+[codecarbon INFO @ 19:51:17] Energy consumed for all GPUs : 0.145153 kWh. Total GPU Power : 275.5979084450775 W
+[codecarbon INFO @ 19:51:17] 0.449430 kWh of electricity and 0.000000 L of water were used since the beginning.
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████| 12544/12544 [01:10<00:00, 177.38it/s]
+Epoch 0: 100%|█████████████████████████████████████████████████████████████████████████████████████████████| 56/56 [01:24<00:00,  1.51s/it, loss=nan]
+[codecarbon INFO @ 19:51:31] Energy consumed for RAM : 0.065341 kWh. RAM Power : 70.0 W██████████████████████████████| 50/50 [00:05<00:00,  8.97it/s]
+[codecarbon INFO @ 19:51:32] Delta energy consumed for CPU with cpu_load : 0.001152 kWh, power : 285.868986565 W
+[codecarbon INFO @ 19:51:32] Energy consumed for All CPU : 0.240370 kWh
+[codecarbon INFO @ 19:51:32] Energy consumed for all GPUs : 0.145870 kWh. Total GPU Power : 172.19465897946293 W
+[codecarbon INFO @ 19:51:32] 0.451581 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:51:32] 0.047825 g.CO2eq/s mean an estimation of 1,508.1956557613091 kg.CO2eq/year
+Epoch 0: 100%|██████████████████████████████████████████████████████| 56/56 [01:29<00:00,  1.60s/it, loss=nan, pixel_F1Score=0.647, pixel_AUPR=0.674]
+2026-07-09 19:51:33,916 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer.fit` stopped: `max_epochs=1` reached.
+Epoch 0: 100%|██████████████████████████████████████████████████████| 56/56 [01:30<00:00,  1.61s/it, loss=nan, pixel_F1Score=0.647, pixel_AUPR=0.674]
+2026-07-09 19:51:34,330 - anomalib.utils.callbacks.timer - INFO - Training took 90.49 seconds
+2026-07-09 19:51:34,497 - anomalib - INFO - Tabella della struttura del modello salvata in: results/patchcore/airport/run.2026-07-09_18-53-29/images/
+20shot/4/runway/model_layers_summary.txt
+/app/venv/lib/python3.8/site-packages/torch/onnx/_internal/jit_utils.py:314: UserWarning: Constant folding - Only steps=1 can be constant folded for
+opset >= 10 onnx::Slice op. Constant folding not applied. (Triggered internally at ../torch/csrc/jit/passes/onnx/constant_fold.cpp:179.)
+  _C._jit_pass_onnx_node_shape_type_inference(node, params_dict, opset_version)
+/app/venv/lib/python3.8/site-packages/torch/onnx/utils.py:739: UserWarning: Constant folding - Only steps=1 can be constant folded for opset >= 10 on
+nx::Slice op. Constant folding not applied. (Triggered internally at ../torch/csrc/jit/passes/onnx/constant_fold.cpp:179.)
+  _C._jit_pass_onnx_graph_shape_type_inference(
+/app/venv/lib/python3.8/site-packages/torch/onnx/utils.py:1244: UserWarning: Constant folding - Only steps=1 can be constant folded for opset >= 10 o
+nnx::Slice op. Constant folding not applied. (Triggered internally at ../torch/csrc/jit/passes/onnx/constant_fold.cpp:179.)
+  _C._jit_pass_onnx_graph_shape_type_inference(
+2026-07-09 19:51:37,342 - anomalib - INFO - Modello ONNX salvato con successo in: results/patchcore/airport/run.2026-07-09_18-53-29/images/20shot/4/r
+unway/model.onnx
+2026-07-09 19:51:37,355 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+Testing DataLoader 0:  38%|██████████████████████████████████▏                                                       | 19/50 [00:08<00:14,  2.18it/s]
+[codecarbon INFO @ 19:51:46] Energy consumed for RAM : 0.065623 kWh. RAM Power : 70.0 W
+Testing DataLoader 0:  40%|████████████████████████████████████                                                      | 20/50 [00:09<00:13,  2.19it/s]
+[codecarbon INFO @ 19:51:47] Delta energy consumed for CPU with cpu_load : 0.001010 kWh, power : 250.80395125600003 W
+[codecarbon INFO @ 19:51:47] Energy consumed for All CPU : 0.241380 kWh
+[codecarbon INFO @ 19:51:47] Energy consumed for all GPUs : 0.146334 kWh. Total GPU Power : 111.14659067429284 W
+[codecarbon INFO @ 19:51:47] 0.453337 kWh of electricity and 0.000000 L of water were used since the beginning.
+Testing DataLoader 0:  96%|██████████████████████████████████████████████████████████████████████████████████████▍   | 48/50 [00:23<00:00,  2.05it/s]
+[codecarbon INFO @ 19:52:01] Energy consumed for RAM : 0.065904 kWh. RAM Power : 70.0 W
+Testing DataLoader 0:  98%|████████████████████████████████████████████████████████████████████████████████████████▏ | 49/50 [00:24<00:00,  2.04it/s]
+[codecarbon INFO @ 19:52:02] Delta energy consumed for CPU with cpu_load : 0.001015 kWh, power : 252.66852688000003 W
+[codecarbon INFO @ 19:52:02] Energy consumed for All CPU : 0.242395 kWh
+[codecarbon INFO @ 19:52:02] Energy consumed for all GPUs : 0.146788 kWh. Total GPU Power : 105.82986083044814 W
+[codecarbon INFO @ 19:52:02] 0.455087 kWh of electricity and 0.000000 L of water were used since the beginning.
+Testing DataLoader 0: 100%|██████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:25<00:00,  2.00it/s]
+2026-07-09 19:52:04,560 - anomalib.utils.callbacks.timer - INFO - Testing took 27.183598518371582 seconds
+Throughput (batch_size=1) : 1.8393444107927188 FPS
+Testing DataLoader 0: 100%|██████████████████████████████████████████████████████████████████████████████████████████| 50/50 [00:26<00:00,  1.87it/s]
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃        Test metric        ┃       DataLoader 0        ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│        image_AUROC        │            1.0            │
+│       image_F1Score       │            1.0            │
+│        pixel_AUPR         │    0.6737209558486938     │
+│       pixel_F1Score       │    0.6474009156227112     │
+└───────────────────────────┴───────────────────────────┘
+
+
+
+k-shot: 30
+run: 0
+category: runway
+
+
+
+2026-07-09 19:52:06,520 - anomalib - INFO - Doing category: runway
+2026-07-09 19:52:06,532 - anomalib.data - INFO - Loading the datamodule
+2026-07-09 19:52:06,533 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+2026-07-09 19:52:06,534 - anomalib.data.utils.transform - INFO - No config file has been provided. Using default transforms.
+[codecarbon INFO @ 19:52:16] Energy consumed for RAM : 0.066177 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:52:17] Delta energy consumed for CPU with cpu_load : 0.001024 kWh, power : 262.553520055 W
+[codecarbon INFO @ 19:52:17] Energy consumed for All CPU : 0.243419 kWh
+[codecarbon INFO @ 19:52:17] Energy consumed for all GPUs : 0.147155 kWh. Total GPU Power : 91.0452295316538 W
+[codecarbon INFO @ 19:52:17] 0.456752 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:52:31] Energy consumed for RAM : 0.066459 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:52:32] Delta energy consumed for CPU with cpu_load : 0.000965 kWh, power : 239.6252052625 W
+[codecarbon INFO @ 19:52:32] Energy consumed for All CPU : 0.244385 kWh
+[codecarbon INFO @ 19:52:32] Energy consumed for all GPUs : 0.147531 kWh. Total GPU Power : 90.09491841362629 W
+[codecarbon INFO @ 19:52:32] 0.458375 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:52:46] Energy consumed for RAM : 0.066741 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:52:47] Delta energy consumed for CPU with cpu_load : 0.001034 kWh, power : 256.822053925 W
+[codecarbon INFO @ 19:52:47] Energy consumed for All CPU : 0.245419 kWh
+[codecarbon INFO @ 19:52:47] Energy consumed for all GPUs : 0.147909 kWh. Total GPU Power : 90.60821407609673 W
+[codecarbon INFO @ 19:52:47] 0.460069 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:53:01] Energy consumed for RAM : 0.067023 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:53:02] Delta energy consumed for CPU with cpu_load : 0.000985 kWh, power : 244.49008266400003 W
+[codecarbon INFO @ 19:53:02] Energy consumed for All CPU : 0.246404 kWh
+[codecarbon INFO @ 19:53:02] Energy consumed for all GPUs : 0.148279 kWh. Total GPU Power : 88.9739795469502 W
+[codecarbon INFO @ 19:53:02] 0.461706 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:53:16] Energy consumed for RAM : 0.067305 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:53:17] Delta energy consumed for CPU with cpu_load : 0.001028 kWh, power : 255.25194605500002 W
+[codecarbon INFO @ 19:53:17] Energy consumed for All CPU : 0.247432 kWh
+[codecarbon INFO @ 19:53:17] Energy consumed for all GPUs : 0.148654 kWh. Total GPU Power : 90.01603450511148 W
+[codecarbon INFO @ 19:53:17] 0.463391 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:53:31] Energy consumed for RAM : 0.067587 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:53:32] Delta energy consumed for CPU with cpu_load : 0.001004 kWh, power : 249.23961739749998 W
+[codecarbon INFO @ 19:53:32] Energy consumed for All CPU : 0.248435 kWh
+[codecarbon INFO @ 19:53:32] Energy consumed for all GPUs : 0.149031 kWh. Total GPU Power : 90.49775112991748 W
+[codecarbon INFO @ 19:53:32] 0.465053 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:53:32] 0.037126 g.CO2eq/s mean an estimation of 1,170.8067164005547 kg.CO2eq/year
+[codecarbon INFO @ 19:53:46] Energy consumed for RAM : 0.067869 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:53:47] Delta energy consumed for CPU with cpu_load : 0.000981 kWh, power : 243.57463564 W
+[codecarbon INFO @ 19:53:47] Energy consumed for All CPU : 0.249416 kWh
+[codecarbon INFO @ 19:53:47] Energy consumed for all GPUs : 0.149404 kWh. Total GPU Power : 89.36366087936426 W
+[codecarbon INFO @ 19:53:47] 0.466689 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:54:01] Energy consumed for RAM : 0.068151 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:54:02] Delta energy consumed for CPU with cpu_load : 0.001029 kWh, power : 255.52450277500006 W
+[codecarbon INFO @ 19:54:02] Energy consumed for All CPU : 0.250445 kWh
+[codecarbon INFO @ 19:54:02] Energy consumed for all GPUs : 0.149766 kWh. Total GPU Power : 86.84331753004157 W
+[codecarbon INFO @ 19:54:02] 0.468361 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:54:16] Energy consumed for RAM : 0.068432 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:54:17] Delta energy consumed for CPU with cpu_load : 0.001019 kWh, power : 253.15524778000002 W
+[codecarbon INFO @ 19:54:17] Energy consumed for All CPU : 0.251464 kWh
+[codecarbon INFO @ 19:54:17] Energy consumed for all GPUs : 0.150115 kWh. Total GPU Power : 83.94382293783492 W
+[codecarbon INFO @ 19:54:17] 0.470012 kWh of electricity and 0.000000 L of water were used since the beginning.
+2026-07-09 19:54:24,128 - anomalib - INFO - Training on 270 examples
+2026-07-09 19:54:24,128 - anomalib - INFO -                         path  split label                                         image_path  label_index
+ mask_path
+0    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+1    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+2    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+3    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+4    datasets/airport/runway  train  good  datasets/airport/runway/train/good/imgRAW_2025...            0
+..                       ...    ...   ...                                                ...          ...       ...
+265                      NaN    NaN  good  /tmp/tmpm2_yjtgz/imgRAW_2025_10_22_19_42_59_18...            0
+266                      NaN    NaN  good  /tmp/tmpm2_yjtgz/imgRAW_2025_10_22_19_42_59_18...            0
+267                      NaN    NaN  good  /tmp/tmpm2_yjtgz/imgRAW_2025_10_22_19_42_59_18...            0
+268                      NaN    NaN  good  /tmp/tmpm2_yjtgz/imgRAW_2025_10_22_19_42_59_18...            0
+269                      NaN    NaN  good  /tmp/tmpm2_yjtgz/imgRAW_2025_10_22_19_42_59_18...            0
+
+[270 rows x 6 columns]
+2026-07-09 19:54:24,136 - anomalib.models - INFO - Loading the model.
+2026-07-09 19:54:24,137 - anomalib.models.components.base.anomaly_module - INFO - Initializing PatchcoreLightning model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `PrecisionRecallCurve` will save all targets and predi
+ctions in buffer. For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+Loading model antialiased_wide_resnet50_2 from antialias_cnn
+2026-07-09 19:54:25,763 - anomalib.utils.loggers - INFO - Loading the experiment logger(s)
+2026-07-09 19:54:25,763 - anomalib.utils.callbacks - INFO - Loading the callbacks
+/app/patchcore-few-shot/src/anomalib/utils/callbacks/__init__.py:142: UserWarning: Export option: None not found. Defaulting to no model export
+  warnings.warn(f"Export option: {config.optimization.export_mode} not found. Defaulting to no model export")
+2026-07-09 19:54:25,799 - pytorch_lightning.utilities.rank_zero - INFO - GPU available: True (cuda), used: True
+2026-07-09 19:54:25,799 - pytorch_lightning.utilities.rank_zero - INFO - TPU available: False, using: 0 TPU cores
+2026-07-09 19:54:25,799 - pytorch_lightning.utilities.rank_zero - INFO - IPU available: False, using: 0 IPUs
+2026-07-09 19:54:25,799 - pytorch_lightning.utilities.rank_zero - INFO - HPU available: False, using: 0 HPUs
+2026-07-09 19:54:25,799 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_train_batches=1.0)` was configured so 100% of the batches per
+ epoch will be used..
+2026-07-09 19:54:25,799 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_val_batches=1.0)` was configured so 100% of the batches will
+be used..
+2026-07-09 19:54:25,799 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_test_batches=1.0)` was configured so 100% of the batches will
+ be used..
+2026-07-09 19:54:25,799 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(limit_predict_batches=1.0)` was configured so 100% of the batches w
+ill be used..
+2026-07-09 19:54:25,799 - pytorch_lightning.utilities.rank_zero - INFO - `Trainer(val_check_interval=1.0)` was configured so validation will run at t
+he end of the training epoch..
+2026-07-09 19:54:25,799 - anomalib - INFO - Training the model.
+/app/venv/lib/python3.8/site-packages/torchmetrics/utilities/prints.py:36: UserWarning: Metric `ROC` will save all targets and predictions in buffer.
+ For large datasets this may lead to large memory footprint.
+  warnings.warn(*args, **kwargs)
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/callbacks/model_checkpoint.py:613: UserWarning: Checkpoint directory results/patchcore/airpor
+t/run.2026-07-09_18-53-29/weights exists and is not empty.
+  rank_zero_warn(f"Checkpoint directory {dirpath} exists and is not empty.")
+2026-07-09 19:54:26,204 - pytorch_lightning.accelerators.cuda - INFO - LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/app/venv/lib/python3.8/site-packages/pytorch_lightning/core/optimizer.py:183: UserWarning: `LightningModule.configure_optimizers` returned `None`, t
+his fit will run with no optimizer
+  rank_zero_warn(
+2026-07-09 19:54:26,210 - pytorch_lightning.callbacks.model_summary - INFO -
+  | Name                  | Type                     | Params
+-------------------------------------------------------------------
+0 | image_threshold       | AnomalyScoreThreshold    | 0
+1 | pixel_threshold       | AnomalyScoreThreshold    | 0
+2 | model                 | PatchcoreModel           | 24.9 M
+3 | image_metrics         | AnomalibMetricCollection | 0
+4 | pixel_metrics         | AnomalibMetricCollection | 0
+5 | normalization_metrics | MinMax                   | 0
+-------------------------------------------------------------------
+24.9 M    Trainable params
+0         Non-trainable params
+24.9 M    Total params
+99.450    Total estimated model params size (MB)
+Epoch 0:   2%|█▌                                                                                            | 1/59 [00:03<03:43,  3.85s/it, loss=nan]
+[codecarbon INFO @ 19:54:32] Energy consumed for RAM : 0.068714 kWh. RAM Power : 70.0 W
+[codecarbon INFO @ 19:54:32] Delta energy consumed for CPU with cpu_load : 0.001064 kWh, power : 264.0557904925001 W
+[codecarbon INFO @ 19:54:32] Energy consumed for All CPU : 0.252528 kWh
+[codecarbon INFO @ 19:54:32] Energy consumed for all GPUs : 0.150475 kWh. Total GPU Power : 86.38915831571654 W
+[codecarbon INFO @ 19:54:32] 0.471718 kWh of electricity and 0.000000 L of water were used since the beginning.
+Epoch 0:  15%|██████████████▎ 2026-07-09 19:54:34,412 - anomalib.models.patchcore.lightning_model - INFO - Aggregating the embedding extracted from t
+he training set.[00:00, ?it/s]
+2026-07-09 19:54:34,417 - anomalib.models.patchcore.lightning_model - INFO - Applying core-set subsampling to get the embedding.
+  0%|                                                                                                                      | 0/12544 [00:00<?, ?it/s]
+Traceback (most recent call last):
+  File "scripts/few_shot_training_airport.py", line 464, in <module>                                                       | 0/12544 [00:00<?, ?it/s]
+    train()
+  File "scripts/few_shot_training_airport.py", line 414, in train
+    train_step(
+  File "scripts/few_shot_training_airport.py", line 166, in train_step
+    trainer.fit(model=model, datamodule=datamodule)
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/trainer/trainer.py", line 608, in fit
+    call._call_and_handle_interrupt(
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/trainer/call.py", line 38, in _call_and_handle_interrupt
+    return trainer_fn(*args, **kwargs)
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/trainer/trainer.py", line 650, in _fit_impl
+    self._run(model, ckpt_path=self.ckpt_path)
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/trainer/trainer.py", line 1112, in _run
+    results = self._run_stage()
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/trainer/trainer.py", line 1191, in _run_stage
+    self._run_train()
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/trainer/trainer.py", line 1214, in _run_train
+    self.fit_loop.run()
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/loops/loop.py", line 199, in run
+    self.advance(*args, **kwargs)
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/loops/fit_loop.py", line 267, in advance
+    self._outputs = self.epoch_loop.run(self._data_fetcher)
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/loops/loop.py", line 200, in run
+    self.on_advance_end()
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/loops/epoch/training_epoch_loop.py", line 250, in on_advance_end
+    self._run_validation()
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/loops/epoch/training_epoch_loop.py", line 308, in _run_validation
+    self.val_loop.run()
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/loops/loop.py", line 194, in run
+    self.on_run_start(*args, **kwargs)
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/loops/dataloader/evaluation_loop.py", line 132, in on_run_start
+    self._on_evaluation_start()
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/loops/dataloader/evaluation_loop.py", line 246, in _on_evaluation_start
+    self.trainer._call_lightning_module_hook(hook_name, *args, **kwargs)
+  File "/app/venv/lib/python3.8/site-packages/pytorch_lightning/trainer/trainer.py", line 1356, in _call_lightning_module_hook
+    output = fn(*args, **kwargs)
+  File "/app/patchcore-few-shot/src/anomalib/models/patchcore/lightning_model.py", line 99, in on_validation_start
+    self.model.subsample_embedding(embeddings, self.coreset_sampling_ratio)
+  File "/app/patchcore-few-shot/src/anomalib/models/patchcore/torch_model.py", line 191, in subsample_embedding
+    selected_idxs = sampler.select_coreset_idxs()
+  File "/app/patchcore-few-shot/src/anomalib/models/components/sampling/k_center_greedy.py", line 123, in select_coreset_idxs
+    self.update_distances(cluster_centers=[idx])
+  File "/app/patchcore-few-shot/src/anomalib/models/components/sampling/k_center_greedy.py", line 76, in update_distances
+    distance = F.pairwise_distance(self.features, centers, p=2).reshape(-1, 1)
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.06 GiB. GPU 0 has a total capacity of 47.54 GiB of which 58.94 MiB is free. Process 2
+846367 has 31.86 GiB memory in use. Process 455667 has 15.61 GiB memory in use. Of the allocated memory 15.15 GiB is allocated by PyTorch, and 146.64
+ MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+ to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+Epoch 0:  15%|█▌        | 9/59 [00:09<00:51,  1.02s/it, loss=nan]
+                              (venv) root@c571f08e nvidia-smi
+Thu Jul  9 20:03:51 2026
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 535.183.06             Driver Version: 535.183.06   CUDA Version: 12.2     |
+|-----------------------------------------+----------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |         Memory-Usage | GPU-Util  Compute M. |
+|                                         |                      |               MIG M. |
+|=========================================+======================+======================|
+|   0  NVIDIA RTX A6000               On  | 00000000:AF:00.0 Off |                  Off |
+| 37%   66C    P2              93W / 300W |  32630MiB / 49140MiB |      0%      Default |
+|                                         |                      |                  N/A |
++-----------------------------------------+----------------------+----------------------+
+
++---------------------------------------------------------------------------------------+
+| Processes:                                                                            |
+|  GPU   GI   CI        PID   Type   Process name                            GPU Memory |
+|        ID   ID                                                             Usage      |
+|=======================================================================================|
++---------------------------------------------------------------------------------------+
+(venv) root@c571f08e6ad4:/app/patchcore-few-shot#
+(venv) root@c571f08e6ad4:/app/patchcore-few-shot# nvidia-smi
+Thu Jul  9 20:05:23 2026
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 535.183.06             Driver Version: 535.183.06   CUDA Version: 12.2     |
+|-----------------------------------------+----------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |         Memory-Usage | GPU-Util  Compute M. |
+|                                         |                      |               MIG M. |
+|=========================================+======================+======================|
+|   0  NVIDIA RTX A6000               On  | 00000000:AF:00.0 Off |                  Off |
+| 38%   67C    P2              93W / 300W |  32630MiB / 49140MiB |      0%      Default |
+|                                         |                      |                  N/A |
++-----------------------------------------+----------------------+----------------------+
+
++---------------------------------------------------------------------------------------+
+| Processes:                                                                            |
+|  GPU   GI   CI        PID   Type   Process name                            GPU Memory |
+|        ID   ID                                                             Usage      |
+|=======================================================================================|
++---------------------------------------------------------------------------------------+
+(venv) root@c571f08e6ad4:/app/patchcore-few-shot# tmux capture-pane -S -100000 -p > tmux_output_run_shot_study_airport_coreset_augmentations_run.txt
+

@@ -1,0 +1,121 @@
+root@c571f08e6ad4:/app# source .venv/bin/activate
+-bash: .venv/bin/activate: No such file or directory
+root@c571f08e6ad4:/app# source venv/bin/activate
+(venv) root@c571f08e6ad4:/app# cd patchcoe-few-shot
+-bash: cd: patchcoe-few-shot: No such file or directory
+(venv) root@c571f08e6ad4:/app# cd patchcore-few-shot
+(venv) root@c571f08e6ad4:/app/patchcore-few-shot# bash experiments/run_shot_study_airport_coreset_augmentations_2.sh
+/app/venv/lib/python3.8/site-packages/albumentations/__init__.py:13: UserWarning: A new version of Albumentations is available: 2.0.8 (you
+have 1.4.18). Upgrade using: pip install -U albumentations. To disable automatic update checks, set the environment variable NO_ALBUMENTATI
+ONS_UPDATE to 1.
+  check_for_updates()
+To use wandb logger install it using `pip install wandb`
+Traceback (most recent call last):
+  File "scripts/few_shot_training_airport_2.py", line 40, in <module>
+    from torchinfo import summary #import per avere la tabella con le info sul modello
+ModuleNotFoundError: No module named 'torchinfo'
+/app/venv/lib/python3.8/site-packages/albumentations/__init__.py:13: UserWarning: A new version of Albumentations is available: 2.0.8 (you
+have 1.4.18). Upgrade using: pip install -U albumentations. To disable automatic update checks, set the environment variable NO_ALBUMENTATI
+ONS_UPDATE to 1.
+  check_for_updates()
+To use wandb logger install it using `pip install wandb`
+Traceback (most recent call last):
+  File "scripts/few_shot_training_airport_2.py", line 40, in <module>
+    from torchinfo import summary #import per avere la tabella con le info sul modello
+ModuleNotFoundError: No module named 'torchinfo'
+/app/venv/lib/python3.8/site-packages/albumentations/__init__.py:13: UserWarning: A new version of Albumentations is available: 2.0.8 (you
+have 1.4.18). Upgrade using: pip install -U albumentations. To disable automatic update checks, set the environment variable NO_ALBUMENTATI
+ONS_UPDATE to 1.
+  check_for_updates()
+To use wandb logger install it using `pip install wandb`
+Traceback (most recent call last):
+  File "scripts/few_shot_training_airport_2.py", line 40, in <module>
+    from torchinfo import summary #import per avere la tabella con le info sul modello
+ModuleNotFoundError: No module named 'torchinfo'
+(venv) root@c571f08e6ad4:/app/patchcore-few-shot# bash experiments/run_shot_study_airport_coreset_augmentations_2.sh
+/app/venv/lib/python3.8/site-packages/albumentations/__init__.py:13: UserWarning: A new version of Albumentations is available: 2.0.8 (you
+have 1.4.18). Upgrade using: pip install -U albumentations. To disable automatic update checks, set the environment variable NO_ALBUMENTATI
+ONS_UPDATE to 1.
+  check_for_updates()
+To use wandb logger install it using `pip install wandb`
+Traceback (most recent call last):
+  File "scripts/few_shot_training_airport_2.py", line 40, in <module>
+    from torchinfo import summary #import per avere la tabella con le info sul modello
+ModuleNotFoundError: No module named 'torchinfo'
+/app/venv/lib/python3.8/site-packages/albumentations/__init__.py:13: UserWarning: A new version of Albumentations is available: 2.0.8 (you
+have 1.4.18). Upgrade using: pip install -U albumentations. To disable automatic update checks, set the environment variable NO_ALBUMENTATI
+ONS_UPDATE to 1.
+  check_for_updates()
+To use wandb logger install it using `pip install wandb`
+Traceback (most recent call last):
+  File "scripts/few_shot_training_airport_2.py", line 40, in <module>
+    from torchinfo import summary #import per avere la tabella con le info sul modello
+ModuleNotFoundError: No module named 'torchinfo'
+/app/venv/lib/python3.8/site-packages/albumentations/__init__.py:13: UserWarning: A new version of Albumentations is available: 2.0.8 (you
+have 1.4.18). Upgrade using: pip install -U albumentations. To disable automatic update checks, set the environment variable NO_ALBUMENTATI
+ONS_UPDATE to 1.
+  check_for_updates()
+To use wandb logger install it using `pip install wandb`
+Traceback (most recent call last):
+  File "scripts/few_shot_training_airport_2.py", line 40, in <module>
+    from torchinfo import summary #import per avere la tabella con le info sul modello
+ModuleNotFoundError: No module named 'torchinfo'
+(venv) root@c571f08e6ad4:/app/patchcore-few-shot# bash experiments/run_shot_study_airport_coreset_augmentations_2.sh
+/app/venv/lib/python3.8/site-packages/albumentations/__init__.py:13: UserWarning: A new version of Albumentations is available: 2.0.8 (you
+have 1.4.18). Upgrade using: pip install -U albumentations. To disable automatic update checks, set the environment variable NO_ALBUMENTATI
+ONS_UPDATE to 1.
+  check_for_updates()
+To use wandb logger install it using `pip install wandb`
+Traceback (most recent call last):
+  File "scripts/few_shot_training_airport.py", line 40, in <module>
+    from torchinfo import summary #import per avere la tabella con le info sul modello
+ModuleNotFoundError: No module named 'torchinfo'
+/app/venv/lib/python3.8/site-packages/albumentations/__init__.py:13: UserWarning: A new version of Albumentations is available: 2.0.8 (you
+have 1.4.18). Upgrade using: pip install -U albumentations. To disable automatic update checks, set the environment variable NO_ALBUMENTATI
+ONS_UPDATE to 1.
+  check_for_updates()
+To use wandb logger install it using `pip install wandb`
+Traceback (most recent call last):
+  File "scripts/few_shot_training_airport.py", line 40, in <module>
+    from torchinfo import summary #import per avere la tabella con le info sul modello
+ModuleNotFoundError: No module named 'torchinfo'
+/app/venv/lib/python3.8/site-packages/albumentations/__init__.py:13: UserWarning: A new version of Albumentations is available: 2.0.8 (you
+have 1.4.18). Upgrade using: pip install -U albumentations. To disable automatic update checks, set the environment variable NO_ALBUMENTATI
+ONS_UPDATE to 1.
+  check_for_updates()
+To use wandb logger install it using `pip install wandb`
+Traceback (most recent call last):
+  File "scripts/few_shot_training_airport.py", line 40, in <module>
+    from torchinfo import summary #import per avere la tabella con le info sul modello
+ModuleNotFoundError: No module named 'torchinfo'
+(venv) root@c571f08e6ad4:/app/patchcore-few-shot# bash experiments/run_shot_study_airport_coreset_augmentations_2.sh
+/app/venv/lib/python3.8/site-packages/albumentations/__init__.py:13: UserWarning: A new version of Albumentations is available: 2.0.8 (you
+have 1.4.18). Upgrade using: pip install -U albumentations. To disable automatic update checks, set the environment variable NO_ALBUMENTATI
+ONS_UPDATE to 1.
+  check_for_updates()
+To use wandb logger install it using `pip install wandb`
+Traceback (most recent call last):
+  File "scripts/few_shot_training_airport_2.py", line 40, in <module>
+    from torchinfo import summary #import per avere la tabella con le info sul modello
+ModuleNotFoundError: No module named 'torchinfo'
+/app/venv/lib/python3.8/site-packages/albumentations/__init__.py:13: UserWarning: A new version of Albumentations is available: 2.0.8 (you
+have 1.4.18). Upgrade using: pip install -U albumentations. To disable automatic update checks, set the environment variable NO_ALBUMENTATI
+ONS_UPDATE to 1.
+  check_for_updates()
+To use wandb logger install it using `pip install wandb`
+Traceback (most recent call last):
+  File "scripts/few_shot_training_airport_2.py", line 40, in <module>
+    from torchinfo import summary #import per avere la tabella con le info sul modello
+ModuleNotFoundError: No module named 'torchinfo'
+/app/venv/lib/python3.8/site-packages/albumentations/__init__.py:13: UserWarning: A new version of Albumentations is available: 2.0.8 (you
+have 1.4.18). Upgrade using: pip install -U albumentations. To disable automatic update checks, set the environment variable NO_ALBUMENTATI
+ONS_UPDATE to 1.
+  check_for_updates()
+To use wandb logger install it using `pip install wandb`
+Traceback (most recent call last):
+  File "scripts/few_shot_training_airport_2.py", line 40, in <module>
+    from torchinfo import summary #import per avere la tabella con le info sul modello
+ModuleNotFoundError: No module named 'torchinfo'
+(venv) root@c571f08e6ad4:/app/patchcore-few-shot# tmux capture-pane -S -100000 -p > tmux_output_run_shot_study_airport_coreset_augmentation
+s_2.txt
+

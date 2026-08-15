@@ -23,7 +23,7 @@ Per l’esecuzione del progetto è stato utilizzato un container Docker con una 
 
 Estrarre il codice nella propria home directory e spostarsi nella directory del progetto:
 ```
-cd ~/patchcore-airport/
+cd ~/patchcore-few-shot/
 ```
 (Opzionale, ma consigliato) Creare un ambiente virtuale con Python 3.8; è possibile utilizzare pyenv o un altro gestore di ambienti Python.
 

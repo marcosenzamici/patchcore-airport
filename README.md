@@ -6,6 +6,7 @@
 - [Installazione ed esecuzione](#installazione-ed-esecuzione)
 - [Struttura del dataset](#struttura-del-dataset)
 - [Struttura del codice](#struttura-del-codice)
+- [Esempio di output](#esempio-di-output)
 - [Sostenibilità](#sostenibilità)
 - [Autori](#autori)
 - [Citazioni](#citazioni)
@@ -66,6 +67,17 @@ patchcore-few-shot/
 │
 └── src                # Codice sorgente principale
 ```
+
+## Esempio di output
+
+**Anomaly:**
+
+![Anomaly](risultati_number_transformations_8_coreset_ratio_12544/images/10shot/0/runway/anomaly/019668.jpg
+)
+
+**Good:**
+
+![Good](risultati_number_transformations_8_coreset_ratio_12544/images/10shot/0/runway/good/imgRAW_2025_10_22_19_39_40_933.jpg)
 
 ## Sostenibilità 
 
